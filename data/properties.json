@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T08:39:25-03:00",
+  "updated_at": "2026-11-29T08:09:17-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -2472,7 +2472,7 @@
         "https://arquivos.leiloeiropublico.com.br/Foto/2026/26.144/Lote.1.1/1a.jpg"
       ],
       "first_seen_at": "2026-10-22T15:21:39-03:00",
-      "last_checked_at": "2026-11-28T08:39:25-03:00",
+      "last_checked_at": "2026-11-29T08:09:17-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown"
@@ -3401,7 +3401,7 @@
         "https://arquivos.leiloeiropublico.com.br/Foto/2022/22.190/Lote.4105.1/4105a.jpg"
       ],
       "first_seen_at": "2026-10-22T15:21:39-03:00",
-      "last_checked_at": "2026-11-28T08:39:25-03:00",
+      "last_checked_at": "2026-11-29T08:09:17-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown"
@@ -9702,7 +9702,7 @@
         "https://arquivos.leiloeiropublico.com.br/Foto/2022/22.190/Lote.4102.1/4102b.jpg"
       ],
       "first_seen_at": "2026-10-22T15:21:39-03:00",
-      "last_checked_at": "2026-11-28T08:39:25-03:00",
+      "last_checked_at": "2026-11-29T08:09:17-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown"
@@ -9782,7 +9782,7 @@
         "https://arquivos.leiloeiropublico.com.br/Foto/2022/22.190/Lote.3784.1/3784c.jpg"
       ],
       "first_seen_at": "2026-10-22T15:21:39-03:00",
-      "last_checked_at": "2026-11-28T08:39:25-03:00",
+      "last_checked_at": "2026-11-29T08:09:17-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown"
@@ -11993,7 +11993,7 @@
         "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/62/625f56c57c2ade19e60a4c9d0bfc4af76467d82dd551bf25f7007f4ef5b677a5.jpg"
       ],
       "first_seen_at": "2026-11-27T08:04:45-03:00",
-      "last_checked_at": "2026-11-28T08:39:25-03:00",
+      "last_checked_at": "2026-11-29T08:09:17-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown",
@@ -16196,7 +16196,7 @@
         "https://arquivos.leiloeiropublico.com.br/Foto/2022/22.190/Lote.4147.1/4147a.jpg"
       ],
       "first_seen_at": "2026-10-22T15:21:39-03:00",
-      "last_checked_at": "2026-11-28T08:39:25-03:00",
+      "last_checked_at": "2026-11-29T08:09:17-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown"
@@ -21402,8 +21402,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.54,
-      "finished_at": "2026-11-28T08:02:24-03:00"
+      "duration_seconds": 0.17,
+      "finished_at": "2026-11-29T08:03:53-03:00"
     },
     {
       "source_id": "caixa",
@@ -21422,8 +21422,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.8,
-      "finished_at": "2026-11-28T08:02:28-03:00"
+      "duration_seconds": 3.4,
+      "finished_at": "2026-11-29T08:03:57-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -21442,9 +21442,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 37.19,
-      "finished_at": "2026-11-28T08:34:36-03:00",
-      "last_success_at": "2026-11-28T08:34:36-03:00"
+      "duration_seconds": 37.84,
+      "finished_at": "2026-11-29T08:04:35-03:00",
+      "last_success_at": "2026-11-29T08:04:35-03:00"
     },
     {
       "source_id": "superbid",
@@ -21463,8 +21463,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.17,
-      "finished_at": "2026-11-28T08:34:36-03:00"
+      "duration_seconds": 0.13,
+      "finished_at": "2026-11-29T08:04:35-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -21483,8 +21483,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.22,
-      "finished_at": "2026-11-28T08:34:40-03:00"
+      "duration_seconds": 2.58,
+      "finished_at": "2026-11-29T08:04:37-03:00"
     },
     {
       "source_id": "duarte",
@@ -21503,9 +21503,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.47,
-      "finished_at": "2026-11-28T08:34:48-03:00",
-      "last_success_at": "2026-11-28T08:34:48-03:00"
+      "duration_seconds": 7.94,
+      "finished_at": "2026-11-29T08:04:45-03:00",
+      "last_success_at": "2026-11-29T08:04:45-03:00"
     },
     {
       "source_id": "zampieri",
@@ -21524,9 +21524,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.23,
-      "finished_at": "2026-11-28T08:34:53-03:00",
-      "last_success_at": "2026-11-28T08:34:53-03:00"
+      "duration_seconds": 5.09,
+      "finished_at": "2026-11-29T08:04:51-03:00",
+      "last_success_at": "2026-11-29T08:04:51-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -21545,9 +21545,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.86,
-      "finished_at": "2026-11-28T08:34:56-03:00",
-      "last_success_at": "2026-11-28T08:34:56-03:00"
+      "duration_seconds": 2.5,
+      "finished_at": "2026-11-29T08:04:53-03:00",
+      "last_success_at": "2026-11-29T08:04:53-03:00"
     },
     {
       "source_id": "freitas",
@@ -21566,9 +21566,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.11,
-      "finished_at": "2026-11-28T08:35:07-03:00",
-      "last_success_at": "2026-11-28T08:35:07-03:00"
+      "duration_seconds": 8.81,
+      "finished_at": "2026-11-29T08:05:02-03:00",
+      "last_success_at": "2026-11-29T08:05:02-03:00"
     },
     {
       "source_id": "comprei",
@@ -21587,8 +21587,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.34,
-      "finished_at": "2026-11-28T08:35:08-03:00"
+      "duration_seconds": 1.32,
+      "finished_at": "2026-11-29T08:05:03-03:00"
     },
     {
       "source_id": "sampaio",
@@ -21607,9 +21607,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 53.08,
-      "finished_at": "2026-11-28T08:36:02-03:00",
-      "last_success_at": "2026-11-28T08:36:02-03:00"
+      "duration_seconds": 52.73,
+      "finished_at": "2026-11-29T08:05:56-03:00",
+      "last_success_at": "2026-11-29T08:05:56-03:00"
     },
     {
       "source_id": "machado",
@@ -21628,9 +21628,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 7.19,
-      "finished_at": "2026-11-28T08:36:09-03:00",
-      "last_success_at": "2026-11-28T08:36:09-03:00"
+      "duration_seconds": 7.15,
+      "finished_at": "2026-11-29T08:06:03-03:00",
+      "last_success_at": "2026-11-29T08:06:03-03:00"
     },
     {
       "source_id": "hasta",
@@ -21649,9 +21649,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 24.22,
-      "finished_at": "2026-11-28T08:36:33-03:00",
-      "last_success_at": "2026-11-28T08:36:33-03:00"
+      "duration_seconds": 25.38,
+      "finished_at": "2026-11-29T08:06:29-03:00",
+      "last_success_at": "2026-11-29T08:06:29-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -21670,9 +21670,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 50.75,
-      "finished_at": "2026-11-28T08:37:24-03:00",
-      "last_success_at": "2026-11-28T08:37:24-03:00"
+      "duration_seconds": 50.89,
+      "finished_at": "2026-11-29T08:07:20-03:00",
+      "last_success_at": "2026-11-29T08:07:20-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -21691,9 +21691,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 1
       },
-      "duration_seconds": 121.16,
-      "finished_at": "2026-11-28T08:39:25-03:00",
-      "last_success_at": "2026-11-28T08:39:25-03:00"
+      "duration_seconds": 117.49,
+      "finished_at": "2026-11-29T08:09:17-03:00",
+      "last_success_at": "2026-11-29T08:09:17-03:00"
     }
   ]
 }
