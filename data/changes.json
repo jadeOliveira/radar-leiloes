@@ -185,6 +185,432 @@
           "detected_at": "2026-11-29T08:18:34-03:00"
         }
       ]
+    },
+    {
+      "run_id": "f04cf29b-2271-46e3-859d-50889ba9dd24",
+      "detected_at": "2026-11-30T08:08:41-03:00",
+      "changes": [
+        {
+          "property_id": "03692fe334d21e3f3fee",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "1556d3485addc60e3398",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "30a95faa59307c10f75b",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "314db08f260a3c4192a9",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "315bb27dcef7a0c09d95",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "3627993738ce47fa0723",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "3d703895dc274004f79f",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "4711a6582c31e17e7454",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "4c7276b76bcea57a760b",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "5285ec6564f2b1c59532",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "61de78297ab780ec9fc4",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "6a6caf6f406783cdaabd",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "776d44aeddf9690afd9f",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "77bc06edfe395ecb268b",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "9044d69eecc8665be4b8",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "92e0eca528b25f82fef4",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "98e08c55572f938d4e8a",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "a0f6aa3ed62d62d86348",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "ad2bf2d6c5e30dce8715",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "add6dc6bb4a201b146c4",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "c12b2778236e958bfd40",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "d3344a31675898a6feaf",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "d47b865ae0b938423341",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "dc0b54f0ff94236ea430",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "ec0762dfdbebfdbed9b6",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "f34983a41a2e77225ad3",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "f80e8ebf763415686d60",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        },
+        {
+          "property_id": "ff0550aaa13075996096",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-11-30T08:08:41-03:00"
+        }
+      ]
     }
   ]
 }

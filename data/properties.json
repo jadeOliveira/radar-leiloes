@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T08:18:43-03:00",
+  "updated_at": "2026-11-30T08:08:41-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -483,6 +483,92 @@
       "newly_discovered_at": "2026-11-29T08:18:34-03:00"
     },
     {
+      "id": "03692fe334d21e3f3fee",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/1854621-leilao-online-leilao-apartamento-joinville-sc-1o-leilao-02-12-2026-2o-leilao-04"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": 210000.0,
+      "source_listing_price_brl": 210000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [
+        {
+          "date": "2026-12-02",
+          "time": null,
+          "minimum_bid_brl": null,
+          "stage": "first"
+        },
+        {
+          "date": "2026-12-04",
+          "time": null,
+          "minimum_bid_brl": null,
+          "stage": "second"
+        }
+      ],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "scheduled_unverified",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/1854621-leilao-online-leilao-apartamento-joinville-sc-1o-leilao-02-12-2026-2o-leilao-04",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/58/58ff0ce3e5c30571f9861172e20ce69c06bda212497206410deb095ed7a70b78.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:45-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "declared",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "declared",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/1854621-leilao-online-leilao-apartamento-joinville-sc-1o-leilao-02-12-2026-2o-leilao-04",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Leilão online Leilão Apartamento Joinville/SC 1º leilão 02/12/2026 2º leilão 04/12/2026 Lance mínimo 📍 Joinville, SC R$ 210.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
       "id": "0fc466da0d41eebd3fab",
       "source_ids": [
         "mega_leiloes"
@@ -584,6 +670,837 @@
       "newly_discovered_at": "2026-11-29T08:18:34-03:00"
     },
     {
+      "id": "1556d3485addc60e3398",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2187509-res-sao-roque"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 475000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2187509-res-sao-roque",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/fa/fa9134910d2de2c2677a6f5839b33868e1f573a7ccf799984d1baccd6be3ef75.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:43-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2187509-res-sao-roque",
+        "is_aggregator": true,
+        "raw_text": "Casa Res são roque 📍 Joinville, SC R$ 475.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "30a95faa59307c10f75b",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/1688079-imovel-com-area-de-1-109-89m2-edificado-sobrado-com-salas-comerciais-e-apartamen"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 1449622.87,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/1688079-imovel-com-area-de-1-109-89m2-edificado-sobrado-com-salas-comerciais-e-apartamen",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://img.centralsuldeleiloes.com.br/uploads/fotos/lotes/243920/imovel-comercial-joinville-02_zuhyxkdn.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:44-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/1688079-imovel-com-area-de-1-109-89m2-edificado-sobrado-com-salas-comerciais-e-apartamen",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Imóvel com área de 1.109,89m², edificado Sobrado com salas comerciais e Apartamentos, no Município de Joinville/SC 📍 Joinville, SC R$ 1.449.622,87"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "314db08f260a3c4192a9",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2187787-joinville-vila-nova"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 224131.44,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2187787-joinville-vila-nova",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/c3/c33b93259aa7b5080a7569ac84aa3315f4b51782e8b3eca9f3f2d0a47d9b12e1.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:41-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2187787-joinville-vila-nova",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Joinville - vila nova 📍 Joinville, SC R$ 224.131,44"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "315bb27dcef7a0c09d95",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2262076-apartamento-cond-res-spazio-jovita"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 250000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2262076-apartamento-cond-res-spazio-jovita",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/2262076/0.jpg?w=800",
+        "https://hasta.com.br/foto/2262076/0.jpg",
+        "https://hasta.com.br/foto/2262076/1.jpg",
+        "https://hasta.com.br/foto/2262076/2.jpg",
+        "https://hasta.com.br/foto/2262076/3.jpg",
+        "https://hasta.com.br/foto/2262076/4.jpg",
+        "https://hasta.com.br/foto/2262076/5.jpg",
+        "https://hasta.com.br/foto/2262076/6.jpg",
+        "https://hasta.com.br/foto/2262076/7.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:27-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2262076-apartamento-cond-res-spazio-jovita",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento - Cond. Res. Spazio Jovita 📍 Joinville, SC R$ 250.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "3627993738ce47fa0723",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2844990-edificio-ametista-apartamento-73-66-m2-de-area-joinville"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 290000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2844990-edificio-ametista-apartamento-73-66-m2-de-area-joinville",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/baldissera/6aff01d4a5ccde17c1883f30/6aff025ba5ccde17c188422a/2-1795198759000.jpeg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:42-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2844990-edificio-ametista-apartamento-73-66-m2-de-area-joinville",
+        "is_aggregator": true,
+        "raw_text": "Apartamento EDIFICIO AMETISTA - Apartamento, 73,66 m2 de área 📍 Joinville, SC R$ 290.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "3d703895dc274004f79f",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/998960-apartamento-residencial-anita-garibaldi-2-vaga-s-de-garagem"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 945880.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/998960-apartamento-residencial-anita-garibaldi-2-vaga-s-de-garagem",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/998960/0.jpg?w=800",
+        "https://hasta.com.br/foto/998960/0.jpg",
+        "https://hasta.com.br/foto/998960/1.jpg",
+        "https://hasta.com.br/foto/998960/2.jpg",
+        "https://hasta.com.br/foto/998960/3.jpg",
+        "https://hasta.com.br/foto/998960/4.jpg",
+        "https://hasta.com.br/foto/998960/5.jpg",
+        "https://hasta.com.br/foto/998960/6.jpg",
+        "https://hasta.com.br/foto/998960/7.jpg",
+        "https://hasta.com.br/foto/998960/8.jpg",
+        "https://hasta.com.br/foto/998960/9.jpg",
+        "https://hasta.com.br/foto/998960/10.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:30-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/998960-apartamento-residencial-anita-garibaldi-2-vaga-s-de-garagem",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento, Residencial, Anita Garibaldi, 2 vaga(s) de garagem 📍 Joinville, SC R$ 945.880,00 3% OFF"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "4711a6582c31e17e7454",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/1996455-judicial-leilao-judicial-apartamento-joinville-sc-1a-praca-17-12-2026-lance-mini"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": "judicial",
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": 103726.0,
+      "source_listing_price_brl": 103726.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [
+        {
+          "date": "2026-12-17",
+          "time": null,
+          "minimum_bid_brl": null,
+          "stage": "first"
+        }
+      ],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "scheduled_unverified",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/1996455-judicial-leilao-judicial-apartamento-joinville-sc-1a-praca-17-12-2026-lance-mini",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/f4/f444e2260ed07c4a8c8eca9c3eabcce8844e61566984598a5bf74edc105217f6.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:45-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "declared",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "declared",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/1996455-judicial-leilao-judicial-apartamento-joinville-sc-1a-praca-17-12-2026-lance-mini",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Judicial Leilão judicial Apartamento Joinville/SC 1ª praça 17/12/2026 Lance mínimo R$ 103.726 avalia 📍 Joinville, SC R$ 103.725,57"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "4c7276b76bcea57a760b",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/1514941-grande-area-em-regiao-central-de-joinvile-ideal-para-logistica-incorporacoes"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 2091474.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/1514941-grande-area-em-regiao-central-de-joinvile-ideal-para-logistica-incorporacoes",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/1514941/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-11-30T08:05:26-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/1514941-grande-area-em-regiao-central-de-joinvile-ideal-para-logistica-incorporacoes",
+        "is_aggregator": true,
+        "raw_text": "Terreno Grande área em região central de joinvile, ideal para logistica, incorporações 📍 Joinville, SC R$ 2.091.474,00 30% OFF"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "5285ec6564f2b1c59532",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/556980-joinville-zona-industrial-norte"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Galpão",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 5180221.51,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/556980-joinville-zona-industrial-norte",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/556980/0.jpg?w=800",
+        "https://hasta.com.br/foto/556980/0.jpg",
+        "https://hasta.com.br/foto/556980/1.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:25-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/556980-joinville-zona-industrial-norte",
+        "is_aggregator": true,
+        "raw_text": "Galpão Joinville - zona industrial norte 📍 Joinville, SC R$ 5.180.221,51 40% OFF"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "61de78297ab780ec9fc4",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/1948256-res-vila-germanica-cj-res-bremen"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 240000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/1948256-res-vila-germanica-cj-res-bremen",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/e2/e26c08983266e03b9d1130ceecaad78fd085a3558bae684cd62b2dc055d86aee.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:41-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/1948256-res-vila-germanica-cj-res-bremen",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Res vila germanica cj res bremen 📍 Joinville, SC R$ 240.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "6a6caf6f406783cdaabd",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2441264-res-jd-de-firenze"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 210000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2441264-res-jd-de-firenze",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/0d/0da594ebbb3f8e57decb6ce03920051089fdfee3f3e8b32871a3a28d0abf5807.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:40-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2441264-res-jd-de-firenze",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Res jd de firenze 📍 Joinville, SC R$ 210.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
       "id": "75ab5cfe2c11ae1f8004",
       "source_ids": [
         "leiloeiro_publico"
@@ -664,6 +1581,163 @@
       "image_source_url": "https://www.leiloeiropublico.com.br/DetalheLote.aspx?Leilao=22.190&Lote=4102&Sublote=1"
     },
     {
+      "id": "776d44aeddf9690afd9f",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3015498-apartamento-adhemar-garcia-joinville-sc"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 243000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3015498-apartamento-adhemar-garcia-joinville-sc",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/62/625f56c57c2ade19e60a4c9d0bfc4af76467d82dd551bf25f7007f4ef5b677a5.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:41-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3015498-apartamento-adhemar-garcia-joinville-sc",
+        "is_aggregator": true,
+        "raw_text": "Apartamento PARQUE JARDIM DE NAPOLES 📍 Joinville, SC R$ 243.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "77bc06edfe395ecb268b",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/1508159-terreno-em-joinville-pirabeiraba-com-5-137-95m2-com-galpao-de-985-50m2-ideal-par"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 6050000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/1508159-terreno-em-joinville-pirabeiraba-com-5-137-95m2-com-galpao-de-985-50m2-ideal-par",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/1508159/0.jpg?w=800",
+        "https://hasta.com.br/foto/1508159/0.jpg",
+        "https://hasta.com.br/foto/1508159/1.jpg",
+        "https://hasta.com.br/foto/1508159/2.jpg",
+        "https://hasta.com.br/foto/1508159/3.jpg",
+        "https://hasta.com.br/foto/1508159/4.jpg",
+        "https://hasta.com.br/foto/1508159/5.jpg",
+        "https://hasta.com.br/foto/1508159/6.jpg",
+        "https://hasta.com.br/foto/1508159/7.jpg",
+        "https://hasta.com.br/foto/1508159/8.jpg",
+        "https://hasta.com.br/foto/1508159/9.jpg",
+        "https://hasta.com.br/foto/1508159/10.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:23-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/1508159-terreno-em-joinville-pirabeiraba-com-5-137-95m2-com-galpao-de-985-50m2-ideal-par",
+        "is_aggregator": true,
+        "raw_text": "Terreno Terreno em joinville, pirabeiraba, com 5.137.95m2 com galpão de 985,50m2 ideal para industrias e logistica valor em 2a. praça: r$ 6.050.000,00 podendo ser à prazo. 50% 📍 Joinville, SC R$ 6.050.000,00 37% OFF"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
       "id": "7fd9ceef4e7d891c951a",
       "source_ids": [
         "leiloeiro_publico"
@@ -741,6 +1815,307 @@
       },
       "newly_discovered_at": "2026-11-29T08:18:34-03:00",
       "image_source_url": "https://www.leiloeiropublico.com.br/DetalheLote.aspx?Leilao=22.190&Lote=3784&Sublote=1"
+    },
+    {
+      "id": "9044d69eecc8665be4b8",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2872430-res-porto-blumen-joinville"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 246000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2872430-res-porto-blumen-joinville",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/b9/b95715121ba049d467fa3be24e2c0f4a59eec6b13943923988b6777aeec0c454.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:39-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2872430-res-porto-blumen-joinville",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Res porto blumen 📍 Joinville, SC R$ 246.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "92e0eca528b25f82fef4",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/1914044-judicial-leilao-judicial-apartamento-joinville-sc-1a-praca-15-12-2026-lance-mini"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": "judicial",
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": 390793.0,
+      "source_listing_price_brl": 390793.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [
+        {
+          "date": "2026-12-15",
+          "time": null,
+          "minimum_bid_brl": null,
+          "stage": "first"
+        }
+      ],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "scheduled_unverified",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/1914044-judicial-leilao-judicial-apartamento-joinville-sc-1a-praca-15-12-2026-lance-mini",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/e3/e36fff1ce18f539f7f0aff5761e442c05aa9eab9910f6ec7e90247cc3acd97cd.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:45-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "declared",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "declared",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/1914044-judicial-leilao-judicial-apartamento-joinville-sc-1a-praca-15-12-2026-lance-mini",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Judicial Leilão judicial Apartamento Joinville/SC 1ª praça 15/12/2026 Lance mínimo R$ 390.793 avalia 📍 Joinville, SC R$ 390.793,05"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "98e08c55572f938d4e8a",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/819981-terreno-com-446-20m2-com-2-casas-de-alvenaria-uma-de-87-00m2-e-outra-com-31-17m2"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 532182.74,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/819981-terreno-com-446-20m2-com-2-casas-de-alvenaria-uma-de-87-00m2-e-outra-com-31-17m2",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/36/366420afd43a6dec1e77d4b7f475121050c3ddbeb2d0d61d0a5b89d17b0d5eac.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:45-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/819981-terreno-com-446-20m2-com-2-casas-de-alvenaria-uma-de-87-00m2-e-outra-com-31-17m2",
+        "is_aggregator": true,
+        "raw_text": "Casa Terreno com 446,20m2 com 2 casas de alvenaria uma de 87,00m2 e outra com 31,17m2 em boa localização 📍 Joinville, SC R$ 532.182,74"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "a0f6aa3ed62d62d86348",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [
+        "1112"
+      ],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2027069-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 2060348.67,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2027069-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/6a/6ae46496ce171556d90f9ffa42798b8b243530a82e966098b1fac37d6d6a1702.png"
+      ],
+      "first_seen_at": "2026-11-30T08:05:44-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2027069-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Direitos aquisitivos em face de plaza monet incorporação spe ltda- (a) um apartamento de n°1112, 11º pavimento, do residencial plaza monet 📍 Joinville, SC R$ 2.060.348,67"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
     },
     {
       "id": "a1d56af5539600ad0c32",
@@ -905,6 +2280,737 @@
         "raw_text": "Novidade Casa R$ 1.576.701,00 Valor para proposta Joinville, SC Venda direta - ID 791 Parceiro: Escritório de Leilões Venda com Locação Imóveis Urbanos Imóveis Rurais Sobre Nós Voltar Previous Next 1 2 3 4 SC Joinville Compartilhar R$ 1.576.701,00 Valor para proposta Tire suas dúvidas Aqui Saiba mais Descrição ID0791 JOINVILLE (SC) Descrição legal: Imóvel Urbano Residencial, Terreno situado na Rua Presidente Costa e Silva, nº 480, Bairro América, Município de JOINVILLE - SC. Melhor descrito na matrícula 89783 do 1º Registro de Imóveis de Joinville - SC. a) O imóvel encontra-se ocupado por terceiros e as providências e eventuais despesas para regularização e desocupação do imóvel correrão por conta do adquirente; b) Existe AÇÃO DE USUCAPIÃO n° 00410518220108240038 no TJ-SC e o arrematante declara-se informado do fato e ciente de que a responsabilidade do BANCO por evicção está disciplinada neste Edital, conforme item 4.11 e seus subitens. Observações 1. Consulte matrícula do imóvel, documentos adicionais, edital, condições de venda e pagamento no site do Parceiro Vendedor; 2. As imagens dos imóveis são meramente ilustrativas e o objeto da venda a ser considerado na compra é a matrícula do imóvel. Imóveis relacionados Ver todos Previous Novidade Casa R$ 92.160,00 Valor para proposta Maracaçumé, MA Venda direta - ID Parceiro: Escritório de Leilões Novidade Casa R$ 67.500,00 Valor para proposta Cidade Ocidental, GO Venda direta - ID Parceiro: Escritório de Leilões Novidade Casa R$ 66.580,00 Valor para proposta CIDADE OCIDENTAL, GO Venda direta - ID Parceiro: Escritório de Leilões Novidade Casa R$ 65.000,00 Valor para proposta VALPARAÍSO DE GOIÁS, GO Venda direta - ID Parceiro: Escritório de Leilões Novidade Casa R$ 31.204,92 Valor para proposta Valparaíso de Goiás, GO Venda direta - ID Parceiro: Escritório de Leilões Novidade Casa R$ 34.280,69 Valor para proposta Valparaíso de Goiás, GO Venda direta - ID Parceiro: Escritório de Leilões Novidade Casa R$ 92.160,00 Valor para proposta Maracaçumé, MA Venda direta - ID Parceiro: Escritório de Leilões Novidade Casa R$ 67.500,00 Valor para proposta Cidade Ocidental, GO Venda direta - ID Parceiro: Escritório de Leilões Novidade Casa R$ 66.580,00 Valor para proposta CIDADE OCIDENTAL, GO Venda direta - ID Parceiro: Escritório de Leilões Novidade Casa R$ 65.000,00 Valor para proposta VALPARAÍSO DE GOIÁS, GO Venda direta - ID Parceiro: Escritório de Leilões Novidade Casa R$ 31.204,92 Valor para proposta Valparaíso de Goiás, GO Venda direta - ID Parceiro: Escritório de Leilões Novidade Casa R$ 34.280,69 Valor para proposta Valparaíso de Goiás, GO Venda direta - ID Parceiro: Escritório de Leilões Novidade Casa R$ 92.160,00 Valor para proposta Maracaçumé, MA Venda direta - ID Parceiro: Escritório de Leilões Novidade Casa R$ 67.500,00 Valor para proposta Cidade Ocidental, GO Venda direta - ID Parceiro: Escritório de Leilões Novidade Casa R$ 66.580,00 Valor para proposta CIDADE OCIDENTAL, GO Venda direta - ID Parceir"
       },
       "newly_discovered_at": "2026-11-29T08:18:34-03:00"
+    },
+    {
+      "id": "ad2bf2d6c5e30dce8715",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/150972-apartamento-itaum-joinville-sc"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": 63.38,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 300000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/150972-apartamento-itaum-joinville-sc",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/dewerk/69dd2710274d798693fc92d2/69f95c37e611edf0e0d8e508/411.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:45-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/150972-apartamento-itaum-joinville-sc",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento, 63,38 m2 de área privativa, 2 qts, va 📍 Joinville, SC R$ 300.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "add6dc6bb4a201b146c4",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2313469-cond-res-motta-ii"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 295000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2313469-cond-res-motta-ii",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/48/48f7b15b047486b0b9135123fe0f5f5618b3adf45dbea09de091e079c5459b9c.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:42-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2313469-cond-res-motta-ii",
+        "is_aggregator": true,
+        "raw_text": "Casa Cond res motta ii 📍 Joinville, SC R$ 295.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "c12b2778236e958bfd40",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [
+        "1012"
+      ],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2027070-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 2092731.38,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2027070-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [],
+      "first_seen_at": "2026-11-30T08:05:44-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2027070-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Direitos aquisitivos em face de plaza monet incorporação spe ltda- (a) um apartamento de n°1012, 10º pavimento, do residencial plaza monet e suas respectivas vagas de garagem. 📍 Joinville, SC R$ 2.092.731,38"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "d3344a31675898a6feaf",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/1514940-terreno-central-em-joinville-com-area-de-1-101-67-m2-e-area-construida-de-701m2"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": "atiradores. joinville 📍 Joinville",
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 6120000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/1514940-terreno-central-em-joinville-com-area-de-1-101-67-m2-e-area-construida-de-701m2",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/57/57e626b943fcb5ac7eb4cd58113ebb5896bdd5cbf1d7eae1685724e53eef9f0f.webp"
+      ],
+      "first_seen_at": "2026-11-30T08:05:44-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/1514940-terreno-central-em-joinville-com-area-de-1-101-67-m2-e-area-construida-de-701m2",
+        "is_aggregator": true,
+        "raw_text": "Casa Terreno central em joinville, com area de 1.101,67 m2 e area construida de 701m2, à rua: visconde de taunay, 555, bairro: atiradores. joinville 📍 Joinville, SC R$ 6.120.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "d47b865ae0b938423341",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2623888-apartamento-res-cond-parque-jard-rouxinol-joinville"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 140000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2623888-apartamento-res-cond-parque-jard-rouxinol-joinville",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/mazzolli/6af4722e27fba23ee0b29b09/6af472687fb268cb0aef0342/foto-1794405105000.png"
+      ],
+      "first_seen_at": "2026-11-30T08:05:40-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2623888-apartamento-res-cond-parque-jard-rouxinol-joinville",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento - Res. Cond. Parque Jard. Rouxinol 📍 Joinville, SC R$ 140.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "dc0b54f0ff94236ea430",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2255256-res-vila-germanica-cj-res-bremen"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 228000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2255256-res-vila-germanica-cj-res-bremen",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/7e/7e3b0699889336a9bcfa99f881c16c0113a77292fb6a8ea2527f0173be6608c6.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:41-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2255256-res-vila-germanica-cj-res-bremen",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Res vila germânica - cj res bremen 📍 Joinville, SC R$ 228.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "ec0762dfdbebfdbed9b6",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [
+        "1011"
+      ],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2027072-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 2551660.87,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2027072-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [],
+      "first_seen_at": "2026-11-30T08:05:43-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2027072-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Direitos aquisitivos em face de plaza monet incorporação spe ltda- (a) um apartamento de n°1011, 10º pavimento, do residencial plaza monet e suas respectivas vagas de garagem. 📍 Joinville, SC R$ 2.551.660,87"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "f34983a41a2e77225ad3",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2678500-imoveis-caixa-joinville"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 830000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2678500-imoveis-caixa-joinville",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/e5/e5bbc31240da1b8348ff866b5a145b4b62ea51420ec086ed3fa5ef8a66e82bc4.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:46-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2678500-imoveis-caixa-joinville",
+        "is_aggregator": true,
+        "raw_text": "Casa Imóveis caixa 📍 Joinville, SC R$ 830.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "f80e8ebf763415686d60",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [
+        "2026"
+      ],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2868538-alienacao-fiduciaria-no-2026-970015-pagamento-a-vista-joinville"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": "extrajudicial",
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 179300.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2868538-alienacao-fiduciaria-no-2026-970015-pagamento-a-vista-joinville",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/6b/6b6ffe3ab5ce8741b5495c0a4c1825a1fea11919e4fce2c89c4f9bada982ba44.jpg"
+      ],
+      "first_seen_at": "2026-11-30T08:05:41-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2868538-alienacao-fiduciaria-no-2026-970015-pagamento-a-vista-joinville",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Alienação fiduciária nº 2026/970015 - pagamento à vista 📍 Joinville, SC R$ 179.300,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "ff0550aaa13075996096",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2872431-residencial-ilha-bali-joinville"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 263000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2872431-residencial-ilha-bali-joinville",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/2872431/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-11-30T08:05:38-03:00",
+      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2872431-residencial-ilha-bali-joinville",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Residencial ilha bali 📍 Joinville, SC R$ 263.000,00"
+      },
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
     },
     {
       "id": "fab48a7b0cf03bbd1b48",
@@ -1110,8 +3216,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.21,
-      "finished_at": "2026-11-29T08:13:34-03:00"
+      "duration_seconds": 0.23,
+      "finished_at": "2026-11-30T08:03:14-03:00"
     },
     {
       "source_id": "caixa",
@@ -1130,8 +3236,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.57,
-      "finished_at": "2026-11-29T08:13:36-03:00"
+      "duration_seconds": 2.67,
+      "finished_at": "2026-11-30T08:03:17-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -1150,9 +3256,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 37.56,
-      "finished_at": "2026-11-29T08:14:14-03:00",
-      "last_success_at": "2026-11-29T08:14:14-03:00"
+      "duration_seconds": 35.26,
+      "finished_at": "2026-11-30T08:03:52-03:00",
+      "last_success_at": "2026-11-30T08:03:52-03:00"
     },
     {
       "source_id": "superbid",
@@ -1171,8 +3277,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.14,
-      "finished_at": "2026-11-29T08:14:14-03:00"
+      "duration_seconds": 0.36,
+      "finished_at": "2026-11-30T08:03:53-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -1191,8 +3297,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.8,
-      "finished_at": "2026-11-29T08:14:17-03:00"
+      "duration_seconds": 2.84,
+      "finished_at": "2026-11-30T08:03:56-03:00"
     },
     {
       "source_id": "duarte",
@@ -1211,9 +3317,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 7.56,
-      "finished_at": "2026-11-29T08:14:25-03:00",
-      "last_success_at": "2026-11-29T08:14:25-03:00"
+      "duration_seconds": 7.89,
+      "finished_at": "2026-11-30T08:04:04-03:00",
+      "last_success_at": "2026-11-30T08:04:04-03:00"
     },
     {
       "source_id": "zampieri",
@@ -1232,9 +3338,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 4.96,
-      "finished_at": "2026-11-29T08:14:30-03:00",
-      "last_success_at": "2026-11-29T08:14:30-03:00"
+      "duration_seconds": 5.18,
+      "finished_at": "2026-11-30T08:04:09-03:00",
+      "last_success_at": "2026-11-30T08:04:09-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -1253,9 +3359,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.58,
-      "finished_at": "2026-11-29T08:14:32-03:00",
-      "last_success_at": "2026-11-29T08:14:32-03:00"
+      "duration_seconds": 2.48,
+      "finished_at": "2026-11-30T08:04:11-03:00",
+      "last_success_at": "2026-11-30T08:04:11-03:00"
     },
     {
       "source_id": "freitas",
@@ -1274,9 +3380,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.13,
-      "finished_at": "2026-11-29T08:14:41-03:00",
-      "last_success_at": "2026-11-29T08:14:41-03:00"
+      "duration_seconds": 8.18,
+      "finished_at": "2026-11-30T08:04:20-03:00",
+      "last_success_at": "2026-11-30T08:04:20-03:00"
     },
     {
       "source_id": "comprei",
@@ -1295,8 +3401,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.31,
-      "finished_at": "2026-11-29T08:14:42-03:00"
+      "duration_seconds": 1.26,
+      "finished_at": "2026-11-30T08:04:21-03:00"
     },
     {
       "source_id": "sampaio",
@@ -1315,9 +3421,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 52.54,
-      "finished_at": "2026-11-29T08:15:35-03:00",
-      "last_success_at": "2026-11-29T08:15:35-03:00"
+      "duration_seconds": 52.77,
+      "finished_at": "2026-11-30T08:05:14-03:00",
+      "last_success_at": "2026-11-30T08:05:14-03:00"
     },
     {
       "source_id": "machado",
@@ -1336,19 +3442,19 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 7.24,
-      "finished_at": "2026-11-29T08:15:42-03:00",
-      "last_success_at": "2026-11-29T08:15:42-03:00"
+      "duration_seconds": 7.37,
+      "finished_at": "2026-11-30T08:05:21-03:00",
+      "last_success_at": "2026-11-30T08:05:21-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
-      "status": "failed",
-      "pages_read": 0,
-      "listings_found": 0,
-      "error": "Joinville: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
+      "status": "partial",
+      "pages_read": 1,
+      "listings_found": 28,
+      "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
       "listings_by_city": {
-        "Joinville": 0,
+        "Joinville": 28,
         "Balneário Camboriú": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
@@ -1357,8 +3463,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.52,
-      "finished_at": "2026-11-29T08:15:43-03:00"
+      "duration_seconds": 25.9,
+      "finished_at": "2026-11-30T08:05:47-03:00",
+      "last_success_at": "2026-11-30T08:05:47-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -1377,9 +3484,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 51.34,
-      "finished_at": "2026-11-29T08:16:35-03:00",
-      "last_success_at": "2026-11-29T08:16:35-03:00"
+      "duration_seconds": 51.29,
+      "finished_at": "2026-11-30T08:06:39-03:00",
+      "last_success_at": "2026-11-30T08:06:39-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -1398,9 +3505,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 1
       },
-      "duration_seconds": 118.97,
-      "finished_at": "2026-11-29T08:18:34-03:00",
-      "last_success_at": "2026-11-29T08:18:34-03:00"
+      "duration_seconds": 122.48,
+      "finished_at": "2026-11-30T08:08:41-03:00",
+      "last_success_at": "2026-11-30T08:08:41-03:00"
     }
   ]
 }
