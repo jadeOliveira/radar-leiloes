@@ -611,6 +611,42 @@
           "detected_at": "2026-11-30T08:08:41-03:00"
         }
       ]
+    },
+    {
+      "run_id": "20f59244-8244-4df3-b1cb-eb09b80fe006",
+      "detected_at": "2026-12-01T08:01:16-03:00",
+      "changes": [
+        {
+          "property_id": "f8698563d369fdb4dcaa",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-12-01T08:01:16-03:00"
+        },
+        {
+          "property_id": "5285ec6564f2b1c59532",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "source_listing_price_brl",
+              "before": 5180221.51,
+              "after": 3939028.71
+            }
+          ],
+          "detected_at": "2026-12-01T08:01:16-03:00"
+        }
+      ]
     }
   ]
 }

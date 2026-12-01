@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:08:41-03:00",
+  "updated_at": "2026-12-01T08:01:16-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -1306,7 +1306,7 @@
       "first_minimum_bid_brl": null,
       "second_minimum_bid_brl": null,
       "current_minimum_bid_brl": null,
-      "source_listing_price_brl": 5180221.51,
+      "source_listing_price_brl": 3939028.71,
       "discount_on_appraisal_percent": null,
       "auction_events": [],
       "commission_percent": null,
@@ -1324,7 +1324,7 @@
         "https://hasta.com.br/foto/556980/1.jpg"
       ],
       "first_seen_at": "2026-11-30T08:05:25-03:00",
-      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "last_checked_at": "2026-12-01T08:01:16-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown",
@@ -2940,6 +2940,79 @@
       "newly_discovered_at": "2026-11-30T08:08:41-03:00"
     },
     {
+      "id": "f8698563d369fdb4dcaa",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3105392-apartamento-joinville-santa-catarina"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 146953.08,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3105392-apartamento-joinville-santa-catarina",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://armazviplprd.blob.core.windows.net/controle/galeria/padrao/f3fd4a74-5764-4de3-ad2b-ab1dab99a243.jpg"
+      ],
+      "first_seen_at": "2026-12-01T07:58:19-03:00",
+      "last_checked_at": "2026-12-01T08:01:16-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3105392-apartamento-joinville-santa-catarina",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento - joinville | santa catarina 📍 Joinville, SC R$ 146.953,08"
+      },
+      "newly_discovered_at": "2026-12-01T08:01:16-03:00"
+    },
+    {
       "id": "ff0550aaa13075996096",
       "source_ids": [
         "hasta"
@@ -3216,8 +3289,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.23,
-      "finished_at": "2026-11-30T08:03:14-03:00"
+      "duration_seconds": 0.25,
+      "finished_at": "2026-12-01T07:55:57-03:00"
     },
     {
       "source_id": "caixa",
@@ -3236,8 +3309,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.67,
-      "finished_at": "2026-11-30T08:03:17-03:00"
+      "duration_seconds": 2.79,
+      "finished_at": "2026-12-01T07:56:00-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -3256,9 +3329,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 35.26,
-      "finished_at": "2026-11-30T08:03:52-03:00",
-      "last_success_at": "2026-11-30T08:03:52-03:00"
+      "duration_seconds": 33.3,
+      "finished_at": "2026-12-01T07:56:33-03:00",
+      "last_success_at": "2026-12-01T07:56:33-03:00"
     },
     {
       "source_id": "superbid",
@@ -3277,8 +3350,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.36,
-      "finished_at": "2026-11-30T08:03:53-03:00"
+      "duration_seconds": 0.31,
+      "finished_at": "2026-12-01T07:56:34-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -3297,8 +3370,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.84,
-      "finished_at": "2026-11-30T08:03:56-03:00"
+      "duration_seconds": 2.65,
+      "finished_at": "2026-12-01T07:56:36-03:00"
     },
     {
       "source_id": "duarte",
@@ -3317,9 +3390,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 7.89,
-      "finished_at": "2026-11-30T08:04:04-03:00",
-      "last_success_at": "2026-11-30T08:04:04-03:00"
+      "duration_seconds": 7.64,
+      "finished_at": "2026-12-01T07:56:44-03:00",
+      "last_success_at": "2026-12-01T07:56:44-03:00"
     },
     {
       "source_id": "zampieri",
@@ -3338,9 +3411,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.18,
-      "finished_at": "2026-11-30T08:04:09-03:00",
-      "last_success_at": "2026-11-30T08:04:09-03:00"
+      "duration_seconds": 5.16,
+      "finished_at": "2026-12-01T07:56:49-03:00",
+      "last_success_at": "2026-12-01T07:56:49-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -3359,9 +3432,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.48,
-      "finished_at": "2026-11-30T08:04:11-03:00",
-      "last_success_at": "2026-11-30T08:04:11-03:00"
+      "duration_seconds": 2.44,
+      "finished_at": "2026-12-01T07:56:52-03:00",
+      "last_success_at": "2026-12-01T07:56:52-03:00"
     },
     {
       "source_id": "freitas",
@@ -3380,9 +3453,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.18,
-      "finished_at": "2026-11-30T08:04:20-03:00",
-      "last_success_at": "2026-11-30T08:04:20-03:00"
+      "duration_seconds": 7.91,
+      "finished_at": "2026-12-01T07:57:00-03:00",
+      "last_success_at": "2026-12-01T07:57:00-03:00"
     },
     {
       "source_id": "comprei",
@@ -3401,8 +3474,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.26,
-      "finished_at": "2026-11-30T08:04:21-03:00"
+      "duration_seconds": 1.27,
+      "finished_at": "2026-12-01T07:57:01-03:00"
     },
     {
       "source_id": "sampaio",
@@ -3421,9 +3494,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 52.77,
-      "finished_at": "2026-11-30T08:05:14-03:00",
-      "last_success_at": "2026-11-30T08:05:14-03:00"
+      "duration_seconds": 52.88,
+      "finished_at": "2026-12-01T07:57:54-03:00",
+      "last_success_at": "2026-12-01T07:57:54-03:00"
     },
     {
       "source_id": "machado",
@@ -3442,19 +3515,19 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 7.37,
-      "finished_at": "2026-11-30T08:05:21-03:00",
-      "last_success_at": "2026-11-30T08:05:21-03:00"
+      "duration_seconds": 7.04,
+      "finished_at": "2026-12-01T07:58:01-03:00",
+      "last_success_at": "2026-12-01T07:58:01-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
       "status": "partial",
       "pages_read": 1,
-      "listings_found": 28,
+      "listings_found": 29,
       "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
       "listings_by_city": {
-        "Joinville": 28,
+        "Joinville": 29,
         "Balneário Camboriú": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
@@ -3463,30 +3536,30 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 25.9,
-      "finished_at": "2026-11-30T08:05:47-03:00",
-      "last_success_at": "2026-11-30T08:05:47-03:00"
+      "duration_seconds": 23.71,
+      "finished_at": "2026-12-01T07:58:25-03:00",
+      "last_success_at": "2026-12-01T07:58:25-03:00"
     },
     {
       "source_id": "hasta_publica",
       "name": "Hasta Pública Leilões",
       "status": "success",
       "pages_read": 2,
-      "listings_found": 3,
+      "listings_found": 2,
       "error": null,
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 2,
         "Balneário Piçarras": 0,
-        "Barra Velha": 1,
+        "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 51.29,
-      "finished_at": "2026-11-30T08:06:39-03:00",
-      "last_success_at": "2026-11-30T08:06:39-03:00"
+      "duration_seconds": 49.06,
+      "finished_at": "2026-12-01T07:59:14-03:00",
+      "last_success_at": "2026-12-01T07:59:14-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -3505,9 +3578,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 1
       },
-      "duration_seconds": 122.48,
-      "finished_at": "2026-11-30T08:08:41-03:00",
-      "last_success_at": "2026-11-30T08:08:41-03:00"
+      "duration_seconds": 121.85,
+      "finished_at": "2026-12-01T08:01:16-03:00",
+      "last_success_at": "2026-12-01T08:01:16-03:00"
     }
   ]
 }
