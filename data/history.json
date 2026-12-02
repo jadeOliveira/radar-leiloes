@@ -629,6 +629,186 @@
         }
       ],
       "detected_at": "2026-12-01T08:01:16-03:00"
+    },
+    {
+      "property_id": "3208bbc62ee8d69b7104",
+      "city": "Balneário Camboriú",
+      "source_ids": [
+        "diego_leiloes"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-02T11:35:55-03:00"
+    },
+    {
+      "property_id": "405fd87a477b31337731",
+      "city": "Joinville",
+      "source_ids": [
+        "donizette"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-02T11:35:55-03:00"
+    },
+    {
+      "property_id": "424216a3d48bedbeed22",
+      "city": "Balneário Camboriú",
+      "source_ids": [
+        "donizette"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-02T11:35:55-03:00"
+    },
+    {
+      "property_id": "44b0167868540bd91d7c",
+      "city": "Joinville",
+      "source_ids": [
+        "donizette"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-02T11:35:55-03:00"
+    },
+    {
+      "property_id": "6e6572411db689137683",
+      "city": "Joinville",
+      "source_ids": [
+        "donizette"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-02T11:35:55-03:00"
+    },
+    {
+      "property_id": "714df0e8d5baab9d15d5",
+      "city": "Barra Velha",
+      "source_ids": [
+        "donizette"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-02T11:35:55-03:00"
+    },
+    {
+      "property_id": "8fec9f3c5261230da9ae",
+      "city": "Balneário Camboriú",
+      "source_ids": [
+        "donizette"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-02T11:35:55-03:00"
+    },
+    {
+      "property_id": "967aee5d46897fa149b6",
+      "city": "Balneário Camboriú",
+      "source_ids": [
+        "central_sul"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-02T11:35:55-03:00"
+    },
+    {
+      "property_id": "967ff53d1e4a716a9691",
+      "city": "Balneário Camboriú",
+      "source_ids": [
+        "donizette"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-02T11:35:55-03:00"
+    },
+    {
+      "property_id": "9aa8119afdf3392e3403",
+      "city": "Barra Velha",
+      "source_ids": [
+        "daniel_garcia"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-02T11:35:55-03:00"
+    },
+    {
+      "property_id": "9c0bbeaa6ca49b11f955",
+      "city": "Joinville",
+      "source_ids": [
+        "donizette"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-02T11:35:55-03:00"
+    },
+    {
+      "property_id": "ad5b16fa82f816c36a7a",
+      "city": "Joinville",
+      "source_ids": [
+        "daniel_garcia"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-02T11:35:55-03:00"
     }
   ]
 }
