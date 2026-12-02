@@ -55,7 +55,14 @@ def main() -> int:
             except SourceUnavailable:
                 blocked_hosts.add(host)
                 raise
-            return extract_property_images(page, 'hasta' if host in ('hasta.com.br', 'www.hasta.com.br') else 'detail')
+            gallery_sources = {
+                'hasta.com.br': 'hasta',
+                'donizetteleiloes.com.br': 'donizette',
+                'danielgarcialeiloes.com.br': 'daniel_garcia',
+                'diegoleiloes.com.br': 'diego_leiloes',
+                'centralsuldeleiloes.com.br': 'central_sul',
+            }
+            return extract_property_images(page, gallery_sources.get((host or '').removeprefix('www.'), 'detail'))
         recovered, errors = recover(items, load_gallery)
         browser.close()
     stamp = datetime.now(ZoneInfo('America/Sao_Paulo')).isoformat(timespec='seconds')

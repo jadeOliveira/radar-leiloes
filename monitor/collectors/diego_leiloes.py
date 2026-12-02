@@ -1,5 +1,5 @@
-from .base import SiteAdapter
+from .public_listings import PublicListingsAdapter
 
 
-class DiegoLeiloesAdapter(SiteAdapter):
-    pass
+class DiegoLeiloesAdapter(PublicListingsAdapter):
+    """SOLEON public lot search and the individual lot gallery."""

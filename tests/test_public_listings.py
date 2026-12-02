@@ -1,0 +1,71 @@
+import json
+import unittest
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+from monitor.collectors import ADAPTERS
+from monitor.images import extract_property_images
+
+CONFIG = json.loads((Path(__file__).resolve().parents[1] / 'config/monitor.json').read_text())
+
+
+def adapter(source):
+    config = next(s for s in CONFIG['sources'] if s['id'] == source)
+    return ADAPTERS[config['adapter']](config, CONFIG['cities'], CONFIG['timezone'])
+
+
+class PublicListingParsingTests(unittest.TestCase):
+    def test_stable_id_ignores_countdown_and_description_changes(self):
+        a = adapter('donizette')
+        url = 'https://www.donizetteleiloes.com.br/eventos/leilao/test/lote/11464/apartamento'
+        first = a.parse_listing(url, 'Apartamento Joinville/SC Lance Inicial R$ 220.000,00', '2026-12-02T08:00:00-03:00')
+        second = a.parse_listing(url, 'Apartamento Joinville/SC Lance Inicial R$ 176.000,00 Endereço: outro texto', '2026-12-03T08:00:00-03:00')
+        self.assertEqual(first['id'], second['id'])
+        self.assertEqual(first['source_listing_ids'], ['11464'])
+        self.assertIsNone(first['area_privative_m2'])
+
+    def test_opening_dates_do_not_become_auction_rounds(self):
+        a = adapter('donizette')
+        text = ('Apartamento Joinville/SC 1ª Leilão Abertura 12/11/2026 14:00 Leilão 14/12/2026 15:00 '
+                '1º Leilão 14/12/2026 15:00 R$ 220.000,00 2º Leilão 18/12/2026 15:00 R$ 176.000,00')
+        item = a.parse_listing('https://www.donizetteleiloes.com.br/eventos/leilao/test/lote/11464/apto', text, '2026-12-02T08:00:00-03:00')
+        self.assertEqual([e['date'] for e in item['auction_events']], ['2026-12-14','2026-12-18'])
+        self.assertEqual(item['second_minimum_bid_brl'], 176000)
+
+
+class PublicListingDOMTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.playwright = sync_playwright().start()
+        cls.browser = cls.playwright.chromium.launch(headless=True)
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.browser.close()
+        cls.playwright.stop()
+
+    def setUp(self):
+        self.page = self.browser.new_page()
+        self.addCleanup(self.page.close)
+
+    def test_gallery_excludes_related_properties_and_sponsor_logos(self):
+        self.page.set_content('''<div id="carouselImgsLoteGrande"><a rel="prettyPhoto[carouselItem]" href="https://photos.test/own.jpg"></a></div>
+        <img src="https://photos.test/sponsor.jpg"><div class="related"><img src="https://photos.test/other-house.jpg"></div>''')
+        self.assertEqual(extract_property_images(self.page,'diego_leiloes'), ['https://photos.test/own.jpg'])
+
+    def test_donizette_uses_next_page_instead_of_jump_to_last(self):
+        self.page.set_content('''<ul class="default-pagination"><li class="arrow-right"><a href="https://www.donizetteleiloes.com.br/buscador?page=2">→</a></li>
+        <li class="arrow-right double-right"><a href="https://www.donizetteleiloes.com.br/buscador?page=6">»</a></li></ul>''')
+        self.assertTrue(adapter('donizette')._next_page_url(self.page).endswith('page=2'))
+
+    def test_cards_do_not_mix_cities_in_enclosing_grid(self):
+        self.page.set_content('''<mat-card><div class="lot-list-item"><a href="https://www.centralsuldeleiloes.com.br/leilao/1/lote/2/casa">Casa Joinville/SC</a></div>
+        <div class="lot-list-item"><a href="https://www.centralsuldeleiloes.com.br/leilao/1/lote/3/terreno">Terreno Itajaí/SC</a></div></mat-card>''')
+        cards = adapter('central_sul')._read_cards(self.page)
+        self.assertEqual(cards[0]['text'],'Casa Joinville/SC')
+        self.assertEqual(cards[1]['text'],'Terreno Itajaí/SC')
+
+    def test_comprei_reports_access_denied(self):
+        from monitor.collectors.base import SourceUnavailable
+        self.page.set_content('<p>Acesso negado. Por favor verifique o endereço.</p>')
+        with self.assertRaisesRegex(SourceUnavailable,'bloqueio respeitado'):
+            adapter('comprei').prepare(self.page)

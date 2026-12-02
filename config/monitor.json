@@ -59,7 +59,8 @@
       "adapter": "diego_leiloes",
       "url": "https://www.diegoleiloes.com.br/lotes/search?categoria_id=1&tipo=imovel",
       "host": "www.diegoleiloes.com.br",
-      "path_pattern": "/leilao/"
+      "path_pattern": "/item/\\d+/detalhes$",
+      "listing_id_pattern": "/item/(\\d+)/"
     },
     {
       "id": "duarte",
@@ -155,6 +156,36 @@
       "url": "https://www.leiloeiropublico.com.br/calendario.aspx",
       "host": "www.leiloeiropublico.com.br",
       "path_pattern": "/DetalheLote\\.aspx$"
+    },
+    {
+      "id": "donizette",
+      "name": "Donizette Leilões",
+      "enabled": true,
+      "adapter": "donizette",
+      "url": "https://www.donizetteleiloes.com.br/buscador",
+      "host": "www.donizetteleiloes.com.br",
+      "path_pattern": "/eventos/leilao/.+/lote/\\d+/",
+      "listing_id_pattern": "/lote/(\\d+)/"
+    },
+    {
+      "id": "daniel_garcia",
+      "name": "Daniel Garcia Leilões",
+      "enabled": true,
+      "adapter": "daniel_garcia",
+      "url": "https://danielgarcialeiloes.com.br/lotes/search?categoria_id=1&tipo=imovel",
+      "host": "danielgarcialeiloes.com.br",
+      "path_pattern": "/item/\\d+/detalhes$",
+      "listing_id_pattern": "/item/(\\d+)/"
+    },
+    {
+      "id": "central_sul",
+      "name": "Central Sul de Leilões",
+      "enabled": true,
+      "adapter": "central_sul",
+      "url": "https://www.centralsuldeleiloes.com.br/leiloes",
+      "host": "www.centralsuldeleiloes.com.br",
+      "path_pattern": "/leilao/\\d+/lote/\\d+/",
+      "listing_id_pattern": "/lote/(\\d+)/"
     }
   ]
 }

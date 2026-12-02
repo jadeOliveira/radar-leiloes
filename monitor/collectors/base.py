@@ -134,6 +134,15 @@ class SiteAdapter:
                     return page.evaluate("href => new URL(href, location.href).href", href)
         return None
 
+    def parse_listing(self, href, text, captured_at):
+        return parse_item(self.config, href, text, self.cities, captured_at)
+
+    def listing_text(self, page):
+        return page.locator("body").inner_text(timeout=5000)
+
+    def listing_images(self, page):
+        return extract_property_images(page, self.config["id"])
+
     def collect(self, page) -> tuple[list[dict[str, Any]], dict[str, Any]]:
         started = time.monotonic()
         seen_urls: set[str] = set()
@@ -200,7 +209,7 @@ class SiteAdapter:
                     if self.config.get("skip_detail") and self.config.get("enrich_images"):
                         try:
                             self._open(page, card["href"])
-                            detail_images = extract_property_images(page, self.config["id"])
+                            detail_images = self.listing_images(page)
                         except (SourceUnavailable, PlaywrightError) as exception:
                             detail_error = detail_error or str(exception)
                         if not detail_images and card.get("image"):
@@ -211,13 +220,13 @@ class SiteAdapter:
                     else:
                         try:
                             self._open(page, card["href"])
-                            detail_text = page.locator("body").inner_text(timeout=5000)
+                            detail_text = self.listing_text(page)
                             combined = f"{combined} {detail_text}"
                             detail_links = page.locator("a[href]").evaluate_all("""links => links.map(a => ({url:a.href, text:(a.innerText || a.textContent || '').trim()})).filter(x => /edital|matr[ií]cula|documento|\\.pdf(\\?|$)/i.test(x.text + ' ' + x.url))""")
-                            detail_images = extract_property_images(page, self.config["id"])
+                            detail_images = self.listing_images(page)
                         except (SourceUnavailable, PlaywrightError) as exception:
                             detail_error = detail_error or str(exception)
-                    item = parse_item(self.config, card["href"], combined, self.cities, captured_at)
+                    item = self.parse_listing(card["href"], combined, captured_at)
                     # Mixed auction portals also list cars, machines and other movable goods.
                     # Keep discovery broad, then publish only explicitly recognized real estate.
                     non_property_signal = bool(re.search(

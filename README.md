@@ -5,7 +5,7 @@ Monitor diário de anúncios imobiliários públicos em Santa Catarina, com dash
 ## Escopo do MVP
 
 - Cidades configuradas em `config/monitor.json`: Joinville, Balneário Camboriú, Balneário Piçarras, Barra Velha, Penha, Navegantes, Rio do Sul e São Francisco do Sul.
-- Adaptadores isolados para Portal Zuk (busca estadual), Caixa Imóveis, Mega Leilões, Superbid, Diego Leilões, Duarte Leilões Oficiais, Zampieri Leiloeiro, Seu Imóvel BB, Freitas Leiloeiro, PGFN/Comprei, Sampaio Leilões, Machado Leiloeiro, Hasta Pública Leilões, Leiloeiro Público e o agregador Hasta.
+- Adaptadores isolados para Portal Zuk (busca estadual), Caixa Imóveis, Mega Leilões, Superbid, Diego Leilões, Duarte Leilões Oficiais, Zampieri Leiloeiro, Seu Imóvel BB, Freitas Leiloeiro, PGFN/Comprei, Sampaio Leilões, Machado Leiloeiro, Hasta Pública Leilões, Leiloeiro Público, Donizette Leilões, Daniel Garcia Leilões, Central Sul de Leilões e o agregador Hasta.
 - A descoberta percorre a busca estadual/paginada de cada fonte quando acessível e só depois seleciona as cidades configuradas. O limite de preço e o desconto são aplicados depois da coleta, na classificação.
 - Persistência versionada em `data/properties.json`, `data/history.json`, `data/changes.json` e `data/last-run.json`.
 - Dashboard com filtros por cidade, tipo, faixa de preço, desconto, datas, ocupação, riscos e categoria A/B; cartões mostram valores da 1ª e 2ª praça e o lance mínimo vigente quando disponíveis.
@@ -56,3 +56,9 @@ A revisão foi ampliada para todos os 131 anúncios da base em 20/10/2026: todos
 ### Regra obrigatória do agendamento: fotos
 
 Toda geração agendada tenta recuperar fotos ausentes abrindo anúncios individuais da base, inclusive registros históricos e todas as cidades. Usa somente fotos vinculadas ao próprio imóvel, preserva as fotos existentes e não contorna bloqueios, login ou CAPTCHA. A etapa `monitor.ensure_images` registra recuperações e pendências em `data/image-report.json`. Antes de publicar, `monitor.photo_policy` rejeita URLs de imagem inválidas; quando a fonte não oferece uma foto verificável, a publicação continua e o card usa o placeholder “Foto não disponível na fonte”. Não inventar imagens nem usar fotos de outros imóveis. A verificação de URLs não garante disponibilidade futura do servidor de origem; o painel tenta as fotos alternativas em caso de falha.
+
+### Ampliação das fontes — 02/12/2026
+
+O monitor tem 18 fontes habilitadas. Donizette percorre o buscador público e suas páginas; Daniel Garcia percorre a busca pública de imóveis; Central Sul percorre o catálogo público com carregamento por rolagem. Diego usa os links individuais `/item/<id>/detalhes`. PGFN/Comprei continua habilitado, mas informa explicitamente quando o servidor nega acesso.
+
+Os novos adaptadores usam o identificador do lote na URL para estabilidade, consultam apenas galerias do próprio imóvel e deixam campos sem extração segura como `null`. Datas de abertura não viram datas de praça. As fontes entram na próxima execução diária; testes de integração consultam as páginas sem regravar a base nem repetir a coleta diária.

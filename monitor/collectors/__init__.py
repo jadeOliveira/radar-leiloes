@@ -1,3 +1,4 @@
+from .public_listings import DonizetteAdapter, DanielGarciaAdapter, CentralSulAdapter
 from .base import SiteAdapter
 from .caixa import CaixaAdapter
 from .comprei import CompreiAdapter
@@ -16,6 +17,9 @@ from .superbid import SuperbidAdapter
 from .zampieri import ZampieriAdapter
 
 ADAPTERS = {
+    "donizette": DonizetteAdapter,
+    "daniel_garcia": DanielGarciaAdapter,
+    "central_sul": CentralSulAdapter,
     "portalzuk": PortalZukAdapter,
     "caixa": CaixaAdapter,
     "mega_leiloes": MegaLeiloesAdapter,
