@@ -809,6 +809,86 @@
         }
       ],
       "detected_at": "2026-12-02T11:35:55-03:00"
+    },
+    {
+      "property_id": "424216a3d48bedbeed22",
+      "city": "Balneário Camboriú",
+      "source_ids": [
+        "donizette"
+      ],
+      "changes": [
+        {
+          "field": "source_listing_urls",
+          "before": [
+            "https://www.donizetteleiloes.com.br/eventos/leilao/apartamento-duplex-com-area-total-de-378-5633m-no-edificio-residencial-quefren-em-balneario-camboriu-sc/lote/11907/apartamento-duplex-com-area-total-de-378-5633m-no-edificio-residencial-quefren-em-balneario-camboriu-sc"
+          ],
+          "after": [
+            "https://www.donizetteleiloes.com.br/eventos/leilao/apartamento-duplex-com-area-total-de-378-5633m-no-edificio-residencial-quefren-em-balneario-camboriu-sc/lote/11907/apartamento-duplex-com-area-total-de-378-5633m-no-edificio-residencial-quefren-em-balneario-camboriu-sc",
+            "https://www.donizetteleiloes.com.br/eventos/leilao/apartamento-duplex-area-total-378m-no-edificio-residencial-quefren-rua-2-500-centro-em-balneario-camboriu-sc/lote/11907/apartamento-duplex-com-area-total-de-378-5633m-no-edificio-residencial-quefren-em-balneario-camboriu-sc"
+          ]
+        },
+        {
+          "field": "official_url",
+          "before": "https://www.donizetteleiloes.com.br/eventos/leilao/apartamento-duplex-com-area-total-de-378-5633m-no-edificio-residencial-quefren-em-balneario-camboriu-sc/lote/11907/apartamento-duplex-com-area-total-de-378-5633m-no-edificio-residencial-quefren-em-balneario-camboriu-sc",
+          "after": "https://www.donizetteleiloes.com.br/eventos/leilao/apartamento-duplex-area-total-378m-no-edificio-residencial-quefren-rua-2-500-centro-em-balneario-camboriu-sc/lote/11907/apartamento-duplex-com-area-total-de-378-5633m-no-edificio-residencial-quefren-em-balneario-camboriu-sc"
+        }
+      ],
+      "detected_at": "2026-12-03T08:06:14-03:00"
+    },
+    {
+      "property_id": "967ff53d1e4a716a9691",
+      "city": "Balneário Camboriú",
+      "source_ids": [
+        "donizette"
+      ],
+      "changes": [
+        {
+          "field": "status",
+          "before": "unknown",
+          "after": "active"
+        }
+      ],
+      "detected_at": "2026-12-03T08:06:14-03:00"
+    },
+    {
+      "property_id": "405fd87a477b31337731",
+      "city": "Joinville",
+      "source_ids": [
+        "donizette"
+      ],
+      "changes": [
+        {
+          "field": "source_listing_urls",
+          "before": [
+            "https://www.donizetteleiloes.com.br/eventos/leilao/terreno-urbano-com-450-00-m-no-loteamento-jardim-panorama-em-joinville-sc/lote/11903/terreno-urbano-com-450-00-m-no-loteamento-jardim-panorama-em-joinville-sc"
+          ],
+          "after": [
+            "https://www.donizetteleiloes.com.br/eventos/leilao/terreno-urbano-com-450-00-m-no-loteamento-jardim-panorama-em-joinville-sc/lote/11903/terreno-urbano-com-450-00-m-no-loteamento-jardim-panorama-em-joinville-sc",
+            "https://www.donizetteleiloes.com.br/eventos/leilao/terreno-urbano-450m-no-loteamento-jardim-panorama-em-joinville-sc/lote/11903/terreno-urbano-com-450-00-m-no-loteamento-jardim-panorama-em-joinville-sc"
+          ]
+        },
+        {
+          "field": "official_url",
+          "before": "https://www.donizetteleiloes.com.br/eventos/leilao/terreno-urbano-com-450-00-m-no-loteamento-jardim-panorama-em-joinville-sc/lote/11903/terreno-urbano-com-450-00-m-no-loteamento-jardim-panorama-em-joinville-sc",
+          "after": "https://www.donizetteleiloes.com.br/eventos/leilao/terreno-urbano-450m-no-loteamento-jardim-panorama-em-joinville-sc/lote/11903/terreno-urbano-com-450-00-m-no-loteamento-jardim-panorama-em-joinville-sc"
+        }
+      ],
+      "detected_at": "2026-12-03T08:06:14-03:00"
+    },
+    {
+      "property_id": "de371896c419558a0b13",
+      "city": "Rio do Sul",
+      "source_ids": [
+        "central_sul"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-03T08:06:14-03:00"
     }
   ]
 }
