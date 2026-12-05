@@ -1900,6 +1900,57 @@
           "detected_at": "2026-12-04T08:22:54-03:00"
         }
       ]
+    },
+    {
+      "run_id": "3eeb4366-6bac-44ae-aa50-166f9b51bbfa",
+      "detected_at": "2026-12-05T09:33:29-03:00",
+      "changes": [
+        {
+          "property_id": "95206089729eb10ce11b",
+          "city": "Barra Velha",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-12-05T09:33:29-03:00"
+        },
+        {
+          "property_id": "3ec07dc11fd1af05a147",
+          "city": "Penha",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-12-05T09:33:29-03:00"
+        },
+        {
+          "property_id": "d1378a2107f6cfccc794",
+          "city": "Rio do Sul",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-12-05T09:33:29-03:00"
+        }
+      ]
     }
   ]
 }

@@ -1,21 +1,22 @@
 {
-  "checked_at": "2026-12-04T08:23:07-03:00",
-  "total_listings": 119,
-  "listings_with_images": 115,
+  "checked_at": "2026-12-05T09:33:55-03:00",
+  "total_listings": 122,
+  "listings_with_images": 118,
   "recovered_ids": [],
   "missing_image_ids": [
     "c12b2778236e958bfd40",
-    "ec0762dfdbebfdbed9b6",
     "dff52e1a5cffa71ca249",
+    "ec0762dfdbebfdbed9b6",
     "f4e1c13a5ed19c4f3fc5"
   ],
   "errors": [
     {
       "source_id": "validation",
-      "message": "Recuperações descartadas por identidade/fotos compartilhadas; placeholders preservados para registros sem foto verificável."
+      "message": "Recuperações sem confirmação de identidade descartadas; galerias anteriores preservadas e quatro placeholders mantidos."
     }
   ],
-  "recovered_candidate_ids": [
+  "validation_note": "Relatório reconciliado com a base válida preservada após isolamento de observações divergentes.",
+  "discarded_recovery_ids": [
     "c12b2778236e958bfd40",
     "ec0762dfdbebfdbed9b6",
     "5d221589d1966d793db1"

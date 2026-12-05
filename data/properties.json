@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:23:07-03:00",
+  "updated_at": "2026-12-05T09:33:29-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -2343,6 +2343,87 @@
         "raw_text": "Terreno 2 Áreas 1 com 35.951,47m2 e outra com 17.178,53m2 📍 Barra Velha, SC R$ 15.886.326,00"
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
+    },
+    {
+      "id": "95206089729eb10ce11b",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [
+        "3219750"
+      ],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3219750-terreno-urbano-barra-velha"
+      ],
+      "city": "Barra Velha",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 206066.46,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3219750-terreno-urbano-barra-velha",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3219750/0.jpg?w=800",
+        "https://hasta.com.br/foto/3219750/0.jpg",
+        "https://hasta.com.br/foto/3219750/1.jpg",
+        "https://hasta.com.br/foto/3219750/2.jpg",
+        "https://hasta.com.br/foto/3219750/3.jpg",
+        "https://hasta.com.br/foto/3219750/4.jpg",
+        "https://hasta.com.br/foto/3219750/5.jpg",
+        "https://hasta.com.br/foto/3219750/6.jpg",
+        "https://hasta.com.br/foto/3219750/7.jpg"
+      ],
+      "first_seen_at": "2026-12-05T09:26:37-03:00",
+      "last_checked_at": "2026-12-05T09:26:37-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3219750-terreno-urbano-barra-velha",
+        "is_aggregator": true,
+        "raw_text": "Terreno Terreno Urbano Barra Velha 📍 Barra Velha, SC R$ 206.066,46"
+      },
+      "newly_discovered_at": "2026-12-05T09:33:29-03:00"
     },
     {
       "id": "9aa8119afdf3392e3403",
@@ -9331,6 +9412,80 @@
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
     {
+      "id": "3ec07dc11fd1af05a147",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [
+        "3199433"
+      ],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3199433-penha-sc-apartamento-118-19-m2"
+      ],
+      "city": "Penha",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 1885630.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3199433-penha-sc-apartamento-118-19-m2",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3199433/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-05T09:26:52-03:00",
+      "last_checked_at": "2026-12-05T09:26:52-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3199433-penha-sc-apartamento-118-19-m2",
+        "is_aggregator": true,
+        "raw_text": "Apartamento PENHA (SC): APARTAMENTO 118,19 M² 📍 Penha, SC R$ 1.885.630,00"
+      },
+      "newly_discovered_at": "2026-12-05T09:33:29-03:00"
+    },
+    {
       "id": "5db4271081c22acaff5e",
       "source_ids": [
         "hasta"
@@ -9968,6 +10123,82 @@
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
     {
+      "id": "d1378a2107f6cfccc794",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [
+        "3178790"
+      ],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3178790-apartamento-no-jardim-america-rio-do-sul-sc"
+      ],
+      "city": "Rio do Sul",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 472000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3178790-apartamento-no-jardim-america-rio-do-sul-sc",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3178790/0.jpg?w=800",
+        "https://hasta.com.br/foto/3178790/0.jpg",
+        "https://hasta.com.br/foto/3178790/1.jpg"
+      ],
+      "first_seen_at": "2026-12-05T09:27:49-03:00",
+      "last_checked_at": "2026-12-05T09:27:49-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unknown",
+        "auctioneer": "unknown",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3178790-apartamento-no-jardim-america-rio-do-sul-sc",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento no Jardim América, Rio Do Sul SC 📍 Rio do Sul, SC R$ 472.000,00"
+      },
+      "newly_discovered_at": "2026-12-05T09:33:29-03:00"
+    },
+    {
       "id": "de371896c419558a0b13",
       "source_ids": [
         "central_sul"
@@ -10521,8 +10752,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.34,
-      "finished_at": "2026-12-04T08:01:24-03:00"
+      "duration_seconds": 1.17,
+      "finished_at": "2026-12-05T09:18:05-03:00"
     },
     {
       "source_id": "caixa",
@@ -10541,8 +10772,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.37,
-      "finished_at": "2026-12-04T08:01:29-03:00"
+      "duration_seconds": 7.12,
+      "finished_at": "2026-12-05T09:18:12-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -10561,9 +10792,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 38.78,
-      "finished_at": "2026-12-04T08:02:08-03:00",
-      "last_success_at": "2026-12-04T08:02:08-03:00"
+      "duration_seconds": 41.02,
+      "finished_at": "2026-12-05T09:18:54-03:00",
+      "last_success_at": "2026-12-05T09:18:54-03:00"
     },
     {
       "source_id": "superbid",
@@ -10582,8 +10813,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.52,
-      "finished_at": "2026-12-04T08:02:08-03:00"
+      "duration_seconds": 0.76,
+      "finished_at": "2026-12-05T09:18:54-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -10602,9 +10833,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 7.54,
-      "finished_at": "2026-12-04T08:02:16-03:00",
-      "last_success_at": "2026-12-04T08:02:16-03:00"
+      "duration_seconds": 8.88,
+      "finished_at": "2026-12-05T09:19:03-03:00",
+      "last_success_at": "2026-12-05T09:19:03-03:00"
     },
     {
       "source_id": "duarte",
@@ -10623,9 +10854,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 24.29,
-      "finished_at": "2026-12-04T08:02:40-03:00",
-      "last_success_at": "2026-12-04T08:02:40-03:00"
+      "duration_seconds": 30.14,
+      "finished_at": "2026-12-05T09:19:34-03:00",
+      "last_success_at": "2026-12-05T09:19:34-03:00"
     },
     {
       "source_id": "zampieri",
@@ -10644,9 +10875,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.43,
-      "finished_at": "2026-12-04T08:02:47-03:00",
-      "last_success_at": "2026-12-04T08:02:47-03:00"
+      "duration_seconds": 7.27,
+      "finished_at": "2026-12-05T09:19:41-03:00",
+      "last_success_at": "2026-12-05T09:19:41-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -10665,9 +10896,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 4.24,
-      "finished_at": "2026-12-04T08:02:51-03:00",
-      "last_success_at": "2026-12-04T08:02:51-03:00"
+      "duration_seconds": 5.52,
+      "finished_at": "2026-12-05T09:19:46-03:00",
+      "last_success_at": "2026-12-05T09:19:46-03:00"
     },
     {
       "source_id": "freitas",
@@ -10686,9 +10917,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 22.29,
-      "finished_at": "2026-12-04T08:03:13-03:00",
-      "last_success_at": "2026-12-04T08:03:13-03:00"
+      "duration_seconds": 12.97,
+      "finished_at": "2026-12-05T09:19:59-03:00",
+      "last_success_at": "2026-12-05T09:19:59-03:00"
     },
     {
       "source_id": "comprei",
@@ -10707,8 +10938,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.22,
-      "finished_at": "2026-12-04T08:03:15-03:00"
+      "duration_seconds": 1.62,
+      "finished_at": "2026-12-05T09:20:01-03:00"
     },
     {
       "source_id": "sampaio",
@@ -10727,9 +10958,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 57.47,
-      "finished_at": "2026-12-04T08:10:12-03:00",
-      "last_success_at": "2026-12-04T08:10:12-03:00"
+      "duration_seconds": 55.25,
+      "finished_at": "2026-12-05T09:20:56-03:00",
+      "last_success_at": "2026-12-05T09:20:56-03:00"
     },
     {
       "source_id": "machado",
@@ -10748,30 +10979,30 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.45,
-      "finished_at": "2026-12-04T08:10:24-03:00",
-      "last_success_at": "2026-12-04T08:10:24-03:00"
+      "duration_seconds": 8.41,
+      "finished_at": "2026-12-05T09:21:05-03:00",
+      "last_success_at": "2026-12-05T09:21:05-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
       "status": "success",
       "pages_read": 12,
-      "listings_found": 132,
+      "listings_found": 134,
       "error": null,
       "listings_by_city": {
-        "Joinville": 82,
+        "Joinville": 81,
         "Balneário Camboriú": 23,
         "Balneário Piçarras": 0,
-        "Barra Velha": 7,
-        "Penha": 5,
+        "Barra Velha": 8,
+        "Penha": 6,
         "Navegantes": 2,
-        "Rio do Sul": 9,
+        "Rio do Sul": 10,
         "São Francisco do Sul": 4
       },
-      "duration_seconds": 463.82,
-      "finished_at": "2026-12-04T08:18:08-03:00",
-      "last_success_at": "2026-12-04T08:18:08-03:00"
+      "duration_seconds": 446.63,
+      "finished_at": "2026-12-05T09:28:32-03:00",
+      "last_success_at": "2026-12-05T09:28:32-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -10790,15 +11021,15 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 53.54,
-      "finished_at": "2026-12-04T08:19:01-03:00",
-      "last_success_at": "2026-12-04T08:19:01-03:00"
+      "duration_seconds": 54.85,
+      "finished_at": "2026-12-05T09:29:27-03:00",
+      "last_success_at": "2026-12-05T09:29:27-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
       "name": "Leiloeiro Público",
       "status": "partial",
-      "pages_read": 82,
+      "pages_read": 81,
       "listings_found": 6,
       "error": "1 páginas de leilão não expuseram links de lotes reconhecíveis.",
       "listings_by_city": {
@@ -10811,9 +11042,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 1
       },
-      "duration_seconds": 124.69,
-      "finished_at": "2026-12-04T08:21:06-03:00",
-      "last_success_at": "2026-12-04T08:21:06-03:00"
+      "duration_seconds": 128.8,
+      "finished_at": "2026-12-05T09:31:36-03:00",
+      "last_success_at": "2026-12-05T09:31:36-03:00"
     },
     {
       "source_id": "donizette",
@@ -10832,9 +11063,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 70.33,
-      "finished_at": "2026-12-04T08:22:17-03:00",
-      "last_success_at": "2026-12-04T08:22:17-03:00"
+      "duration_seconds": 69.19,
+      "finished_at": "2026-12-05T09:32:45-03:00",
+      "last_success_at": "2026-12-05T09:32:45-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -10853,9 +11084,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.41,
-      "finished_at": "2026-12-04T08:22:36-03:00",
-      "last_success_at": "2026-12-04T08:22:36-03:00"
+      "duration_seconds": 22.46,
+      "finished_at": "2026-12-05T09:33:08-03:00",
+      "last_success_at": "2026-12-05T09:33:08-03:00"
     },
     {
       "source_id": "central_sul",
@@ -10874,9 +11105,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 17.84,
-      "finished_at": "2026-12-04T08:22:54-03:00",
-      "last_success_at": "2026-12-04T08:22:54-03:00"
+      "duration_seconds": 21.22,
+      "finished_at": "2026-12-05T09:33:29-03:00",
+      "last_success_at": "2026-12-05T09:33:29-03:00"
     }
   ]
 }
