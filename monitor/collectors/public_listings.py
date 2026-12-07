@@ -55,7 +55,7 @@ class PublicListingsAdapter(SiteAdapter):
         events = []
         pattern = (r'([123])[º°ªo]?\s*(?:Leil[aã]o|Pra[cç]a)\s*:?\s*'
                    r'(?:dia\s*)?(\d{2}/\d{2}/\d{4})\s*(?:[aà]s\s*)?'
-                   r'(\d{1,2}:\d{2})?(?:\s*h)?\s*(?:R\$\s*([\d.,]+))?')
+                   r'(\d{1,2}:\d{2})?(?:\s*h)?\s*(?:(?:Lance\s+(?:Inicial|M[ií]nimo)|Valor\s+leil[aã]o)\s*:?\s*)?(?:R\$\s*([\d.,]+))?')
         for stage, date, clock, amount in re.findall(pattern, text, re.I):
             try:
                 date = datetime.strptime(date, '%d/%m/%Y').date().isoformat()

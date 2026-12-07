@@ -103,7 +103,8 @@ class AstaveroAdapter(CoastalAdapter):
                 item['modality']='direct_sale'
                 if closing:
                     from datetime import datetime
-                    item['auction_events']=[{'date':datetime.strptime(closing[1],'%d/%m/%Y').date().isoformat(),'time':None,'stage':'direct_sale','minimum_bid_brl':item['current_minimum_bid_brl']}]
+                    clock=re.search(r'Venda direta:\s*'+re.escape(closing[1])+r'\s*(\d{1,2}:\d{2})',text,re.I)
+                    item['auction_events']=[{'date':datetime.strptime(closing[1],'%d/%m/%Y').date().isoformat(),'time':clock[1] if clock else None,'stage':'direct_sale','minimum_bid_brl':item['current_minimum_bid_brl']}]
         return item
 
     def listing_text(self,page):

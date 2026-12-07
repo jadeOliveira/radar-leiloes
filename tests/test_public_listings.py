@@ -148,3 +148,10 @@ class NavegantesSourcesTests(unittest.TestCase):
             page.set_content('<ul class="lote-thumbs"><li><a data-size="1920x1080" href="https://photos.test/own.jpg"></a></li></ul><a data-size="1920x1080" href="https://photos.test/other.jpg"></a>')
             self.assertEqual(extract_property_images(page,'je'),['https://photos.test/own.jpg'])
             browser.close()
+
+class ExplicitRoundLabelTests(unittest.TestCase):
+    def test_initial_bid_label_between_date_and_price(self):
+        p=adapter('daniel_garcia').parse_listing('https://danielgarcialeiloes.com.br/item/81339/detalhes',
+            'Terreno Itapema/SC Data 1º Leilão: 25/01/2027 15:15 Lance Inicial: R$782.000,00 Data 2º Leilão: 01/02/2027 15:15 Lance Inicial: R$391.000,00',
+            '2026-12-07T15:00:00-03:00')
+        self.assertEqual([e['minimum_bid_brl'] for e in p['auction_events']],[782000,391000])
