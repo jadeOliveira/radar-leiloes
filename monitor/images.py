@@ -4,7 +4,7 @@ from __future__ import annotations
 
 def extract_property_images(page, source_id: str) -> list[str]:
     scoped_galleries = {
-        "je": ".div-fotos a[data-size]",
+        "je": ".lote-thumbs a[data-size]",
         "brasil_sul": '#carouselImgsLoteGrande a[rel^="prettyPhoto"]',
         "capta": ".splide__slide img",
         "baldissera": "app-pregao .swiper-slide img",

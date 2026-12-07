@@ -129,3 +129,22 @@ class NavegantesSourcesTests(unittest.TestCase):
             '2026-12-07T14:00:00-03:00')
         self.assertEqual(p['validation_status'],'nao_verificado')
         self.assertIsNone(p['official_url'])
+
+    def test_je_detail_does_not_include_unrelated_navigation(self):
+        class Page:
+            url='https://www.jeleiloes.com.br/oferta/leilao/imoveis/casas/2917/id-42358/imovel'
+            def content(self):
+                return '<script>var lote = {"aid":42358,"titulo":"Imóvel em Navegantes/SC","descricao":"Casa &amp; terreno","valorMinimo":"608799.18"}; var leilao = {"statusString":"Aberto para lances"};</script>'
+            def locator(self,selector):return self
+            def inner_text(self):return '1º Leilão: 21/01/2027 - Encerramento a partir das 10:00 VEÍCULOS MOTOCICLETA SUCATA'
+        text=adapter('je').listing_text(Page())
+        self.assertIn('Casa & terreno',text)
+        self.assertNotIn('MOTOCICLETA',text)
+        self.assertIn('R$ 608799,18',text)
+
+    def test_je_photos_are_taken_only_from_the_lot_thumbnails(self):
+        with sync_playwright() as p:
+            browser=p.chromium.launch();page=browser.new_page()
+            page.set_content('<ul class="lote-thumbs"><li><a data-size="1920x1080" href="https://photos.test/own.jpg"></a></li></ul><a data-size="1920x1080" href="https://photos.test/other.jpg"></a>')
+            self.assertEqual(extract_property_images(page,'je'),['https://photos.test/own.jpg'])
+            browser.close()

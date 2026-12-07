@@ -24,10 +24,10 @@ class JEAdapter(CoastalAdapter):
         return next((x['href'] for x in links if x['text']==str(current+1)),None)
 
     def listing_text(self,page):
-        html=page.content();data={}
+        page_html=page.content();data={}
         for key in ('leilao','lote'):
-            match=re.search(r'var '+key+r'\s*=\s*(\{)',html)
-            if match:data[key]=json.JSONDecoder().raw_decode(html[match.start(1):])[0]
+            match=re.search(r'var '+key+r'\s*=\s*(\{)',page_html)
+            if match:data[key]=json.JSONDecoder().raw_decode(page_html[match.start(1):])[0]
         lot=data.get('lote',{});auction=data.get('leilao',{})
         # Use the public lot payload also rendered in the visible price table.
         def br(value):return f'{float(value):.2f}'.replace('.',',')
