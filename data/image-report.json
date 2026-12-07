@@ -1,8 +1,10 @@
 {
-  "checked_at": "2026-12-07T13:35:23-03:00",
-  "total_listings": 128,
-  "listings_with_images": 122,
-  "recovered_ids": [],
+  "checked_at": "2026-12-07T14:57:34-03:00",
+  "total_listings": 130,
+  "listings_with_images": 124,
+  "recovered_ids": [
+    "1e983c6ae7ecf0c4b1fa"
+  ],
   "missing_image_ids": [
     "258ad2955eb080d86d9b",
     "cc82fdfc9650e4cfabce",
@@ -36,5 +38,5 @@
   "discarded_recovery_ids": [
     "5d221589d1966d793db1"
   ],
-  "validation_note": "Fotos anteriores preservadas; Daux e Baldissera só publicam placeholder porque não há foto verificável do próprio imóvel."
+  "validation_note": "Galerias anteriores preservadas; fotos da JE recuperadas exclusivamente no próprio lote; Capta continua fonte complementar não verificada."
 }
