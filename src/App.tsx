@@ -137,7 +137,7 @@ export default function App() {
   const properties = (data.properties ?? []).filter(isRealEstate);
   const sourceNameById = new Map((data.sources ?? []).map((source) => [source.source_id, source.name] as const));
   const sourceLabels: Record<string, string> = { muller_leiloes: 'Müller Leilões', mazzolli: 'Mazzolli Leilões', imoveisfaixa: 'ImóveisFaixa', nucleo: 'Núcleo Leilões', leilaoimovel: 'Leilão Imóvel' };
-  const cities = data.cities?.length ? data.cities : [...new Set(properties.map((item) => item.city).filter(Boolean))].sort();
+  const cities = [...new Set([...monitorConfig.cities, ...(data.cities ?? []), ...properties.map((item) => item.city).filter(Boolean)])];
   const types = [...new Set(properties.map((item) => item.property_type).filter(Boolean))].sort() as string[];
   const filtered = useMemo(() => {
     const matchesScope = (item: Property) => {

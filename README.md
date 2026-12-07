@@ -72,3 +72,7 @@ Os novos adaptadores usam o identificador do lote da URL, reconhecem variantes d
 ### Cobertura de Navegantes — 07/12/2026
 
 O monitor passa a 26 fontes: JE Leilões e Brasil Sul Leilões entram como portais oficiais; Capta entra como fonte complementar para Navegantes, sem validar anúncios da Caixa automaticamente. A JE percorre destaques públicos e todas as páginas do catálogo de imóveis; usa o identificador público do lote e os valores explícitos de cada praça. O filtro final distingue o município de Navegantes/SC de bairros homônimos em outros estados. Fotos permanecem restritas às galerias dos anúncios.
+
+### Itapema — 07/12/2026
+
+Itapema integra as cidades monitoradas diariamente, totalizando nove municípios. O filtro de cidades também considera a configuração atual, inclusive antes da primeira descoberta. Meia Praia em Itapema e Meia Praia em Navegantes permanecem vinculadas aos respectivos municípios, conforme a fonte de cada anúncio.
