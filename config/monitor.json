@@ -236,6 +236,37 @@
       "listing_id_pattern": "/lote_id/(\\d+)",
       "enabled": true,
       "adapter": "delucca"
+    },
+    {
+      "id": "je",
+      "name": "JE Leilões",
+      "url": "https://www.jeleiloes.com.br/",
+      "host": "www.jeleiloes.com.br",
+      "path_pattern": "/ofertas?/leilao/imoveis/",
+      "listing_id_pattern": "/(?:id-)?(\\d+)/[^/]+$",
+      "enabled": true,
+      "adapter": "je"
+    },
+    {
+      "id": "brasil_sul",
+      "name": "Brasil Sul Leilões",
+      "url": "https://www.brasilsulleiloes.com.br/lotes/imovel",
+      "host": "www.brasilsulleiloes.com.br",
+      "path_pattern": "/item/\\d+/detalhes$",
+      "listing_id_pattern": "/item/(\\d+)/",
+      "enabled": true,
+      "adapter": "brasil_sul"
+    },
+    {
+      "id": "capta",
+      "name": "Capta — Navegantes (fonte complementar)",
+      "url": "https://captaleiloes.com.br/encontre-seu-imovel?s=Navegantes",
+      "host": "captaleiloes.com.br",
+      "path_pattern": "/imovel/[^/]+/[^/]+/[^/]+-\\d+$",
+      "listing_id_pattern": "-(\\d+)$",
+      "enabled": true,
+      "adapter": "capta",
+      "is_aggregator": true
     }
   ]
 }

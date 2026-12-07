@@ -68,3 +68,7 @@ Os novos adaptadores usam o identificador do lote na URL para estabilidade, cons
 São 23 fontes habilitadas, incluindo Daux, Andréa Baldissera, Junkes, Damiani e De Lucca. Daux percorre a agenda pública e os lotes de cada leilão; Junkes e De Lucca usam os catálogos de imóveis. Baldissera e Damiani percorrem o catálogo público “Abertos”, incluindo carregamento adicional, e abrem os lotes das cidades configuradas. Fontes sem ofertas continuam monitoradas e registram resultado vazio. A preferência por Balneário Piçarras orienta a cobertura, sem excluir as demais cidades configuradas.
 
 Os novos adaptadores usam o identificador do lote da URL, reconhecem variantes do nome de Piçarras e restringem fotos à galeria do anúncio. Campos ambíguos permanecem nulos e anúncios repetidos em mais de uma praça/fonte exigem conciliação antes da publicação.
+
+### Cobertura de Navegantes — 07/12/2026
+
+O monitor passa a 26 fontes: JE Leilões e Brasil Sul Leilões entram como portais oficiais; Capta entra como fonte complementar para Navegantes, sem validar anúncios da Caixa automaticamente. A JE percorre destaques públicos e todas as páginas do catálogo de imóveis; usa o identificador público do lote e os valores explícitos de cada praça. O filtro final distingue o município de Navegantes/SC de bairros homônimos em outros estados. Fotos permanecem restritas às galerias dos anúncios.

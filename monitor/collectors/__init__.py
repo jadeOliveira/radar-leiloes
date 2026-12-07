@@ -1,3 +1,4 @@
+from .navegantes import JEAdapter, BrasilSulAdapter, CaptaAdapter
 from .coastal import DauxAdapter, AstaveroAdapter, JunkesAdapter, DeLuccaAdapter
 from .public_listings import DonizetteAdapter, DanielGarciaAdapter, CentralSulAdapter
 from .base import SiteAdapter
@@ -18,6 +19,9 @@ from .superbid import SuperbidAdapter
 from .zampieri import ZampieriAdapter
 
 ADAPTERS = {
+    "je": JEAdapter,
+    "brasil_sul": BrasilSulAdapter,
+    "capta": CaptaAdapter,
     "daux": DauxAdapter,
     "baldissera": AstaveroAdapter,
     "damiani": AstaveroAdapter,

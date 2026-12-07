@@ -104,3 +104,28 @@ class CoastalParsingTests(unittest.TestCase):
             'Terreno Balneário Camboriú/SC RETIRADO 1º Leilão: 10/12/2026 16:00 Valor leilão: R$ 100.000,00',
             '2026-12-07T13:00:00-03:00')
         self.assertEqual(item['status'],'suspended')
+
+class NavegantesSourcesTests(unittest.TestCase):
+    def test_je_two_rounds_keep_explicit_dates_prices_and_identity(self):
+        a=adapter('je')
+        text=('Casa Imóvel em Navegantes/SC Identificador JE: 42358 Avaliação: R$ 1217598,35 '
+              'Primeiro lance JE: R$ 1217598,35 Segundo lance JE: R$ 608799,18 Lance Mínimo: R$ 608799,18 '
+              'Aberto para lances 1º Leilão: 21/01/2027 - Encerramento a partir das 10:00 '
+              '2º Leilão: 21/01/2027 - Encerramento a partir das 14:00')
+        first=a.parse_listing('https://www.jeleiloes.com.br/ofertas/leilao/imoveis/casas/42358/42679/imovel',text,'2026-12-07T14:00:00-03:00')
+        second=a.parse_listing('https://www.jeleiloes.com.br/oferta/leilao/imoveis/casas/2917/id-42358/imovel',text,'2026-12-08T14:00:00-03:00')
+        self.assertEqual(first['id'],second['id'])
+        self.assertEqual(first['current_minimum_bid_brl'],608799.18)
+        self.assertEqual([e['time'] for e in first['auction_events']],['10:00','14:00'])
+        self.assertEqual(first['property_type'],'Casa')
+
+    def test_navegantes_neighborhood_in_other_state_is_not_the_city(self):
+        self.assertIsNone(adapter('capta').parse_listing('https://captaleiloes.com.br/imovel/rs/porto-alegre/apartamento-1',
+            'Apartamento Porto Alegre/RS Bairro Navegantes R$ 100.000,00','2026-12-07T14:00:00-03:00'))
+
+    def test_capta_keeps_unverified_until_confirmation_at_bank(self):
+        p=adapter('capta').parse_listing('https://captaleiloes.com.br/imovel/sc/navegantes/apartamento-3083435',
+            'Apartamento em Navegantes/SC 1ª Praça: 14/12/2026 10:00 R$ 884.000,00',
+            '2026-12-07T14:00:00-03:00')
+        self.assertEqual(p['validation_status'],'nao_verificado')
+        self.assertIsNone(p['official_url'])
