@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T09:33:29-03:00",
+  "updated_at": "2026-12-07T08:09:28-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -5579,6 +5579,79 @@
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
     {
+      "id": "76872ff95863dd2e0332",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [
+        "3274251"
+      ],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3274251-joinville-sc-rua-leopoldo-fischer-266-apartamento-no-203-do-bloco-a-matricula"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 720900.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3274251-joinville-sc-rua-leopoldo-fischer-266-apartamento-no-203-do-bloco-a-matricula",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://ged.pestanaleiloes.com.br/ged/21524199.jpg"
+      ],
+      "first_seen_at": "2026-12-07T08:05:16-03:00",
+      "last_checked_at": "2026-12-07T08:05:16-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3274251-joinville-sc-rua-leopoldo-fischer-266-apartamento-no-203-do-bloco-a-matricula",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Joinville sc rua leopoldo fischer 266 apartamento nº 203 do bloco a, matrícula:16.150 / 16.151 📍 Joinville, SC R$ 720.900,00"
+      },
+      "newly_discovered_at": "2026-12-07T08:09:28-03:00"
+    },
+    {
       "id": "776d44aeddf9690afd9f",
       "source_ids": [
         "hasta"
@@ -6423,6 +6496,79 @@
         "raw_text": "Apartamento DIREITOS DE CRÉDITOS SOBRE APARTAMENTO NO BAIRRO JARDIM PARAÍSO EM JOINVILLE/SC - Lote 001 (ID 8891) 📍 Joinville, SC R$ 52.500,00"
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
+    },
+    {
+      "id": "9fbe2a4a0b8728151797",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [
+        "1019096"
+      ],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/1019096-eneas-carrilho-de-vasconcelos-neto-terreno-com-galpoes-para-industrias-area-tota"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": 6000.0,
+      "area_total_m2": 24597.26,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 14280000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/1019096-eneas-carrilho-de-vasconcelos-neto-terreno-com-galpoes-para-industrias-area-tota",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/9b/9b35a809d0a292d4258b36857716764c4b06dceee90df07ff760ba270b157cf7.jpg"
+      ],
+      "first_seen_at": "2026-12-07T08:05:13-03:00",
+      "last_checked_at": "2026-12-07T08:05:13-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/1019096-eneas-carrilho-de-vasconcelos-neto-terreno-com-galpoes-para-industrias-area-tota",
+        "is_aggregator": true,
+        "raw_text": "Terreno Enéas Carrilho de Vasconcelos Neto - Terreno com Galpões para Industrias Area total 24.597,26 m² e 6.000 M² em edificações 📍 Joinville, SC R$ 14.280.000,00"
+      },
+      "newly_discovered_at": "2026-12-07T08:09:28-03:00"
     },
     {
       "id": "a0f6aa3ed62d62d86348",
@@ -10752,8 +10898,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.17,
-      "finished_at": "2026-12-05T09:18:05-03:00"
+      "duration_seconds": 0.16,
+      "finished_at": "2026-12-07T08:02:48-03:00"
     },
     {
       "source_id": "caixa",
@@ -10772,8 +10918,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 7.12,
-      "finished_at": "2026-12-05T09:18:12-03:00"
+      "duration_seconds": 2.74,
+      "finished_at": "2026-12-07T08:02:51-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -10792,9 +10938,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 41.02,
-      "finished_at": "2026-12-05T09:18:54-03:00",
-      "last_success_at": "2026-12-05T09:18:54-03:00"
+      "duration_seconds": 26.62,
+      "finished_at": "2026-12-07T08:03:18-03:00",
+      "last_success_at": "2026-12-07T08:03:18-03:00"
     },
     {
       "source_id": "superbid",
@@ -10813,8 +10959,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.76,
-      "finished_at": "2026-12-05T09:18:54-03:00"
+      "duration_seconds": 0.39,
+      "finished_at": "2026-12-07T08:03:18-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -10833,9 +10979,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.88,
-      "finished_at": "2026-12-05T09:19:03-03:00",
-      "last_success_at": "2026-12-05T09:19:03-03:00"
+      "duration_seconds": 7.7,
+      "finished_at": "2026-12-07T08:03:26-03:00",
+      "last_success_at": "2026-12-07T08:03:26-03:00"
     },
     {
       "source_id": "duarte",
@@ -10854,9 +11000,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 30.14,
-      "finished_at": "2026-12-05T09:19:34-03:00",
-      "last_success_at": "2026-12-05T09:19:34-03:00"
+      "duration_seconds": 8.9,
+      "finished_at": "2026-12-07T08:03:35-03:00",
+      "last_success_at": "2026-12-07T08:03:35-03:00"
     },
     {
       "source_id": "zampieri",
@@ -10875,9 +11021,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 7.27,
-      "finished_at": "2026-12-05T09:19:41-03:00",
-      "last_success_at": "2026-12-05T09:19:41-03:00"
+      "duration_seconds": 5.08,
+      "finished_at": "2026-12-07T08:03:40-03:00",
+      "last_success_at": "2026-12-07T08:03:40-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -10896,9 +11042,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.52,
-      "finished_at": "2026-12-05T09:19:46-03:00",
-      "last_success_at": "2026-12-05T09:19:46-03:00"
+      "duration_seconds": 2.46,
+      "finished_at": "2026-12-07T08:03:42-03:00",
+      "last_success_at": "2026-12-07T08:03:42-03:00"
     },
     {
       "source_id": "freitas",
@@ -10917,9 +11063,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 12.97,
-      "finished_at": "2026-12-05T09:19:59-03:00",
-      "last_success_at": "2026-12-05T09:19:59-03:00"
+      "duration_seconds": 8.6,
+      "finished_at": "2026-12-07T08:03:51-03:00",
+      "last_success_at": "2026-12-07T08:03:51-03:00"
     },
     {
       "source_id": "comprei",
@@ -10938,8 +11084,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.62,
-      "finished_at": "2026-12-05T09:20:01-03:00"
+      "duration_seconds": 1.27,
+      "finished_at": "2026-12-07T08:03:52-03:00"
     },
     {
       "source_id": "sampaio",
@@ -10958,9 +11104,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 55.25,
-      "finished_at": "2026-12-05T09:20:56-03:00",
-      "last_success_at": "2026-12-05T09:20:56-03:00"
+      "duration_seconds": 52.58,
+      "finished_at": "2026-12-07T08:04:45-03:00",
+      "last_success_at": "2026-12-07T08:04:45-03:00"
     },
     {
       "source_id": "machado",
@@ -10979,30 +11125,30 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.41,
-      "finished_at": "2026-12-05T09:21:05-03:00",
-      "last_success_at": "2026-12-05T09:21:05-03:00"
+      "duration_seconds": 6.91,
+      "finished_at": "2026-12-07T08:04:52-03:00",
+      "last_success_at": "2026-12-07T08:04:52-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
-      "status": "success",
-      "pages_read": 12,
-      "listings_found": 134,
-      "error": null,
+      "status": "partial",
+      "pages_read": 1,
+      "listings_found": 26,
+      "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
       "listings_by_city": {
-        "Joinville": 81,
-        "Balneário Camboriú": 23,
+        "Joinville": 26,
+        "Balneário Camboriú": 0,
         "Balneário Piçarras": 0,
-        "Barra Velha": 8,
-        "Penha": 6,
-        "Navegantes": 2,
-        "Rio do Sul": 10,
-        "São Francisco do Sul": 4
+        "Barra Velha": 0,
+        "Penha": 0,
+        "Navegantes": 0,
+        "Rio do Sul": 0,
+        "São Francisco do Sul": 0
       },
-      "duration_seconds": 446.63,
-      "finished_at": "2026-12-05T09:28:32-03:00",
-      "last_success_at": "2026-12-05T09:28:32-03:00"
+      "duration_seconds": 26.61,
+      "finished_at": "2026-12-07T08:05:19-03:00",
+      "last_success_at": "2026-12-07T08:05:19-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -11021,17 +11167,17 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 54.85,
-      "finished_at": "2026-12-05T09:29:27-03:00",
-      "last_success_at": "2026-12-05T09:29:27-03:00"
+      "duration_seconds": 46.09,
+      "finished_at": "2026-12-07T08:06:05-03:00",
+      "last_success_at": "2026-12-07T08:06:05-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
       "name": "Leiloeiro Público",
-      "status": "partial",
+      "status": "success",
       "pages_read": 81,
       "listings_found": 6,
-      "error": "1 páginas de leilão não expuseram links de lotes reconhecíveis.",
+      "error": null,
       "listings_by_city": {
         "Joinville": 3,
         "Balneário Camboriú": 1,
@@ -11042,9 +11188,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 1
       },
-      "duration_seconds": 128.8,
-      "finished_at": "2026-12-05T09:31:36-03:00",
-      "last_success_at": "2026-12-05T09:31:36-03:00"
+      "duration_seconds": 111.7,
+      "finished_at": "2026-12-07T08:07:57-03:00",
+      "last_success_at": "2026-12-07T08:07:57-03:00"
     },
     {
       "source_id": "donizette",
@@ -11063,9 +11209,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 69.19,
-      "finished_at": "2026-12-05T09:32:45-03:00",
-      "last_success_at": "2026-12-05T09:32:45-03:00"
+      "duration_seconds": 55.72,
+      "finished_at": "2026-12-07T08:08:52-03:00",
+      "last_success_at": "2026-12-07T08:08:52-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -11084,9 +11230,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 22.46,
-      "finished_at": "2026-12-05T09:33:08-03:00",
-      "last_success_at": "2026-12-05T09:33:08-03:00"
+      "duration_seconds": 19.06,
+      "finished_at": "2026-12-07T08:09:12-03:00",
+      "last_success_at": "2026-12-07T08:09:12-03:00"
     },
     {
       "source_id": "central_sul",
@@ -11105,9 +11251,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 21.22,
-      "finished_at": "2026-12-05T09:33:29-03:00",
-      "last_success_at": "2026-12-05T09:33:29-03:00"
+      "duration_seconds": 16.45,
+      "finished_at": "2026-12-07T08:09:28-03:00",
+      "last_success_at": "2026-12-07T08:09:28-03:00"
     }
   ]
 }

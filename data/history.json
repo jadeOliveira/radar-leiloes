@@ -1909,6 +1909,36 @@
         }
       ],
       "detected_at": "2026-12-05T09:33:29-03:00"
+    },
+    {
+      "property_id": "9fbe2a4a0b8728151797",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-07T08:09:28-03:00"
+    },
+    {
+      "property_id": "76872ff95863dd2e0332",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-07T08:09:28-03:00"
     }
   ]
 }
