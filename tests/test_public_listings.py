@@ -97,3 +97,10 @@ class CoastalParsingTests(unittest.TestCase):
             page.set_content('<app-pregao><div class="swiper-slide"><img src="https://photos.test/own.jpg"></div></app-pregao><img src="https://photos.test/other.jpg">')
             self.assertEqual(extract_property_images(page,'baldissera'),['https://photos.test/own.jpg'])
             browser.close()
+
+    def test_withdrawn_property_is_not_active_due_to_future_round(self):
+        a=adapter('damiani')
+        item=a.parse_listing('https://www.damianileiloes.com.br/pregao/abc/def',
+            'Terreno Balneário Camboriú/SC RETIRADO 1º Leilão: 10/12/2026 16:00 Valor leilão: R$ 100.000,00',
+            '2026-12-07T13:00:00-03:00')
+        self.assertEqual(item['status'],'suspended')

@@ -87,8 +87,23 @@ class AstaveroAdapter(CoastalAdapter):
                     if match:event['minimum_bid_brl']=money(match[1])
             for stage in ('first','second'):
                 item[stage+'_minimum_bid_brl']=next((e['minimum_bid_brl'] for e in item['auction_events'] if e['stage']==stage and e['minimum_bid_brl'] is not None),None)
-            item['current_minimum_bid_brl']=item['second_minimum_bid_brl'] or item['first_minimum_bid_brl']
+            displayed=re.search(r'\bValor:\s*R\$\s*([\d.,]+)',text,re.I)
+            item['current_minimum_bid_brl']=item['second_minimum_bid_brl'] or item['first_minimum_bid_brl'] or (money(displayed[1]) if displayed else None)
             item['discount_on_appraisal_percent']=round((1-item['current_minimum_bid_brl']/item['appraisal_value_brl'])*100,2) if item['current_minimum_bid_brl'] and item['appraisal_value_brl'] else None
+            # Portal availability overrides future dates and historical rounds.
+            if re.search(r'\bRETIRADO\b',text,re.I):
+                item['status']='suspended'
+            elif re.search(r'\bABERTO\b',text,re.I):
+                item['status']='active'
+            if re.search(r'VENDA DIRETA',text.split('home')[0],re.I):
+                closing=re.search(r'(\d{2}/\d{2}/\d{4})',text.split('home')[0])
+                item['auction_events']=[]
+                item['first_minimum_bid_brl']=None
+                item['second_minimum_bid_brl']=None
+                item['modality']='direct_sale'
+                if closing:
+                    from datetime import datetime
+                    item['auction_events']=[{'date':datetime.strptime(closing[1],'%d/%m/%Y').date().isoformat(),'time':None,'stage':'direct_sale','minimum_bid_brl':item['current_minimum_bid_brl']}]
         return item
 
     def listing_text(self,page):
