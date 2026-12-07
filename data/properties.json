@@ -1,9 +1,10 @@
 {
-  "updated_at": "2026-12-07T14:59:15-03:00",
+  "updated_at": "2026-12-07T15:27:57-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
     "Balneário Camboriú",
+    "Itapema",
     "Balneário Piçarras",
     "Barra Velha",
     "Penha",
@@ -3070,6 +3071,193 @@
         "raw_text": "Casa Direitos Aquisitivos 📍 Barra Velha, SC R$ 155.782,70"
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
+    },
+    {
+      "id": "10d0c6f8cb9e95f549d3",
+      "source_ids": [
+        "damiani"
+      ],
+      "source_listing_ids": [
+        "6b089612bca1c66c1c4050cc"
+      ],
+      "source_listing_urls": [
+        "https://www.damianileiloes.com.br/pregao/6b089432ae54f5faf0f7608a/6b089612bca1c66c1c4050cc"
+      ],
+      "city": "Itapema",
+      "state": "SC",
+      "neighborhood": "Centro",
+      "address": "Rua 129-A-1, nº 86, apartamento 601 — Green Beach Residence",
+      "property_type": "Apartamento",
+      "area_privative_m2": 185.15,
+      "area_built_m2": null,
+      "area_total_m2": 227.99,
+      "registry_number": null,
+      "registry_office": "1º Ofício de Registro de Imóveis de Itapema/SC",
+      "auction_lot": null,
+      "auctioneer": "Damiani Leilões",
+      "seller": null,
+      "modality": "direct_sale",
+      "appraisal_value_brl": 2854143.62,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": 2854143.62,
+      "source_listing_price_brl": 2854143.62,
+      "discount_on_appraisal_percent": 0.0,
+      "auction_events": [
+        {
+          "date": "2026-12-10",
+          "time": "10:00",
+          "stage": "direct_sale",
+          "minimum_bid_brl": 2854143.62
+        }
+      ],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "active",
+      "official_url": "https://www.damianileiloes.com.br/pregao/6b089432ae54f5faf0f7608a/6b089612bca1c66c1c4050cc",
+      "source_listing_url": "https://www.damianileiloes.com.br/pregao/6b089432ae54f5faf0f7608a/6b089612bca1c66c1c4050cc",
+      "validation_status": "verified",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/damiani/6b089432ae54f5faf0f7608a/6b089612bca1c66c1c4050cc/02-1795725160000.jpg",
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/damiani/6b089432ae54f5faf0f7608a/6b089612bca1c66c1c4050cc/03-1795725160000.jpg",
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/damiani/6b089432ae54f5faf0f7608a/6b089612bca1c66c1c4050cc/01-1795725160000.jpg"
+      ],
+      "first_seen_at": "2026-12-07T15:26:51-03:00",
+      "last_checked_at": "2026-12-07T15:26:51-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "declared",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "declared",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "verified",
+        "address": "declared",
+        "neighborhood": "declared",
+        "registry_office": "declared",
+        "area_privative_m2": "declared",
+        "area_built_m2": "unknown",
+        "area_total_m2": "declared",
+        "seller": "unknown",
+        "payment_conditions": "unknown",
+        "auction_lot": "unknown"
+      },
+      "provenance": {
+        "source_id": "damiani",
+        "captured_from": "https://www.damianileiloes.com.br/pregao/6b089432ae54f5faf0f7608a/6b089612bca1c66c1c4050cc",
+        "is_aggregator": false,
+        "raw_text": "Apartamento e Vaga de Garagem em Itapema ITAPEMA - SC R$ 2.854.143,62 10/12/2026 ABERTO VENDA DIRETA home arrow_back Damiani Leilões Rogério Damiani Leiloeiro Oficial Matr. AARC 042 search account_circle more_vert ABERTO Oferta Data Valor Licitante Lote: ( 02 ) visibility VISITAS: 1147 APARTAMENTO E VAGA DE GARAGEM EM ITAPEMA Valor: R$ 2.854.143,62 Escolha sua oferta: R$ 2.854.143,62 R$ 2.864.143,62 R$ 2.879.143,62 keyboard_arrow_up keyboard_arrow_down CONFIRMA Programar oferta: R$ 2.869.143,62 keyboard_arrow_up keyboard_arrow_down PROGRAMAR Vai para lote no pregão first_page keyboard_arrow_left keyboard_arrow_right last_page 2/3 02 Aberto Apartamento e Vaga de Garagem em Itapema Início: 27/11 10:00 Encerra a partir: 10/12 10:00 Valor avaliação: R$ 2.854.143,62 attach_file Edital Descrição do bem Favoritos star 02) 01 (um) apartamento, matriculado sob o n.º 57.700, no Cartório do 1º Ofício do Registro de Imóveis da Comarca de Itapema /SC, correspondente à unidade n.º 601, sexto pavimento do Edifício Green Beach Residence, situado na rua 129-A-1, n.º 86, centro, em Itapema /SC, com a área privativa de 185,15 m², área de uso comum de 42,84 m², perfazendo a área total construída de 227,99 m², mais a vaga de garagem, matriculada sob o n.º 57.773, no Cartório do 1º Ofício do Registro de Imóveis da Comarca de Itapema /SC, corresponde a vaga dupla n.º 58/58ª, localizada no terceiro pavimento do mesmo edifício, com área privativa de 28,80 m², 36,60 m² de área de uso comum, perfazendo uma área total construída de 65,40 m². Lance mínimo: R$ 2.854.143,62 (dois milhões, oitocentos e cinquenta e quatro mil, cento e quarenta e três reais e sessenta e dois centavos). Pagamento Pagamento no prazo de 48 horas após a aceitação da proposta, diretamente ao comitente. Dados do leilão Disponibilidade: Aberto Venda direta: 10/12/2026 10:00 Local: Site Damiani Leilões Datas dos Leilões placeLocal do leilao placeLocal do bem Dados do Vendedor Nome/Razão Social: Unicred União Depositário: Unicred União Contato: Não se Aplica Cidade/UF: Itapema/SC Endereço: rua 129-A-1, n.º 86, centro, em Itapema /SC/ Visitação: Somente externamente Retirada: Não se aplica signal_wifi_statusbar_4_barON mailAvisos de leilões attributionInstitucional arrow_upward"
+      },
+      "newly_discovered_at": "2026-12-07T15:27:57-03:00"
+    },
+    {
+      "id": "754b9e093ca52a6f5b22",
+      "source_ids": [
+        "daniel_garcia"
+      ],
+      "source_listing_ids": [
+        "81339"
+      ],
+      "source_listing_urls": [
+        "https://danielgarcialeiloes.com.br/item/81339/detalhes"
+      ],
+      "city": "Itapema",
+      "state": "SC",
+      "neighborhood": "Casa Branca",
+      "address": "Rua 800 C, nº 301",
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": 252.0,
+      "registry_number": "714",
+      "registry_office": "2º Ofício de Registro de Imóveis de Balneário Camboriú/SC",
+      "auction_lot": null,
+      "auctioneer": "Daniel Garcia Leilões",
+      "seller": null,
+      "modality": "judicial",
+      "appraisal_value_brl": 782000.0,
+      "first_minimum_bid_brl": 782000.0,
+      "second_minimum_bid_brl": 391000.0,
+      "current_minimum_bid_brl": 782000.0,
+      "source_listing_price_brl": 391000.0,
+      "discount_on_appraisal_percent": 0.0,
+      "auction_events": [
+        {
+          "date": "2027-01-25",
+          "time": "15:15",
+          "minimum_bid_brl": 782000.0,
+          "stage": "first"
+        },
+        {
+          "date": "2027-02-01",
+          "time": "15:15",
+          "minimum_bid_brl": 391000.0,
+          "stage": "second"
+        }
+      ],
+      "commission_percent": 5.0,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "active",
+      "official_url": "https://danielgarcialeiloes.com.br/item/81339/detalhes",
+      "source_listing_url": "https://danielgarcialeiloes.com.br/item/81339/detalhes",
+      "validation_status": "verified",
+      "edital_url": "https://24e53253961aecf7.cdn.gocache.net/leiloes/0000008100/arquivos/edital-6afc98e861b8b.pdf",
+      "document_urls": [
+        "https://24e53253961aecf7.cdn.gocache.net/leiloes/0000008100/arquivos/edital-6afc98e861b8b.pdf",
+        "https://24e53253961aecf7.cdn.gocache.net/leiloes/0000008100/arquivos/matricula-6afc98f80ffde.pdf",
+        "https://danielgarcialeiloes.com.br/matriculas"
+      ],
+      "image_urls": [
+        "https://24e53253961aecf7.cdn.gocache.net/watermark/bens/0000089061/img-89061-6afc9668c9770.jpg",
+        "https://24e53253961aecf7.cdn.gocache.net/watermark/bens/0000089061/img-89061-6afc966b7a6bf.jpg"
+      ],
+      "first_seen_at": "2026-12-07T15:25:10-03:00",
+      "last_checked_at": "2026-12-07T15:25:10-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "declared",
+        "first_minimum_bid_brl": "declared",
+        "second_minimum_bid_brl": "declared",
+        "current_minimum_bid_brl": "declared",
+        "occupancy": "unknown",
+        "registry_number": "declared",
+        "auction_events": "declared",
+        "source_listing_price_brl": "declared",
+        "official_url": "verified",
+        "address": "declared",
+        "neighborhood": "declared",
+        "registry_office": "declared",
+        "area_privative_m2": "unknown",
+        "area_built_m2": "unknown",
+        "area_total_m2": "declared",
+        "seller": "unknown",
+        "payment_conditions": "unknown",
+        "auction_lot": "unknown"
+      },
+      "provenance": {
+        "source_id": "daniel_garcia",
+        "captured_from": "https://danielgarcialeiloes.com.br/item/81339/detalhes",
+        "is_aggregator": false,
+        "raw_text": "Lote 001 Imóvel Cidade: Itapema/SC Descrição: 01 (um) terreno, correspondente ao lote n. 13, da quadra A, do Loteamento Jardim Henrique, situado a Rua 800 C, n. 301, bairro Casa Branca, em Itapema/SC, com área de 252,00m², medindo 14,00m de frente, a oeste, com a Rua “B”, com igual metragem nos fundos, a leste, com o lote n. 5; estrema ao norte com o lote n. 12 e ao sul, com o lote n. 14, medindo em cada lateral 18,00m, matriculado sob o n. 714 no 2º Ofício de Registro de Imóveis de Balneário Camboriú/SC. Obs.: sobre parte do referido terre... Lance Inicial 2° Leilão: R$391.000,00 Processo: 5005636-65.2019.8.24.0125 Exequente: Brajamir Seibel e Silva & Silva Advogados Associados. Executado: Natalino Faro Pereira. ABERTO PARA LANCES Lance Inicial R$782.000,00 Detalhes do Lote LOTE 001 Voltar a Lista LOTE 001 Imóvel Favorito As fotos são meramente ilustrativas Aberto para Lances LANCE INICIAL R$782.000,00 + Comissão: 5% Incremento Mínimo: R$5.000,00 visualizações: 2525 encerra em: Dê seu Lance LEILOEIRO OFICIAL DANIEL ELIAS GARCIA AARC306 Leilão Online da 1ª Vara Cível de Itapema/SC. LEILÃO JUDICIAL Online (Ao Vivo) Data 1º Leilão: 25/01/2027 15:15 Lance Inicial: R$782.000,00 Data 2º Leilão: 01/02/2027 15:15 Lance Inicial: R$391.000,00 Últimos Lances O que é isso? () Documentos Edital Matrícula Mais Informações Detalhes do Lote Compartilhar: Comitente: Tribunal de Justiça de Santa Catarina Cidade: Itapema/SC Endereço: Descrição: 01 (um) terreno, correspondente ao lote n. 13, da quadra A, do Loteamento Jardim Henrique, situado a Rua 800 C, n. 301, bairro Casa Branca, em Itapema/SC, com área de 252,00m², medindo 14,00m de frente, a oeste, com a Rua “B”, com igual metragem nos fundos, a leste, com o lote n. 5; estrema ao norte com o lote n. 12 e ao sul, com o lote n. 14, medindo em cada lateral 18,00m, matriculado sob o n. 714 no 2º Ofício de Registro de Imóveis de Balneário Camboriú/SC. Obs.: sobre parte do referido terreno há uma casa de n. 301, todavia, a casa n. 301 encontra-se parcialmente edificada sobre o terreno objeto da matrícula n. 714 e parcialmente sobre outro terreno contíguo, situado aos fundos, com frente para outra via pública. O presente leilão abrange exclusivamente o imóvel matriculado sob o n. 714, cabendo ao arrematante, por sua conta e responsabilidade, promover eventual regularização da situação da edificação. Ônus: registro de ação de execução n. 0014777-88.2007.8.24.0005, que tramita na 3ª Vara Cível de Balneário Camboriú/SC (processo arquivado). Avaliado R$ 750.000,00, em 07/01/26, corrigido R$ 782.000,00 (setecentos e oitenta e dois mil reais), em 31/10/26. Processo: 5005636-65.2019.8.24.0125 Exequente: Brajamir Seibel e Silva & Silva Advogados Associados. Executado: Natalino Faro Pereira. Localização do Imóvel Endereço: Cidade: Itapema / SC Nós utilizamos cookies e outras tecnologias semelhantes para melhorar sua experiência de navegação e obter dados estatísticos sobre uso de nosso website. Ao continuar navegando, você ac"
+      },
+      "newly_discovered_at": "2026-12-07T15:27:57-03:00"
     },
     {
       "id": "03692fe334d21e3f3fee",
@@ -11470,6 +11658,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11477,8 +11666,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.16,
-      "finished_at": "2026-12-07T14:47:47-03:00"
+      "duration_seconds": 0.18,
+      "finished_at": "2026-12-07T15:18:55-03:00"
     },
     {
       "source_id": "caixa",
@@ -11490,6 +11679,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11497,8 +11687,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.11,
-      "finished_at": "2026-12-07T14:47:51-03:00"
+      "duration_seconds": 3.47,
+      "finished_at": "2026-12-07T15:18:58-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -11510,6 +11700,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 1,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11517,9 +11708,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 27.25,
-      "finished_at": "2026-12-07T14:48:18-03:00",
-      "last_success_at": "2026-12-07T14:48:18-03:00"
+      "duration_seconds": 30.38,
+      "finished_at": "2026-12-07T15:19:29-03:00",
+      "last_success_at": "2026-12-07T15:19:29-03:00"
     },
     {
       "source_id": "superbid",
@@ -11531,6 +11722,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11538,8 +11730,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.32,
-      "finished_at": "2026-12-07T14:48:18-03:00"
+      "duration_seconds": 0.3,
+      "finished_at": "2026-12-07T15:19:29-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -11551,6 +11743,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 1,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11558,9 +11751,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.22,
-      "finished_at": "2026-12-07T14:48:25-03:00",
-      "last_success_at": "2026-12-07T14:48:25-03:00"
+      "duration_seconds": 6.52,
+      "finished_at": "2026-12-07T15:19:36-03:00",
+      "last_success_at": "2026-12-07T15:19:36-03:00"
     },
     {
       "source_id": "duarte",
@@ -11572,6 +11765,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11579,9 +11773,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.82,
-      "finished_at": "2026-12-07T14:48:33-03:00",
-      "last_success_at": "2026-12-07T14:48:33-03:00"
+      "duration_seconds": 9.29,
+      "finished_at": "2026-12-07T15:19:45-03:00",
+      "last_success_at": "2026-12-07T15:19:45-03:00"
     },
     {
       "source_id": "zampieri",
@@ -11593,6 +11787,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11600,9 +11795,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.18,
-      "finished_at": "2026-12-07T14:48:39-03:00",
-      "last_success_at": "2026-12-07T14:48:39-03:00"
+      "duration_seconds": 4.95,
+      "finished_at": "2026-12-07T15:19:50-03:00",
+      "last_success_at": "2026-12-07T15:19:50-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -11614,6 +11809,7 @@
       "listings_by_city": {
         "Joinville": 1,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11621,9 +11817,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.59,
-      "finished_at": "2026-12-07T14:48:41-03:00",
-      "last_success_at": "2026-12-07T14:48:41-03:00"
+      "duration_seconds": 2.53,
+      "finished_at": "2026-12-07T15:19:52-03:00",
+      "last_success_at": "2026-12-07T15:19:52-03:00"
     },
     {
       "source_id": "freitas",
@@ -11635,6 +11831,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11642,9 +11839,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.26,
-      "finished_at": "2026-12-07T14:48:50-03:00",
-      "last_success_at": "2026-12-07T14:48:50-03:00"
+      "duration_seconds": 7.82,
+      "finished_at": "2026-12-07T15:20:00-03:00",
+      "last_success_at": "2026-12-07T15:20:00-03:00"
     },
     {
       "source_id": "comprei",
@@ -11656,6 +11853,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11663,8 +11861,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.26,
-      "finished_at": "2026-12-07T14:48:51-03:00"
+      "duration_seconds": 1.22,
+      "finished_at": "2026-12-07T15:20:02-03:00"
     },
     {
       "source_id": "sampaio",
@@ -11676,6 +11874,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11683,9 +11882,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 51.65,
-      "finished_at": "2026-12-07T14:49:43-03:00",
-      "last_success_at": "2026-12-07T14:49:43-03:00"
+      "duration_seconds": 51.52,
+      "finished_at": "2026-12-07T15:20:53-03:00",
+      "last_success_at": "2026-12-07T15:20:53-03:00"
     },
     {
       "source_id": "machado",
@@ -11697,6 +11896,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11704,9 +11904,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.67,
-      "finished_at": "2026-12-07T14:49:50-03:00",
-      "last_success_at": "2026-12-07T14:49:50-03:00"
+      "duration_seconds": 6.81,
+      "finished_at": "2026-12-07T15:21:00-03:00",
+      "last_success_at": "2026-12-07T15:21:00-03:00"
     },
     {
       "source_id": "hasta",
@@ -11714,10 +11914,11 @@
       "status": "partial",
       "pages_read": 1,
       "listings_found": 26,
-      "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
+      "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Itapema: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
       "listings_by_city": {
         "Joinville": 26,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11725,9 +11926,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.18,
-      "finished_at": "2026-12-07T14:50:09-03:00",
-      "last_success_at": "2026-12-07T14:50:09-03:00"
+      "duration_seconds": 20.35,
+      "finished_at": "2026-12-07T15:21:21-03:00",
+      "last_success_at": "2026-12-07T15:21:21-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -11739,6 +11940,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 2,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11746,9 +11948,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 49.95,
-      "finished_at": "2026-12-07T14:50:59-03:00",
-      "last_success_at": "2026-12-07T14:50:59-03:00"
+      "duration_seconds": 48.99,
+      "finished_at": "2026-12-07T15:22:10-03:00",
+      "last_success_at": "2026-12-07T15:22:10-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -11760,6 +11962,7 @@
       "listings_by_city": {
         "Joinville": 3,
         "Balneário Camboriú": 1,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 1,
@@ -11767,9 +11970,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 1
       },
-      "duration_seconds": 113.26,
-      "finished_at": "2026-12-07T14:52:52-03:00",
-      "last_success_at": "2026-12-07T14:52:52-03:00"
+      "duration_seconds": 108.66,
+      "finished_at": "2026-12-07T15:23:58-03:00",
+      "last_success_at": "2026-12-07T15:23:58-03:00"
     },
     {
       "source_id": "donizette",
@@ -11781,6 +11984,7 @@
       "listings_by_city": {
         "Joinville": 4,
         "Balneário Camboriú": 3,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 1,
         "Penha": 0,
@@ -11788,20 +11992,21 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 56.74,
-      "finished_at": "2026-12-07T14:53:49-03:00",
-      "last_success_at": "2026-12-07T14:53:49-03:00"
+      "duration_seconds": 57.56,
+      "finished_at": "2026-12-07T15:24:56-03:00",
+      "last_success_at": "2026-12-07T15:24:56-03:00"
     },
     {
       "source_id": "daniel_garcia",
       "name": "Daniel Garcia Leilões",
       "status": "success",
       "pages_read": 3,
-      "listings_found": 3,
+      "listings_found": 4,
       "error": null,
       "listings_by_city": {
         "Joinville": 2,
         "Balneário Camboriú": 0,
+        "Itapema": 1,
         "Balneário Piçarras": 0,
         "Barra Velha": 1,
         "Penha": 0,
@@ -11809,9 +12014,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 18.42,
-      "finished_at": "2026-12-07T14:54:07-03:00",
-      "last_success_at": "2026-12-07T14:54:07-03:00"
+      "duration_seconds": 17.97,
+      "finished_at": "2026-12-07T15:25:14-03:00",
+      "last_success_at": "2026-12-07T15:25:14-03:00"
     },
     {
       "source_id": "central_sul",
@@ -11823,6 +12028,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11830,9 +12036,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 20.33,
-      "finished_at": "2026-12-07T14:54:28-03:00",
-      "last_success_at": "2026-12-07T14:54:28-03:00"
+      "duration_seconds": 19.47,
+      "finished_at": "2026-12-07T15:25:34-03:00",
+      "last_success_at": "2026-12-07T15:25:34-03:00"
     },
     {
       "source_id": "daux",
@@ -11844,6 +12050,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 1,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11851,9 +12058,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.12,
-      "finished_at": "2026-12-07T14:54:43-03:00",
-      "last_success_at": "2026-12-07T14:54:43-03:00"
+      "duration_seconds": 41.18,
+      "finished_at": "2026-12-07T15:26:15-03:00",
+      "last_success_at": "2026-12-07T15:26:15-03:00"
     },
     {
       "source_id": "baldissera",
@@ -11865,6 +12072,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 2,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11872,9 +12080,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.6,
-      "finished_at": "2026-12-07T14:54:55-03:00",
-      "last_success_at": "2026-12-07T14:54:55-03:00"
+      "duration_seconds": 11.3,
+      "finished_at": "2026-12-07T15:26:26-03:00",
+      "last_success_at": "2026-12-07T15:26:26-03:00"
     },
     {
       "source_id": "junkes",
@@ -11886,6 +12094,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11893,20 +12102,21 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.57,
-      "finished_at": "2026-12-07T14:54:57-03:00",
-      "last_success_at": "2026-12-07T14:54:57-03:00"
+      "duration_seconds": 2.6,
+      "finished_at": "2026-12-07T15:26:29-03:00",
+      "last_success_at": "2026-12-07T15:26:29-03:00"
     },
     {
       "source_id": "damiani",
       "name": "Damiani Leilões",
       "status": "success",
       "pages_read": 1,
-      "listings_found": 3,
+      "listings_found": 4,
       "error": null,
       "listings_by_city": {
         "Joinville": 1,
         "Balneário Camboriú": 1,
+        "Itapema": 1,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 1,
@@ -11914,9 +12124,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 23.46,
-      "finished_at": "2026-12-07T14:55:21-03:00",
-      "last_success_at": "2026-12-07T14:55:21-03:00"
+      "duration_seconds": 27.1,
+      "finished_at": "2026-12-07T15:26:56-03:00",
+      "last_success_at": "2026-12-07T15:26:56-03:00"
     },
     {
       "source_id": "delucca",
@@ -11928,6 +12138,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11935,9 +12146,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.98,
-      "finished_at": "2026-12-07T14:55:25-03:00",
-      "last_success_at": "2026-12-07T14:55:25-03:00"
+      "duration_seconds": 4.02,
+      "finished_at": "2026-12-07T15:27:00-03:00",
+      "last_success_at": "2026-12-07T15:27:00-03:00"
     },
     {
       "source_id": "je",
@@ -11949,6 +12160,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11956,8 +12168,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 46.55,
-      "finished_at": "2026-12-07T14:57:00-03:00"
+      "duration_seconds": 44.95,
+      "finished_at": "2026-12-07T15:27:45-03:00",
+      "last_success_at": "2026-12-07T15:27:45-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -11969,6 +12182,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11976,9 +12190,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.39,
-      "finished_at": "2026-12-07T14:55:35-03:00",
-      "last_success_at": "2026-12-07T14:55:35-03:00"
+      "duration_seconds": 5.53,
+      "finished_at": "2026-12-07T15:27:51-03:00",
+      "last_success_at": "2026-12-07T15:27:51-03:00"
     },
     {
       "source_id": "capta",
@@ -11990,6 +12204,7 @@
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
@@ -11997,9 +12212,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.33,
-      "finished_at": "2026-12-07T14:55:43-03:00",
-      "last_success_at": "2026-12-07T14:55:43-03:00"
+      "duration_seconds": 6.51,
+      "finished_at": "2026-12-07T15:27:57-03:00",
+      "last_success_at": "2026-12-07T15:27:57-03:00"
     }
   ]
 }
