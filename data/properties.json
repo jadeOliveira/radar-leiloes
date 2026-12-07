@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:09:28-03:00",
+  "updated_at": "2026-12-07T13:36:44-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -877,6 +877,106 @@
       },
       "newly_discovered_at": "2026-11-29T08:18:34-03:00",
       "image_source_url": "https://www.leiloeiropublico.com.br/DetalheLote.aspx?Leilao=22.190&Lote=4105&Sublote=1"
+    },
+    {
+      "id": "6f7d5f53c946dcc152e2",
+      "source_ids": [
+        "damiani"
+      ],
+      "source_listing_ids": [
+        "6adbb9e366fe0135fa5325b9"
+      ],
+      "source_listing_urls": [
+        "https://www.damianileiloes.com.br/pregao/6adbb8efb881a562579573ce/6adbb9e366fe0135fa5325b9"
+      ],
+      "city": "Balneário Camboriú",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": "Damiani Leilões",
+      "seller": null,
+      "modality": "judicial",
+      "appraisal_value_brl": 2979000.0,
+      "first_minimum_bid_brl": 2979000.0,
+      "second_minimum_bid_brl": 2234250.0,
+      "current_minimum_bid_brl": 2234250.0,
+      "source_listing_price_brl": 2979000.0,
+      "discount_on_appraisal_percent": 25.0,
+      "auction_events": [
+        {
+          "date": "2026-12-10",
+          "time": "16:00",
+          "minimum_bid_brl": 2979000.0,
+          "stage": "first"
+        },
+        {
+          "date": "2026-12-17",
+          "time": "16:00",
+          "minimum_bid_brl": 2234250.0,
+          "stage": "second"
+        }
+      ],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "suspended",
+      "official_url": "https://www.damianileiloes.com.br/pregao/6adbb8efb881a562579573ce/6adbb9e366fe0135fa5325b9",
+      "source_listing_url": "https://www.damianileiloes.com.br/pregao/6adbb8efb881a562579573ce/6adbb9e366fe0135fa5325b9",
+      "validation_status": "verified",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/damiani/6adbb8efb881a562579573ce/6adbb9e366fe0135fa5325b9/01-1794225674000.jpg",
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/damiani/6adbb8efb881a562579573ce/6adbb9e366fe0135fa5325b9/e3ad7917_1e5d_4fc2_9ee5_f3f1bd301ab8-1794225665000.jpg",
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/damiani/6adbb8efb881a562579573ce/6adbb9e366fe0135fa5325b9/689a76f7_b47a_4e43_a9a3_7190cbcee825-1794225665000.jpg",
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/damiani/6adbb8efb881a562579573ce/6adbb9e366fe0135fa5325b9/13514a10_ae53_4b90_95a6_00f3d56c534c-1794225665000.jpg",
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/damiani/6adbb8efb881a562579573ce/6adbb9e366fe0135fa5325b9/993b3ded_4d6c_4d37_aca4_6b4b8f75e273-1794225665000.jpg",
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/damiani/6adbb8efb881a562579573ce/6adbb9e366fe0135fa5325b9/752a78ea_5993_4a31_a33f_ffe25c8806c4-1794225665000.jpg",
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/damiani/6adbb8efb881a562579573ce/6adbb9e366fe0135fa5325b9/9ccfa247_26f2_44b0_aa58_ea04938ea762-1794225665000.jpg",
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/damiani/6adbb8efb881a562579573ce/6adbb9e366fe0135fa5325b9/3f8e4e73_5115_4e83_8c53_56995a64bb20-1794225665000.jpg"
+      ],
+      "first_seen_at": "2026-12-07T13:34:51-03:00",
+      "last_checked_at": "2026-12-07T13:34:51-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "declared",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "verified",
+        "address": "unknown",
+        "neighborhood": "unknown",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown",
+        "area_built_m2": "unknown",
+        "area_total_m2": "unknown",
+        "seller": "unknown",
+        "payment_conditions": "unknown",
+        "auction_lot": "unknown"
+      },
+      "provenance": {
+        "source_id": "damiani",
+        "captured_from": "https://www.damianileiloes.com.br/pregao/6adbb8efb881a562579573ce/6adbb9e366fe0135fa5325b9",
+        "is_aggregator": false,
+        "raw_text": "Imóvel Urbano em Balneário Camboriú /SC BALNEÁRIO CAMBORIÚ - SC R$ 2.979.000,00 10/12/2026 RETIRADO 1º LEILÃO home arrow_back Damiani Leilões Rogério Damiani Leiloeiro Oficial Matr. AARC 042 search account_circle more_vert RETIRADO Oferta Data Valor Licitante Lote: ( 01.1 ) visibility VISITAS: 5385 IMÓVEL URBANO EM BALNEÁRIO CAMBORIÚ /SC Valor: R$ 2.979.000,00 Escolha sua oferta: R$ 2.979.000,00 R$ 2.999.000,00 R$ 3.029.000,00 keyboard_arrow_up keyboard_arrow_down CONFIRMA Programar oferta: R$ 3.009.000,00 keyboard_arrow_up keyboard_arrow_down PROGRAMAR Vai para lote no pregão first_page keyboard_arrow_left keyboard_arrow_right last_page 1/1 01.1 Retirado Imóvel Urbano em Balneário Camboriú /SC Início: 10/12 10:00 Encerra a partir: 10/12 16:00 Valor avaliação: R$ 2.979.000,00 attach_file Edital attach_file Retirado: Retirado Por Decisão Judicial Descrição do bem Favoritos star 01.1) 01 (um) terreno urbano, matriculado sob o n.º 18.789 no Cartório do 2º Ofício do Registro de Imóveis da Comarca de Balneário Camboriú /SC, situado na rua Brusque, bairro dos Municípios, em Balneário Camboriú /SC, com área de 252,80 m² (duzentos e cinquenta e dois metros e oitenta centímetros quadrados), apresentando as seguintes medidas e confrontações: frente, na extensão de 16 metros, ao Norte, com a rua Brusque; fundos na mesma medida, ao Sul, com terras de Elias Pinheiro; lateral Leste, com terras de Kunibert Zils e Oeste, com ditas de José da Silva, na extensão de 15,80 metros em cada estrema; distando da Silva, medindo da Silva, na extensão de 15,80 metros em cada estrema; distando aproximadamente 28 metros da Avenida Marginal Oeste/BR-101. Acessões: sobre o referido terreno há uma construção em alvenaria, destinada a fins residenciais. Ônus: indisponibilidade gravada nos autos n.º 1000004-02.2023.5.02.0303, da 3ª Vara do Trabalho de Guarujá (SP); restrição e penhora gravadas nos autos n.º 5018863-55.2023.8.24.0005, da 2ª Vara Cível da Comarca de Balneário Camboriú /SC; indisponibilidade n.º 0001232-88.2021.5.12.0022, da 2ª Vara do Trabalho de Itajaí /SC; indisponibilidade n.º 0000806-08.2023.5.12.0022, da 2ª Vara do Trabalho de Itajaí /SC; restrição gravada nos autos n.º 5023353-86.2024.8.24.0005, da 3ª Vara Cível da Comarca de Balneário Camboriú /SC; penhora gravada nos autos n.º 5006798-57.2025.8.24.0005, do 2º Juizado Especial Cível da Comarca de Balneário Camboriú /SC; penhora gravada nos autos n.º 0001232-88.2021.5.12.0022, da 2ª Vara do Trabalho de Itajaí /SC; penhora gravada nos autos n.º 5012799-92.2024.8.24.0005, do 1º Juizado Especial Cível da Comarca de Balneário Camboriú /SC. Avaliação: R$ 2.979.000,00 (dois milhões, novecentos e setenta e nove mil reais), em 15/05/2026. Observação: o valor mínimo para venda em segundo leilão será equivalente a 75% da avaliação, a fim de resguardar a meação do coproprietária não executada, Cledinara Kafer Simões, nos termos da norma contida no Art. 843, §1º e §2º, do CPC. Pagamento O pagamento do arremate se dará no"
+      },
+      "newly_discovered_at": "2026-12-07T13:36:44-03:00"
     },
     {
       "id": "73aea70d307c011a6088",
@@ -1903,6 +2003,187 @@
         "raw_text": "Apartamento Apartamento Condomínio, Residencial, Centro, 2 dormitório(s), 2 vaga(s) de garagem 📍 Balneário Camboriú, SC R$ 3.100.000,00"
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
+    },
+    {
+      "id": "258ad2955eb080d86d9b",
+      "source_ids": [
+        "daux"
+      ],
+      "source_listing_ids": [
+        "474"
+      ],
+      "source_listing_urls": [
+        "https://www.daux.com/leilao/lote/474"
+      ],
+      "city": "Balneário Piçarras",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": "Daux Leilões",
+      "seller": null,
+      "modality": "judicial",
+      "appraisal_value_brl": 231677.14,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": 118000.0,
+      "source_listing_price_brl": 231677.14,
+      "discount_on_appraisal_percent": 49.07,
+      "auction_events": [
+        {
+          "date": "2027-02-02",
+          "time": "14:00",
+          "stage": "single",
+          "minimum_bid_brl": 118000.0
+        }
+      ],
+      "commission_percent": 5.0,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "scheduled_unverified",
+      "official_url": "https://www.daux.com/leilao/lote/474",
+      "source_listing_url": "https://www.daux.com/leilao/lote/474",
+      "validation_status": "verified",
+      "edital_url": "https://www.daux.com/downloads/leilao/310/arquivo/485",
+      "document_urls": [
+        "https://www.daux.com/downloads/leilao/310/arquivo/485",
+        "https://www.daux.com/downloads/leilao/310/arquivo/486"
+      ],
+      "image_urls": [],
+      "first_seen_at": "2026-12-07T13:34:12-03:00",
+      "last_checked_at": "2026-12-07T13:34:12-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "declared",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "declared",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "verified",
+        "address": "unknown",
+        "neighborhood": "unknown",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown",
+        "area_built_m2": "unknown",
+        "area_total_m2": "unknown",
+        "seller": "unknown",
+        "payment_conditions": "unknown",
+        "auction_lot": "unknown"
+      },
+      "provenance": {
+        "source_id": "daux",
+        "captured_from": "https://www.daux.com/leilao/lote/474",
+        "is_aggregator": false,
+        "raw_text": "(48) 3222-6082 Felipe Daux - Leiloeiro Oficial - AARC/102 Menu Entre ou cadastre-se Início O Leiloeiro Como funciona Agenda Venda direta Cadastre-se Contato E-mail: Você ainda não tem uma conta? Cadastre-se Senha: Esqueci minha senha Judicial - UM TERRENO E 3 QUITINETES EM B. PIÇARRAS DIA E HORA DO ENCERRAMENTO:02/02/2027 às 14:00 Rede Mundial de Computadores no sítiowww.daux.com.br Situação do LeilãoAguardando Abertura Somente Online Downloads de Arquivos Edital MATRICULA Imagem meramente ilustrativa LOTE Único Tipo: Judicial Descrição: UM TERRENO E 3 QUITINETES EM B. PIÇARRAS Valor da Avaliação: R$ 231.677,14 Lance Inicial: R$ 118.000,00 Nº Visitas: 827 Faça o login para efetuar seu lance. DÊ SEU LANCE Fechado para Lances Aguardando abertura Situação do Lote AGUARDANDO ABERTURA Fecha em aprox.: 57 dias, 00h : 25m LANCE ATUAL R$ 118.000,00 Total de 0 lance(s) Usuário:Sem lances Valor do lance:118.000,00 Comissão:5% Enviado em: HISTÓRICO (10 lances anteriores) DESCRIÇÃO DO LOTE Processo nº: 5004031-77.2026.8.24.0048. Exequente: FUNDAÇÃO EDUCACIONAL DA REGIÃO DE JOINVILLE - FURJ - UNIVILLE. Executada: ANA MARIA BASQUERA BIAZOTTO. Bem: UM TERRENO, situado na Rua Estanislau Ricardo Valentim, n° 32, Bairro Nossa Senhora da Paz, zona urbana do Município e Comarca de Balneário Piçarras/SC, representado pelo LOTE n° 007, da QUADRA \"32\", do Loteamento denominado \"AGRUPAMENTO JARDIM VENEZA\", com a área de 181,10m² e as seguintes medidas e confrontações: Frente medindo 14,00m para a Rua Estanislau Ricardo Valentim, de quem da referida rua olha para o imóvel, pela lateral direita onde mede 12,80m confronta com o lote n° 0008, pela lateral esquerda onde mede 13,10m confronta com o lote n° 0006, e no Travessão Fundos onde mede 14,00 metros confronta com a Area Remanescente, fechando o perímetro com a extensão total de 53.90m. OBSERVAÇÕES: Sobre o referido terreno estão construídas 3 quitinetes compostas de um quarto, um banheiro, sala e cozinha todos integrados e estando todos alugados. Matriculado no ORI da Comarca de B. Piçarras sob o nº 71.357. Avaliação em 06/2025: R$ 220.000,00. Valor da Avaliação corrigida em 10/2026: R$ 231.677,14. Ônus: nada consta nos autos. Depositária: a executada. ( Valor da Avaliação: R$ 231.677,14 ) Voltar ao leilão Av. Trompowsky, 373 / 402 Spree. Centro. Florianópolis/SC CEP: 88015-300 WhatsApp (48) 3222-6082 E-mail contato@daux.com.br Copyright © 2003-2026 - Daux Leilões Av. Trompowsky, 373 / 402 Spree. Centro. Florianópolis/SC CEP: 88015-300 WhatsApp (48) 3222-6082 E-mail contato@daux.com.br Daux Leilões @dauxleiloes Fechar"
+      },
+      "newly_discovered_at": "2026-12-07T13:36:44-03:00"
+    },
+    {
+      "id": "cc82fdfc9650e4cfabce",
+      "source_ids": [
+        "baldissera"
+      ],
+      "source_listing_ids": [
+        "6b0452a48cd98fb0b239bdc2",
+        "6b04536264dcc8f8d50061a7"
+      ],
+      "source_listing_urls": [
+        "https://www.baldisseraleiloes.com.br/pregao/6b04526b64dcc8f8d5005d74/6b0452a48cd98fb0b239bdc2",
+        "https://www.baldisseraleiloes.com.br/pregao/6b04536264dcc8f8d50061a3/6b04536264dcc8f8d50061a7"
+      ],
+      "city": "Balneário Piçarras",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": "52.172",
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": "Andréa Baldissera Leilões",
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": 292576.84,
+      "first_minimum_bid_brl": 292576.84,
+      "second_minimum_bid_brl": 149214.19,
+      "current_minimum_bid_brl": 149214.19,
+      "source_listing_price_brl": 292576.84,
+      "discount_on_appraisal_percent": 49.0,
+      "auction_events": [
+        {
+          "date": "2027-01-15",
+          "time": "14:00",
+          "minimum_bid_brl": 292576.84,
+          "stage": "first"
+        },
+        {
+          "date": "2027-01-29",
+          "time": "15:00",
+          "minimum_bid_brl": 149214.19,
+          "stage": "second"
+        }
+      ],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "active",
+      "official_url": "https://www.baldisseraleiloes.com.br/pregao/6b04526b64dcc8f8d5005d74/6b0452a48cd98fb0b239bdc2",
+      "source_listing_url": "https://www.baldisseraleiloes.com.br/pregao/6b04526b64dcc8f8d5005d74/6b0452a48cd98fb0b239bdc2",
+      "validation_status": "verified",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [],
+      "first_seen_at": "2026-12-07T13:34:28-03:00",
+      "last_checked_at": "2026-12-07T13:34:28-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "declared",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "declared",
+        "auction_events": "declared",
+        "source_listing_price_brl": "declared",
+        "official_url": "verified",
+        "address": "unknown",
+        "neighborhood": "unknown",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown",
+        "area_built_m2": "unknown",
+        "area_total_m2": "unknown",
+        "seller": "unknown",
+        "payment_conditions": "unknown",
+        "auction_lot": "unknown"
+      },
+      "provenance": {
+        "source_id": "baldissera",
+        "captured_from": "https://www.baldisseraleiloes.com.br/pregao/6b04526b64dcc8f8d5005d74/6b0452a48cd98fb0b239bdc2",
+        "is_aggregator": false,
+        "raw_text": "01 casa com 04 quatro quartos Balneário Piçarras/SC R$ 292.576,84 15/01/2027 ABERTO 1º LEILÃO home arrow_back Baldissera Leilões Andréa Baldissera Leiloeira Oficial AARC-375 Rural FAESC-042 search account_circle more_vert ABERTO Oferta Data Valor Licitante Lote: ( 001 ) visibility VISITAS: 1075 01 CASA COM 04 QUATRO QUARTOS Valor: R$ 292.576,84 Escolha sua oferta: R$ 292.576,84 R$ 302.576,84 R$ 317.576,84 keyboard_arrow_up keyboard_arrow_down CONFIRMA Programar oferta: R$ 307.576,84 keyboard_arrow_up keyboard_arrow_down PROGRAMAR Vai para lote no pregão first_page keyboard_arrow_left keyboard_arrow_right last_page 1/1 001 Aberto 01 casa com 04 quatro quartos Início: 23/11 12:00 Encerra a partir: 15/01 14:00 Valor avaliação: R$ 292.576,84 attach_file attach_file Descrição do bem Favoritos star Imóvel matricula nº 52.172 do OI da Comarca de Balneário Piçarras/SC: Um terreno, situado no Bairro Nossa Senhora da Conceição, zona urbana do Município e Comarca de Balneário Piçarras/SC, representado pelo Lote 20, da Quadra 35, do Loteamento \"Alfredo Leonardo\", com a área de 356m², com as seguintes medidas e confrontações: Fazendo frente ao NORTE, com a Rua 6.000 - Vereador Altair de Souza, onde mede 14,50m; fundos ao SUL, com o lote 17, onde mede 9,10m, e com o lote 19, de Liomar Manoel dos Santos, onde mede 7,40m; estremando do lado direito ao OESTE, com o lote 22, de Maciel Osvaldo Izing, onde mede 22,80m; e, do lado esquerdo ao LESTE, com o lote nº 18, de Ademar Silivi Gonçalves, onde mede 21,90m. Imóvel localizado no lado esquerdo (ímpar) da Rua onde faz frente, distante da esquina com a Rua 6.020 - Alfredo Leonardo, ao Leste, em 141m. Inscrição Imobiliária nº 01.10.035.0292.001.01.01. BENFEITORIA(S): 01 casa com 04 quatro quartos, 01 banheiro, sala e cozinha. AVALIAÇÃO: R$ 280.000,00 em 18/11/2025, atualizado em R$ 292.576,84 (Duzentos e noventa e dois mil e quinhentos e setenta e seis Reais e oitenta e quatro centavos) até 10/2026. ÔNUS: AV-2/52.172: Penhora nos autos nº 5000037-22.2018.8.24.0048 (em epígrafe), da 1ª Vara Civel desta Comarca, Exequente: Recicle Catarinense de Resíduos Ltda. AV-3/52.172: Penhora nos autos nº 5002280-94.2022.8.24.0048, da 1ª Vara Civel desta Comarca, Exequente: Recicle Catarinense de Resíduos Ltda. Pagamento Dados do leilão Disponibilidade: Aberto 1º Leilão: 15/01/2027 14:00 Local: Datas dos Leilões 1º Leilão: 15/01/2027 14:00 Valor leilão: R$ 292.576,84 2º Leilão: 29/01/2027 15:00 Valor leilão: R$ 149.214,19 placeLocal do leilao placeLocal do bem Dados do Processo Vara da Justiça: COMARCA DE Balneário Piçarras/SC - 1ª VARA CÍVEL Magistrado: . Processo: 5000037-22.2018.8.24.0048 Tipo de processo: CUMPRIMENTO DE SENTENÇA Exequente: RECICLE CATARINENSE DE RESIDUOS LTDA Executado: MARIA LUZIA DE ALMEIDA Depositário: Maria Luiza de Almeida Cidade/UF: Balneário Piçarras/SC Endereço: Rua Joao Bento Vieira, 411, Nossa Senhora da Conceição, Balneário Piçarras/SC. - Visitação: Retirada: signal_wifi_statusbar_4_barON mailAvisos"
+      },
+      "newly_discovered_at": "2026-12-07T13:36:44-03:00"
     },
     {
       "id": "2bda9cc2e03a07d486d6",
@@ -5992,6 +6273,93 @@
         "raw_text": "Apartamento APARTAMENTO NO BAIRRO JARDIM PARAÍSO EM JOINVILLE/SC - Lote 001 (ID 8412) 📍 Joinville, SC R$ 90.000,00"
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
+    },
+    {
+      "id": "7b9b4f1b6377091ae39b",
+      "source_ids": [
+        "damiani"
+      ],
+      "source_listing_ids": [
+        "6af768fca6234255ead9c535"
+      ],
+      "source_listing_urls": [
+        "https://www.damianileiloes.com.br/pregao/6af768fca6234255ead9c530/6af768fca6234255ead9c535"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": "Damiani Leilões",
+      "seller": null,
+      "modality": "direct_sale",
+      "appraisal_value_brl": 580000.0,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": 507500.0,
+      "source_listing_price_brl": 507500.0,
+      "discount_on_appraisal_percent": 12.5,
+      "auction_events": [
+        {
+          "date": "2027-02-01",
+          "time": null,
+          "stage": "direct_sale",
+          "minimum_bid_brl": 507500.0
+        }
+      ],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "active",
+      "official_url": "https://www.damianileiloes.com.br/pregao/6af768fca6234255ead9c530/6af768fca6234255ead9c535",
+      "source_listing_url": "https://www.damianileiloes.com.br/pregao/6af768fca6234255ead9c530/6af768fca6234255ead9c535",
+      "validation_status": "verified",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/damiani/69a8138795428a53e8c1253e/69a81410dbc5be229ce83584/casa_r_cerro_azul_jose_edison_da_silva-1772623200000.png"
+      ],
+      "first_seen_at": "2026-12-07T13:34:53-03:00",
+      "last_checked_at": "2026-12-07T13:34:53-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "declared",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "verified",
+        "address": "unknown",
+        "neighborhood": "unknown",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown",
+        "area_built_m2": "unknown",
+        "area_total_m2": "unknown",
+        "seller": "unknown",
+        "payment_conditions": "unknown",
+        "auction_lot": "unknown"
+      },
+      "provenance": {
+        "source_id": "damiani",
+        "captured_from": "https://www.damianileiloes.com.br/pregao/6af768fca6234255ead9c530/6af768fca6234255ead9c535",
+        "is_aggregator": false,
+        "raw_text": "Casa de Alvenaria em Joinville- R. Cerro Azul JOINVILLE - SC R$ 507.500,00 01/02/2027 ABERTO VENDA DIRETA home arrow_back Damiani Leilões Rogério Damiani Leiloeiro Oficial Matr. AARC 042 search account_circle more_vert ABERTO Oferta Data Valor Licitante Lote: ( 01 ) visibility VISITAS: 6028 CASA DE ALVENARIA EM JOINVILLE- R. CERRO AZUL Valor: R$ 507.500,00 Escolha sua oferta: R$ 507.500,00 R$ 517.500,00 R$ 532.500,00 keyboard_arrow_up keyboard_arrow_down CONFIRMA Programar oferta: R$ 522.500,00 keyboard_arrow_up keyboard_arrow_down PROGRAMAR Vai para lote no pregão first_page keyboard_arrow_left keyboard_arrow_right last_page 1/1 01 Aberto Casa de Alvenaria em Joinville- R. Cerro Azul Início: 27/05 14:00 Encerra a partir: 01/02 14:00 Valor avaliação: R$ 580.000,00 attach_file Edital attach_file attach_file attach_file attach_file attach_file Descrição do bem Favoritos star 01.1) 01 (um) terreno urbano, matriculado sob o n.º 8.175 no Cartório do 2º Ofício do Registro de Imóveis da Comarca de Joinville /SC, situado na rua Cerro Azul, n.º 389, bairro Nova Brasília, em Joinville /SC, com área de 486 m² (quatrocentos e oitenta e seis metros quadrados), apresentado as seguintes medidas e confrontações: fazendo frente, com 12 metros, para a rua Cerro Azul, tendo de fundos em cada lado 40,50 metros, confrontando-se de um lado com terras de Heinz Paulo e de outro lado com as terras de Norival Luiz Betinelli, fazendo o travessão dos fundos, com 12 metros, com terras de Heinz Paulo. Sobre o referido imóvel está edificada uma casa de alvenaria de n.º 389, com aproximadamente 250 m², possuindo uma edícula/garagem nos fundos, casa térrea acrescida de laje e em ótimo estado de conservação. Ônus: penhora gravada nos autos n.º 0902539-97.2013.8.24.0038, do 1º Juízo da Vara de Execução Fiscal Estadual /SC e penhora gravada nos autos n.º 5013382-92.2016.4.04.7201 e 5013382-92.2016.4.04.7201, da 5ª Vara Federal de Joinville /SC. Usufrutuários: José Maria da Silva Moraes e Maria Cely Borges de Moraes. Coproprietários: Maria Bernadete Pereira Moraes e Morgana Aparecida de Moraes. Avaliação: R$ 580.000,00 (quinhentos e oitenta mil reais), em 06/06/2025. Parcelamento: na forma do art. 895 do CPC, conforme determina o Parecer PGF/DICON 04/2009, ressaltando que o indexador de correção monetária das parcelas deverá ser a taxa SELIC, considerando-se como data inicial de cada parcela aquela da arrematação (evento 53). Observação: em atenção à norma contida no art. 843, §2º, do CPC, o lance mínimo em segundo leilão será de R$ 507.500,00 (quinhentos e sete mil reais e quinhentos reais). Pagamento O Pagamento deverá ser realizado pelo arrematante no prazo de 48 horas para o caso de arrematação pelo meio eletrônico (conforme artigo 892 do novo Código de Processo Civil), cabendo ao arrematante, ainda, o pagamento da comissão do Leiloeiro (à vista) e demais despesas de arrematação. Dados do leilão Disponibilidade: Aberto Venda direta: 01/02/2027 14:00 Local: Datas dos Leilões 1º L"
+      },
+      "newly_discovered_at": "2026-12-07T13:36:44-03:00"
     },
     {
       "id": "7fd9ceef4e7d891c951a",
@@ -10898,8 +11266,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.16,
-      "finished_at": "2026-12-07T08:02:48-03:00"
+      "duration_seconds": 0.19,
+      "finished_at": "2026-12-07T13:27:13-03:00"
     },
     {
       "source_id": "caixa",
@@ -10918,8 +11286,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.74,
-      "finished_at": "2026-12-07T08:02:51-03:00"
+      "duration_seconds": 2.65,
+      "finished_at": "2026-12-07T13:27:16-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -10938,9 +11306,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 26.62,
-      "finished_at": "2026-12-07T08:03:18-03:00",
-      "last_success_at": "2026-12-07T08:03:18-03:00"
+      "duration_seconds": 26.59,
+      "finished_at": "2026-12-07T13:27:42-03:00",
+      "last_success_at": "2026-12-07T13:27:42-03:00"
     },
     {
       "source_id": "superbid",
@@ -10959,8 +11327,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.39,
-      "finished_at": "2026-12-07T08:03:18-03:00"
+      "duration_seconds": 0.31,
+      "finished_at": "2026-12-07T13:27:43-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -10979,9 +11347,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 7.7,
-      "finished_at": "2026-12-07T08:03:26-03:00",
-      "last_success_at": "2026-12-07T08:03:26-03:00"
+      "duration_seconds": 6.17,
+      "finished_at": "2026-12-07T13:27:49-03:00",
+      "last_success_at": "2026-12-07T13:27:49-03:00"
     },
     {
       "source_id": "duarte",
@@ -11000,9 +11368,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.9,
-      "finished_at": "2026-12-07T08:03:35-03:00",
-      "last_success_at": "2026-12-07T08:03:35-03:00"
+      "duration_seconds": 8.86,
+      "finished_at": "2026-12-07T13:27:58-03:00",
+      "last_success_at": "2026-12-07T13:27:58-03:00"
     },
     {
       "source_id": "zampieri",
@@ -11021,9 +11389,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.08,
-      "finished_at": "2026-12-07T08:03:40-03:00",
-      "last_success_at": "2026-12-07T08:03:40-03:00"
+      "duration_seconds": 5.84,
+      "finished_at": "2026-12-07T13:28:04-03:00",
+      "last_success_at": "2026-12-07T13:28:04-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -11042,9 +11410,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.46,
-      "finished_at": "2026-12-07T08:03:42-03:00",
-      "last_success_at": "2026-12-07T08:03:42-03:00"
+      "duration_seconds": 2.54,
+      "finished_at": "2026-12-07T13:28:06-03:00",
+      "last_success_at": "2026-12-07T13:28:06-03:00"
     },
     {
       "source_id": "freitas",
@@ -11063,9 +11431,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.6,
-      "finished_at": "2026-12-07T08:03:51-03:00",
-      "last_success_at": "2026-12-07T08:03:51-03:00"
+      "duration_seconds": 8.1,
+      "finished_at": "2026-12-07T13:28:14-03:00",
+      "last_success_at": "2026-12-07T13:28:14-03:00"
     },
     {
       "source_id": "comprei",
@@ -11084,8 +11452,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.27,
-      "finished_at": "2026-12-07T08:03:52-03:00"
+      "duration_seconds": 1.25,
+      "finished_at": "2026-12-07T13:28:16-03:00"
     },
     {
       "source_id": "sampaio",
@@ -11104,9 +11472,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 52.58,
-      "finished_at": "2026-12-07T08:04:45-03:00",
-      "last_success_at": "2026-12-07T08:04:45-03:00"
+      "duration_seconds": 52.29,
+      "finished_at": "2026-12-07T13:29:08-03:00",
+      "last_success_at": "2026-12-07T13:29:08-03:00"
     },
     {
       "source_id": "machado",
@@ -11125,9 +11493,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.91,
-      "finished_at": "2026-12-07T08:04:52-03:00",
-      "last_success_at": "2026-12-07T08:04:52-03:00"
+      "duration_seconds": 6.85,
+      "finished_at": "2026-12-07T13:29:15-03:00",
+      "last_success_at": "2026-12-07T13:29:15-03:00"
     },
     {
       "source_id": "hasta",
@@ -11146,9 +11514,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 26.61,
-      "finished_at": "2026-12-07T08:05:19-03:00",
-      "last_success_at": "2026-12-07T08:05:19-03:00"
+      "duration_seconds": 17.49,
+      "finished_at": "2026-12-07T13:29:32-03:00",
+      "last_success_at": "2026-12-07T13:29:32-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -11167,15 +11535,15 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 46.09,
-      "finished_at": "2026-12-07T08:06:05-03:00",
-      "last_success_at": "2026-12-07T08:06:05-03:00"
+      "duration_seconds": 47.1,
+      "finished_at": "2026-12-07T13:30:20-03:00",
+      "last_success_at": "2026-12-07T13:30:20-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
       "name": "Leiloeiro Público",
       "status": "success",
-      "pages_read": 81,
+      "pages_read": 79,
       "listings_found": 6,
       "error": null,
       "listings_by_city": {
@@ -11188,9 +11556,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 1
       },
-      "duration_seconds": 111.7,
-      "finished_at": "2026-12-07T08:07:57-03:00",
-      "last_success_at": "2026-12-07T08:07:57-03:00"
+      "duration_seconds": 108.88,
+      "finished_at": "2026-12-07T13:32:09-03:00",
+      "last_success_at": "2026-12-07T13:32:09-03:00"
     },
     {
       "source_id": "donizette",
@@ -11209,9 +11577,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 55.72,
-      "finished_at": "2026-12-07T08:08:52-03:00",
-      "last_success_at": "2026-12-07T08:08:52-03:00"
+      "duration_seconds": 56.37,
+      "finished_at": "2026-12-07T13:33:05-03:00",
+      "last_success_at": "2026-12-07T13:33:05-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -11230,9 +11598,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.06,
-      "finished_at": "2026-12-07T08:09:12-03:00",
-      "last_success_at": "2026-12-07T08:09:12-03:00"
+      "duration_seconds": 18.5,
+      "finished_at": "2026-12-07T13:33:24-03:00",
+      "last_success_at": "2026-12-07T13:33:24-03:00"
     },
     {
       "source_id": "central_sul",
@@ -11251,9 +11619,114 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.45,
-      "finished_at": "2026-12-07T08:09:28-03:00",
-      "last_success_at": "2026-12-07T08:09:28-03:00"
+      "duration_seconds": 19.65,
+      "finished_at": "2026-12-07T13:33:43-03:00",
+      "last_success_at": "2026-12-07T13:33:43-03:00"
+    },
+    {
+      "source_id": "daux",
+      "name": "Daux Leilões",
+      "status": "success",
+      "pages_read": 1,
+      "listings_found": 1,
+      "error": null,
+      "listings_by_city": {
+        "Joinville": 0,
+        "Balneário Camboriú": 0,
+        "Balneário Piçarras": 1,
+        "Barra Velha": 0,
+        "Penha": 0,
+        "Navegantes": 0,
+        "Rio do Sul": 0,
+        "São Francisco do Sul": 0
+      },
+      "duration_seconds": 34.9,
+      "finished_at": "2026-12-07T13:34:18-03:00",
+      "last_success_at": "2026-12-07T13:34:18-03:00"
+    },
+    {
+      "source_id": "baldissera",
+      "name": "Andréa Baldissera Leilões",
+      "status": "success",
+      "pages_read": 1,
+      "listings_found": 2,
+      "error": null,
+      "listings_by_city": {
+        "Joinville": 0,
+        "Balneário Camboriú": 0,
+        "Balneário Piçarras": 2,
+        "Barra Velha": 0,
+        "Penha": 0,
+        "Navegantes": 0,
+        "Rio do Sul": 0,
+        "São Francisco do Sul": 0
+      },
+      "duration_seconds": 11.36,
+      "finished_at": "2026-12-07T13:34:30-03:00",
+      "last_success_at": "2026-12-07T13:34:30-03:00"
+    },
+    {
+      "source_id": "junkes",
+      "name": "Junkes Leilões",
+      "status": "success",
+      "pages_read": 1,
+      "listings_found": 0,
+      "error": null,
+      "listings_by_city": {
+        "Joinville": 0,
+        "Balneário Camboriú": 0,
+        "Balneário Piçarras": 0,
+        "Barra Velha": 0,
+        "Penha": 0,
+        "Navegantes": 0,
+        "Rio do Sul": 0,
+        "São Francisco do Sul": 0
+      },
+      "duration_seconds": 2.41,
+      "finished_at": "2026-12-07T13:34:32-03:00",
+      "last_success_at": "2026-12-07T13:34:32-03:00"
+    },
+    {
+      "source_id": "damiani",
+      "name": "Damiani Leilões",
+      "status": "success",
+      "pages_read": 1,
+      "listings_found": 3,
+      "error": null,
+      "listings_by_city": {
+        "Joinville": 1,
+        "Balneário Camboriú": 1,
+        "Balneário Piçarras": 0,
+        "Barra Velha": 0,
+        "Penha": 1,
+        "Navegantes": 0,
+        "Rio do Sul": 0,
+        "São Francisco do Sul": 0
+      },
+      "duration_seconds": 23.44,
+      "finished_at": "2026-12-07T13:34:56-03:00",
+      "last_success_at": "2026-12-07T13:34:56-03:00"
+    },
+    {
+      "source_id": "delucca",
+      "name": "De Lucca Leilões",
+      "status": "success",
+      "pages_read": 1,
+      "listings_found": 0,
+      "error": null,
+      "listings_by_city": {
+        "Joinville": 0,
+        "Balneário Camboriú": 0,
+        "Balneário Piçarras": 0,
+        "Barra Velha": 0,
+        "Penha": 0,
+        "Navegantes": 0,
+        "Rio do Sul": 0,
+        "São Francisco do Sul": 0
+      },
+      "duration_seconds": 3.67,
+      "finished_at": "2026-12-07T13:34:59-03:00",
+      "last_success_at": "2026-12-07T13:34:59-03:00"
     }
   ]
 }

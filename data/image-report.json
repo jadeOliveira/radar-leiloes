@@ -1,9 +1,11 @@
 {
-  "checked_at": "2026-12-07T08:10:12-03:00",
-  "total_listings": 124,
-  "listings_with_images": 120,
+  "checked_at": "2026-12-07T13:35:23-03:00",
+  "total_listings": 128,
+  "listings_with_images": 122,
   "recovered_ids": [],
   "missing_image_ids": [
+    "258ad2955eb080d86d9b",
+    "cc82fdfc9650e4cfabce",
     "c12b2778236e958bfd40",
     "dff52e1a5cffa71ca249",
     "ec0762dfdbebfdbed9b6",
@@ -34,5 +36,5 @@
   "discarded_recovery_ids": [
     "5d221589d1966d793db1"
   ],
-  "validation_note": "Galerias anteriores preservadas após isolamento; fotos novas restritas à observação do próprio anúncio."
+  "validation_note": "Fotos anteriores preservadas; Daux e Baldissera só publicam placeholder porque não há foto verificável do próprio imóvel."
 }
