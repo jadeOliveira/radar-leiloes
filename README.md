@@ -62,3 +62,9 @@ Toda geração agendada tenta recuperar fotos ausentes abrindo anúncios individ
 O monitor tem 18 fontes habilitadas. Donizette percorre o buscador público e suas páginas; Daniel Garcia percorre a busca pública de imóveis; Central Sul percorre o catálogo público com carregamento por rolagem. Diego usa os links individuais `/item/<id>/detalhes`. PGFN/Comprei continua habilitado, mas informa explicitamente quando o servidor nega acesso.
 
 Os novos adaptadores usam o identificador do lote na URL para estabilidade, consultam apenas galerias do próprio imóvel e deixam campos sem extração segura como `null`. Datas de abertura não viram datas de praça. As fontes entram na próxima execução diária; testes de integração consultam as páginas sem regravar a base nem repetir a coleta diária.
+
+### Ampliação do litoral — 07/12/2026
+
+São 23 fontes habilitadas, incluindo Daux, Andréa Baldissera, Junkes, Damiani e De Lucca. Daux percorre a agenda pública e os lotes de cada leilão; Junkes e De Lucca usam os catálogos de imóveis. Baldissera e Damiani percorrem o catálogo público “Abertos”, incluindo carregamento adicional, e abrem os lotes das cidades configuradas. Fontes sem ofertas continuam monitoradas e registram resultado vazio. A preferência por Balneário Piçarras orienta a cobertura, sem excluir as demais cidades configuradas.
+
+Os novos adaptadores usam o identificador do lote da URL, reconhecem variantes do nome de Piçarras e restringem fotos à galeria do anúncio. Campos ambíguos permanecem nulos e anúncios repetidos em mais de uma praça/fonte exigem conciliação antes da publicação.

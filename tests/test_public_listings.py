@@ -69,3 +69,31 @@ class PublicListingDOMTests(unittest.TestCase):
         self.page.set_content('<p>Acesso negado. Por favor verifique o endereço.</p>')
         with self.assertRaisesRegex(SourceUnavailable,'bloqueio respeitado'):
             adapter('comprei').prepare(self.page)
+
+class CoastalParsingTests(unittest.TestCase):
+    def test_daux_picarras_alias_and_single_closing_date(self):
+        a=adapter('daux')
+        item=a.parse_listing('https://www.daux.com/leilao/lote/474',
+            'Terreno e 3 quitinetes DIA E HORA DO ENCERRAMENTO: 02/02/2027 às 14:00 '
+            'Lance Inicial: R$ 118.000,00 Aguardando abertura Bem: Terreno em Piçarras/SC',
+            '2026-12-07T13:00:00-03:00')
+        self.assertEqual(item['city'],'Balneário Piçarras')
+        self.assertEqual(item['source_listing_ids'],['474'])
+        self.assertEqual(item['current_minimum_bid_brl'],118000)
+        self.assertEqual(item['auction_events'][0]['date'],'2027-02-02')
+        self.assertIsNone(item['area_privative_m2'])
+
+    def test_dynamic_lot_identity_ignores_round_and_heading(self):
+        a=adapter('baldissera')
+        href='https://www.baldisseraleiloes.com.br/pregao/abc/def'
+        first=a.parse_listing(href,'Casa Balneário Piçarras - SC 1º Leilão 15/01/2027 14:00 R$ 292.576,84','2026-12-07T13:00:00-03:00')
+        second=a.parse_listing(href,'Casa Balneário de Piçarras/SC 2º Leilão 29/01/2027 15:00 R$ 149.214,19','2026-12-08T13:00:00-03:00')
+        self.assertEqual(first['id'],second['id'])
+        self.assertEqual(second['source_listing_ids'],['def'])
+
+    def test_new_gallery_excludes_other_properties(self):
+        with sync_playwright() as p:
+            browser=p.chromium.launch();page=browser.new_page()
+            page.set_content('<app-pregao><div class="swiper-slide"><img src="https://photos.test/own.jpg"></div></app-pregao><img src="https://photos.test/other.jpg">')
+            self.assertEqual(extract_property_images(page,'baldissera'),['https://photos.test/own.jpg'])
+            browser.close()

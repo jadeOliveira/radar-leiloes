@@ -171,7 +171,7 @@ class SiteAdapter:
                 dynamic_next_url = next_url
                 body = page.locator("body").inner_text(timeout=5000)
                 if not cards:
-                    if re.search(r"nenhum(?:a)?\s+(?:im[oó]vel|resultado|an[uú]ncio)|n[aã]o encontramos|sem oportunidades", body, re.I):
+                    if re.search(r"nenhum(?:a)?\s+(?:im[oó]vel|resultado|lote|an[uú]ncio)|n[aã]o encontramos|sem oportunidades", body, re.I):
                         pages_ok += 1
                         break
                     if next_url and next_url not in visited_pages:

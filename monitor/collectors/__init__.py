@@ -1,3 +1,4 @@
+from .coastal import DauxAdapter, AstaveroAdapter, JunkesAdapter, DeLuccaAdapter
 from .public_listings import DonizetteAdapter, DanielGarciaAdapter, CentralSulAdapter
 from .base import SiteAdapter
 from .caixa import CaixaAdapter
@@ -17,6 +18,11 @@ from .superbid import SuperbidAdapter
 from .zampieri import ZampieriAdapter
 
 ADAPTERS = {
+    "daux": DauxAdapter,
+    "baldissera": AstaveroAdapter,
+    "damiani": AstaveroAdapter,
+    "junkes": JunkesAdapter,
+    "delucca": DeLuccaAdapter,
     "donizette": DonizetteAdapter,
     "daniel_garcia": DanielGarciaAdapter,
     "central_sul": CentralSulAdapter,

@@ -186,6 +186,56 @@
       "host": "www.centralsuldeleiloes.com.br",
       "path_pattern": "/leilao/\\d+/lote/\\d+/",
       "listing_id_pattern": "/lote/(\\d+)/"
+    },
+    {
+      "id": "daux",
+      "name": "Daux Leilões",
+      "url": "https://www.daux.com/agenda",
+      "host": "www.daux.com",
+      "path_pattern": "/(?:leilao/lote|venda-direta)/\\d+$",
+      "listing_id_pattern": "/(?:leilao/lote|venda-direta)/(\\d+)",
+      "enabled": true,
+      "adapter": "daux"
+    },
+    {
+      "id": "baldissera",
+      "name": "Andréa Baldissera Leilões",
+      "url": "https://www.baldisseraleiloes.com.br/",
+      "host": "www.baldisseraleiloes.com.br",
+      "path_pattern": "/pregao/[^/]+/[^/]+$",
+      "listing_id_pattern": "/pregao/[^/]+/([^/]+)$",
+      "enabled": true,
+      "adapter": "baldissera"
+    },
+    {
+      "id": "junkes",
+      "name": "Junkes Leilões",
+      "url": "https://www.junkesleiloes.com.br/lotes/imovel",
+      "host": "www.junkesleiloes.com.br",
+      "path_pattern": "/item/\\d+/detalhes$",
+      "listing_id_pattern": "/item/(\\d+)/",
+      "enabled": true,
+      "adapter": "junkes"
+    },
+    {
+      "id": "damiani",
+      "name": "Damiani Leilões",
+      "url": "https://www.damianileiloes.com.br/",
+      "host": "www.damianileiloes.com.br",
+      "path_pattern": "/pregao/[^/]+/[^/]+$",
+      "listing_id_pattern": "/pregao/[^/]+/([^/]+)$",
+      "enabled": true,
+      "adapter": "damiani"
+    },
+    {
+      "id": "delucca",
+      "name": "De Lucca Leilões",
+      "url": "https://www.deluccaleiloes.com.br/leilao/lotes/imoveis",
+      "host": "www.deluccaleiloes.com.br",
+      "path_pattern": "/leilao/.+/lote_id/\\d+$",
+      "listing_id_pattern": "/lote_id/(\\d+)",
+      "enabled": true,
+      "adapter": "delucca"
     }
   ]
 }

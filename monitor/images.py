@@ -4,13 +4,18 @@ from __future__ import annotations
 
 def extract_property_images(page, source_id: str) -> list[str]:
     scoped_galleries = {
+        "baldissera": "app-pregao .swiper-slide img",
+        "damiani": "app-pregao .swiper-slide img",
+        "junkes": '#carouselImgsLoteGrande a[rel^="prettyPhoto"]',
+        "daux": 'a[rel*=prettyPhoto], .flexslider .slides img',
+        "delucca": 'a[href*="/media/cache/big/"]',
         "donizette": ".slide-lote2 img",
         "daniel_garcia": '#carouselImgsLoteGrande a[rel^="prettyPhoto"]',
         "diego_leiloes": '#carouselImgsLoteGrande a[rel^="prettyPhoto"]',
         "central_sul": ".gallery img",
     }
     if source_id in scoped_galleries:
-        return page.locator(scoped_galleries[source_id]).evaluate_all(r"""els => [...new Set(els.map(el => el.href || el.dataset.src || el.currentSrc || el.src).filter(url => url && url.startsWith('https://') && !/logo|placeholder|\.svg/i.test(url)))].slice(0,12)""")
+        return page.locator(scoped_galleries[source_id]).evaluate_all(r"""els => [...new Set(els.map(el => el.href || el.dataset.src || el.currentSrc || el.src).filter(url => url && url.startsWith('https://') && !/logo|placeholder|noimage|default\.(?:png|jpg)|\.svg/i.test(url)))].slice(0,12)""")
     return page.evaluate(r"""(sourceId) => {
       // Hasta's recommendations are separate listings: never collect their photos.
       const images = sourceId === 'hasta'
