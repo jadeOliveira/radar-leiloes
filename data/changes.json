@@ -2125,6 +2125,27 @@
           "detected_at": "2026-12-07T15:27:57-03:00"
         }
       ]
+    },
+    {
+      "run_id": "f1e2f7af-802d-4374-9697-6a51160d028d",
+      "detected_at": "2026-12-08T08:06:45-03:00",
+      "changes": [
+        {
+          "property_id": "4682fa4eca569077d646",
+          "city": "Balneário Camboriú",
+          "source_ids": [
+            "daniel_garcia"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-12-08T08:06:45-03:00"
+        }
+      ]
     }
   ]
 }

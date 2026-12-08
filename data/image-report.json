@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-07T15:28:21-03:00",
-  "total_listings": 132,
-  "listings_with_images": 126,
+  "checked_at": "2026-12-08T08:07:07-03:00",
+  "total_listings": 133,
+  "listings_with_images": 127,
   "recovered_ids": [],
   "missing_image_ids": [
     "258ad2955eb080d86d9b",
@@ -35,6 +35,5 @@
   ],
   "discarded_recovery_ids": [
     "5d221589d1966d793db1"
-  ],
-  "validation_note": "Galerias anteriores preservadas após isolamento; novos imóveis de Itapema usam somente fotos capturadas nos próprios anúncios oficiais."
+  ]
 }

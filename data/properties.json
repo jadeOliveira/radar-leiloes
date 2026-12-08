@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T15:27:57-03:00",
+  "updated_at": "2026-12-08T08:06:45-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -801,6 +801,114 @@
         ]
       },
       "newly_discovered_at": "2026-12-02T11:35:55-03:00"
+    },
+    {
+      "id": "4682fa4eca569077d646",
+      "source_ids": [
+        "daniel_garcia"
+      ],
+      "source_listing_ids": [
+        "81635"
+      ],
+      "source_listing_urls": [
+        "https://danielgarcialeiloes.com.br/item/81635/detalhes"
+      ],
+      "city": "Balneário Camboriú",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": "Daniel Garcia Leilões",
+      "seller": null,
+      "modality": "extrajudicial",
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": 5500000.0,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": 5500000.0,
+      "source_listing_price_brl": 5500000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [
+        {
+          "date": "2026-12-17",
+          "time": "10:00",
+          "minimum_bid_brl": 5500000.0,
+          "stage": "first"
+        },
+        {
+          "date": "2027-01-29",
+          "time": "10:00",
+          "minimum_bid_brl": null,
+          "stage": "second"
+        }
+      ],
+      "commission_percent": 5.0,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "active",
+      "official_url": "https://danielgarcialeiloes.com.br/item/81635/detalhes",
+      "source_listing_url": "https://danielgarcialeiloes.com.br/item/81635/detalhes",
+      "validation_status": "verified",
+      "edital_url": "https://24e53253961aecf7.cdn.gocache.net/leiloes/0000008173/arquivos/edital-6b16fb9112ac0.pdf",
+      "document_urls": [
+        "https://24e53253961aecf7.cdn.gocache.net/leiloes/0000008173/arquivos/edital-6b16fb9112ac0.pdf",
+        "https://24e53253961aecf7.cdn.gocache.net/bens/0000086518/matricula-6aaaa31a67af6.pdf",
+        "https://24e53253961aecf7.cdn.gocache.net/bens/0000086518/matricula-6aaaa31e53318.pdf"
+      ],
+      "image_urls": [
+        "https://24e53253961aecf7.cdn.gocache.net/watermark/bens/0000086518/img-86518-6aaaa2ff51020.jpg",
+        "https://24e53253961aecf7.cdn.gocache.net/watermark/bens/0000086518/img-86518-6aaaa1e7d9e2e.jpeg",
+        "https://24e53253961aecf7.cdn.gocache.net/watermark/bens/0000086518/img-86518-6aac3eba3f1ee.jpeg",
+        "https://24e53253961aecf7.cdn.gocache.net/watermark/bens/0000086518/img-86518-6aac3ebb54b17.jpeg",
+        "https://24e53253961aecf7.cdn.gocache.net/watermark/bens/0000086518/img-86518-6aac3ebc7b867.jpeg",
+        "https://24e53253961aecf7.cdn.gocache.net/watermark/bens/0000086518/img-86518-6aaaa1ecd2e82.jpeg",
+        "https://24e53253961aecf7.cdn.gocache.net/watermark/bens/0000086518/img-86518-6aaaa1edd92b2.jpeg",
+        "https://24e53253961aecf7.cdn.gocache.net/watermark/bens/0000086518/img-86518-6aac3ebdbfcb1.jpeg",
+        "https://24e53253961aecf7.cdn.gocache.net/watermark/bens/0000086518/img-86518-6aac3ebed8b96.jpeg",
+        "https://24e53253961aecf7.cdn.gocache.net/watermark/bens/0000086518/img-86518-6aaaa1faa497c.jpeg",
+        "https://24e53253961aecf7.cdn.gocache.net/watermark/bens/0000086518/img-86518-6aaaa1e6d5af4.jpeg"
+      ],
+      "first_seen_at": "2026-12-08T08:04:25-03:00",
+      "last_checked_at": "2026-12-08T08:06:45-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "declared",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "declared",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "declared",
+        "source_listing_price_brl": "declared",
+        "official_url": "verified",
+        "address": "unknown",
+        "neighborhood": "unknown",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown",
+        "area_built_m2": "unknown",
+        "area_total_m2": "unknown",
+        "seller": "unknown",
+        "payment_conditions": "unknown",
+        "auction_lot": "unknown",
+        "edital_url": "verified"
+      },
+      "provenance": {
+        "source_id": "daniel_garcia",
+        "captured_from": "https://danielgarcialeiloes.com.br/item/81635/detalhes",
+        "is_aggregator": false,
+        "raw_text": "Lote 010 Apartamento e Vagas de Garagem Cidade: Balneário Camboriú/SC Descrição: 01) 01 (um) apartamento, n. 1201, localizado no décimo quinto e no décimo sexto andares ou no décimo sexto e no décimo sétimo pavimentos, do Edifício Majestic Residence, situado a Rua 4.450, 64, bairro Barra Sul, em Balneário Camboriú/SC, com área privativa de 256,800m², área de uso comum de 107,710m², área total de 364,510m², correspondente ao coeficiente de proporcionalidade de 0,030065 do terreno, matriculado sob o n. 46.537 no 2º Ofício de Registro de Imóveis de Balneário Camboriú/SC; 02) 04... ABERTO PARA LANCES Lance Inicial R$5.500.000,00 Detalhes do Lote Lote Anterior LOTE 001LOTE 002LOTE 003LOTE 004LOTE 005LOTE 006LOTE 007LOTE 008LOTE 009LOTE 010 Voltar a Lista LOTE 010 Apartamento e Vagas de Garagem Favorito As fotos são meramente ilustrativas Aberto para Lances LANCE INICIAL R$5.500.000,00 + Comissão: 5% Incremento Mínimo: R$50.000,00 visualizações: 160 encerra em: Dê seu Lance LEILOEIRO OFICIAL DANIEL ELIAS GARCIA AARC306 Leilão Online da Acentra/SC - Edital 02/2026 LEILÃO EXTRAJUDICIAL Online (Ao Vivo) Data 1º Leilão: 17/12/2026 10:00 Lance Inicial: R$5.500.000,00 Data 2º Leilão: 29/01/2027 10:00 Últimos Lances O que é isso? () Documentos Edital Matrícula Matrícula Mais Informações Detalhes do Lote Compartilhar: Comitente: Cooperativa de Crédito de Livre Admissão do Sul Catarinense - Acentra/SC Cidade: Balneário Camboriú/SC Endereço: Descrição: 01) 01 (um) apartamento, n. 1201, localizado no décimo quinto e no décimo sexto andares ou no décimo sexto e no décimo sétimo pavimentos, do Edifício Majestic Residence, situado a Rua 4.450, 64, bairro Barra Sul, em Balneário Camboriú/SC, com área privativa de 256,800m², área de uso comum de 107,710m², área total de 364,510m², correspondente ao coeficiente de proporcionalidade de 0,030065 do terreno, matriculado sob o n. 46.537 no 2º Ofício de Registro de Imóveis de Balneário Camboriú/SC; 02) 04 (quatro) vagas de garagem n. 35A/35B/35C/35D do Edifício Majestic Residence, localizadas no terceiro andar ou quarto pavimento, com área privativa de 50,000m², área de uso comum de 69,573m², área total de 119,573, matriculadas sob o n. 46.614 no 2º Ofício de Registro de Imóveis de Balneário Camboriú/SC. Subdivisão: sala de estar, sala de jantar, mezanino com sala de estar, sacada com churrasqueira, lavabo, cozinha, lavanderia, dependência de empregada com banheiro e 03 suítes (sendo 1 master com banheira). Localização do Imóvel Endereço: Cidade: Balneário Camboriú / SC Nós utilizamos cookies e outras tecnologias semelhantes para melhorar sua experiência de navegação e obter dados estatísticos sobre uso de nosso website. Ao continuar navegando, você aceita nossa política de monitoramento de cookies. Para mais informações, consulte nossa Política de Cookies. Continuar e Fechar"
+      },
+      "newly_discovered_at": "2026-12-08T08:06:45-03:00"
     },
     {
       "id": "673db9ee9b39857f285a",
@@ -11666,8 +11774,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.18,
-      "finished_at": "2026-12-07T15:18:55-03:00"
+      "duration_seconds": 0.28,
+      "finished_at": "2026-12-08T07:58:12-03:00"
     },
     {
       "source_id": "caixa",
@@ -11687,8 +11795,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.47,
-      "finished_at": "2026-12-07T15:18:58-03:00"
+      "duration_seconds": 3.03,
+      "finished_at": "2026-12-08T07:58:15-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -11708,9 +11816,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 30.38,
-      "finished_at": "2026-12-07T15:19:29-03:00",
-      "last_success_at": "2026-12-07T15:19:29-03:00"
+      "duration_seconds": 26.47,
+      "finished_at": "2026-12-08T07:58:42-03:00",
+      "last_success_at": "2026-12-08T07:58:42-03:00"
     },
     {
       "source_id": "superbid",
@@ -11730,8 +11838,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.3,
-      "finished_at": "2026-12-07T15:19:29-03:00"
+      "duration_seconds": 0.13,
+      "finished_at": "2026-12-08T07:58:42-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -11751,9 +11859,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.52,
-      "finished_at": "2026-12-07T15:19:36-03:00",
-      "last_success_at": "2026-12-07T15:19:36-03:00"
+      "duration_seconds": 6.55,
+      "finished_at": "2026-12-08T07:58:49-03:00",
+      "last_success_at": "2026-12-08T07:58:49-03:00"
     },
     {
       "source_id": "duarte",
@@ -11773,9 +11881,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 9.29,
-      "finished_at": "2026-12-07T15:19:45-03:00",
-      "last_success_at": "2026-12-07T15:19:45-03:00"
+      "duration_seconds": 9.1,
+      "finished_at": "2026-12-08T07:58:58-03:00",
+      "last_success_at": "2026-12-08T07:58:58-03:00"
     },
     {
       "source_id": "zampieri",
@@ -11795,9 +11903,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 4.95,
-      "finished_at": "2026-12-07T15:19:50-03:00",
-      "last_success_at": "2026-12-07T15:19:50-03:00"
+      "duration_seconds": 5.11,
+      "finished_at": "2026-12-08T07:59:03-03:00",
+      "last_success_at": "2026-12-08T07:59:03-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -11817,9 +11925,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.53,
-      "finished_at": "2026-12-07T15:19:52-03:00",
-      "last_success_at": "2026-12-07T15:19:52-03:00"
+      "duration_seconds": 2.48,
+      "finished_at": "2026-12-08T07:59:06-03:00",
+      "last_success_at": "2026-12-08T07:59:06-03:00"
     },
     {
       "source_id": "freitas",
@@ -11839,9 +11947,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 7.82,
-      "finished_at": "2026-12-07T15:20:00-03:00",
-      "last_success_at": "2026-12-07T15:20:00-03:00"
+      "duration_seconds": 7.83,
+      "finished_at": "2026-12-08T07:59:13-03:00",
+      "last_success_at": "2026-12-08T07:59:13-03:00"
     },
     {
       "source_id": "comprei",
@@ -11861,8 +11969,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.22,
-      "finished_at": "2026-12-07T15:20:02-03:00"
+      "duration_seconds": 1.28,
+      "finished_at": "2026-12-08T07:59:15-03:00"
     },
     {
       "source_id": "sampaio",
@@ -11882,9 +11990,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 51.52,
-      "finished_at": "2026-12-07T15:20:53-03:00",
-      "last_success_at": "2026-12-07T15:20:53-03:00"
+      "duration_seconds": 52.33,
+      "finished_at": "2026-12-08T08:00:07-03:00",
+      "last_success_at": "2026-12-08T08:00:07-03:00"
     },
     {
       "source_id": "machado",
@@ -11905,8 +12013,8 @@
         "São Francisco do Sul": 0
       },
       "duration_seconds": 6.81,
-      "finished_at": "2026-12-07T15:21:00-03:00",
-      "last_success_at": "2026-12-07T15:21:00-03:00"
+      "finished_at": "2026-12-08T08:00:14-03:00",
+      "last_success_at": "2026-12-08T08:00:14-03:00"
     },
     {
       "source_id": "hasta",
@@ -11926,9 +12034,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 20.35,
-      "finished_at": "2026-12-07T15:21:21-03:00",
-      "last_success_at": "2026-12-07T15:21:21-03:00"
+      "duration_seconds": 21.77,
+      "finished_at": "2026-12-08T08:00:36-03:00",
+      "last_success_at": "2026-12-08T08:00:36-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -11948,9 +12056,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 48.99,
-      "finished_at": "2026-12-07T15:22:10-03:00",
-      "last_success_at": "2026-12-07T15:22:10-03:00"
+      "duration_seconds": 50.58,
+      "finished_at": "2026-12-08T08:01:27-03:00",
+      "last_success_at": "2026-12-08T08:01:27-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -11970,9 +12078,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 1
       },
-      "duration_seconds": 108.66,
-      "finished_at": "2026-12-07T15:23:58-03:00",
-      "last_success_at": "2026-12-07T15:23:58-03:00"
+      "duration_seconds": 108.48,
+      "finished_at": "2026-12-08T08:03:15-03:00",
+      "last_success_at": "2026-12-08T08:03:15-03:00"
     },
     {
       "source_id": "donizette",
@@ -11992,20 +12100,20 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 57.56,
-      "finished_at": "2026-12-07T15:24:56-03:00",
-      "last_success_at": "2026-12-07T15:24:56-03:00"
+      "duration_seconds": 55.33,
+      "finished_at": "2026-12-08T08:04:11-03:00",
+      "last_success_at": "2026-12-08T08:04:11-03:00"
     },
     {
       "source_id": "daniel_garcia",
       "name": "Daniel Garcia Leilões",
       "status": "success",
       "pages_read": 3,
-      "listings_found": 4,
+      "listings_found": 5,
       "error": null,
       "listings_by_city": {
         "Joinville": 2,
-        "Balneário Camboriú": 0,
+        "Balneário Camboriú": 1,
         "Itapema": 1,
         "Balneário Piçarras": 0,
         "Barra Velha": 1,
@@ -12014,16 +12122,16 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 17.97,
-      "finished_at": "2026-12-07T15:25:14-03:00",
-      "last_success_at": "2026-12-07T15:25:14-03:00"
+      "duration_seconds": 20.53,
+      "finished_at": "2026-12-08T08:04:31-03:00",
+      "last_success_at": "2026-12-08T08:04:31-03:00"
     },
     {
       "source_id": "central_sul",
       "name": "Central Sul de Leilões",
       "status": "success",
       "pages_read": 1,
-      "listings_found": 1,
+      "listings_found": 0,
       "error": null,
       "listings_by_city": {
         "Joinville": 0,
@@ -12033,12 +12141,12 @@
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
-        "Rio do Sul": 1,
+        "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.47,
-      "finished_at": "2026-12-07T15:25:34-03:00",
-      "last_success_at": "2026-12-07T15:25:34-03:00"
+      "duration_seconds": 20.73,
+      "finished_at": "2026-12-08T08:04:52-03:00",
+      "last_success_at": "2026-12-08T08:04:52-03:00"
     },
     {
       "source_id": "daux",
@@ -12058,9 +12166,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 41.18,
-      "finished_at": "2026-12-07T15:26:15-03:00",
-      "last_success_at": "2026-12-07T15:26:15-03:00"
+      "duration_seconds": 15.22,
+      "finished_at": "2026-12-08T08:05:07-03:00",
+      "last_success_at": "2026-12-08T08:05:07-03:00"
     },
     {
       "source_id": "baldissera",
@@ -12080,9 +12188,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.3,
-      "finished_at": "2026-12-07T15:26:26-03:00",
-      "last_success_at": "2026-12-07T15:26:26-03:00"
+      "duration_seconds": 11.52,
+      "finished_at": "2026-12-08T08:05:19-03:00",
+      "last_success_at": "2026-12-08T08:05:19-03:00"
     },
     {
       "source_id": "junkes",
@@ -12102,9 +12210,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.6,
-      "finished_at": "2026-12-07T15:26:29-03:00",
-      "last_success_at": "2026-12-07T15:26:29-03:00"
+      "duration_seconds": 2.73,
+      "finished_at": "2026-12-08T08:05:22-03:00",
+      "last_success_at": "2026-12-08T08:05:22-03:00"
     },
     {
       "source_id": "damiani",
@@ -12124,9 +12232,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 27.1,
-      "finished_at": "2026-12-07T15:26:56-03:00",
-      "last_success_at": "2026-12-07T15:26:56-03:00"
+      "duration_seconds": 27.6,
+      "finished_at": "2026-12-08T08:05:49-03:00",
+      "last_success_at": "2026-12-08T08:05:49-03:00"
     },
     {
       "source_id": "delucca",
@@ -12146,9 +12254,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 4.02,
-      "finished_at": "2026-12-07T15:27:00-03:00",
-      "last_success_at": "2026-12-07T15:27:00-03:00"
+      "duration_seconds": 4.2,
+      "finished_at": "2026-12-08T08:05:53-03:00",
+      "last_success_at": "2026-12-08T08:05:53-03:00"
     },
     {
       "source_id": "je",
@@ -12168,9 +12276,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 44.95,
-      "finished_at": "2026-12-07T15:27:45-03:00",
-      "last_success_at": "2026-12-07T15:27:45-03:00"
+      "duration_seconds": 39.86,
+      "finished_at": "2026-12-08T08:06:33-03:00",
+      "last_success_at": "2026-12-08T08:06:33-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -12190,9 +12298,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.53,
-      "finished_at": "2026-12-07T15:27:51-03:00",
-      "last_success_at": "2026-12-07T15:27:51-03:00"
+      "duration_seconds": 5.07,
+      "finished_at": "2026-12-08T08:06:38-03:00",
+      "last_success_at": "2026-12-08T08:06:38-03:00"
     },
     {
       "source_id": "capta",
@@ -12212,9 +12320,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.51,
-      "finished_at": "2026-12-07T15:27:57-03:00",
-      "last_success_at": "2026-12-07T15:27:57-03:00"
+      "duration_seconds": 6.89,
+      "finished_at": "2026-12-08T08:06:45-03:00",
+      "last_success_at": "2026-12-08T08:06:45-03:00"
     }
   ]
 }
