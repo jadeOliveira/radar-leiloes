@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-08T08:07:07-03:00",
-  "total_listings": 133,
-  "listings_with_images": 127,
+  "checked_at": "2026-12-09T08:49:43-03:00",
+  "total_listings": 136,
+  "listings_with_images": 130,
   "recovered_ids": [],
   "missing_image_ids": [
     "258ad2955eb080d86d9b",
@@ -33,7 +33,5 @@
       "error": "Fonte bloqueada nesta execução; sem novas tentativas."
     }
   ],
-  "discarded_recovery_ids": [
-    "5d221589d1966d793db1"
-  ]
+  "discarded_recovery_ids": []
 }
