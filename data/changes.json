@@ -2197,6 +2197,42 @@
           "detected_at": "2026-12-09T08:49:26-03:00"
         }
       ]
+    },
+    {
+      "run_id": "6df7a757-f9d1-4b02-b551-a1737645e751",
+      "detected_at": "2026-12-10T08:50:08-03:00",
+      "changes": [
+        {
+          "property_id": "060b2dc5b7e3050cf607",
+          "city": "Penha",
+          "source_ids": [
+            "hasta_publica"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-12-10T08:50:08-03:00"
+        },
+        {
+          "property_id": "c3df0e42a7ce5c71b90c",
+          "city": "Balneário Camboriú",
+          "source_ids": [
+            "central_sul"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-12-10T08:50:08-03:00"
+        }
+      ]
     }
   ]
 }
