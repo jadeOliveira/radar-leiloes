@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T08:50:08-03:00",
+  "updated_at": "2026-12-11T08:13:26-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -2727,6 +2727,104 @@
         "raw_text": "30% desconto Lote 1 COD. 9145 ABERTO PARA LANCES Terreno IMÓVEL URBANO TERRENO 324M² NO BAIRRO ITAJUBA EM BARRA VELHA/SC Barra Velha - SC Lance Inicial R$ 145.000,00 324 0 WhatsApp Facebook Twitter E-mail IMÓVEL URBANO TERRENO 324M² LOTEAMENTO JARDIM PRAIA DO GRANT NO BAIRRO ITAJUBA EM BARRA VELHA/SC Barra Velha - SC João Basílio de Borba (Antiga Rua 1920), Itajuba Voltar para o evento Imagem meramente ilustrativa +7 Fotos Mapa Street View Encerra em 18/12/2026 a partir das 15:00 16 Dias 03 Horas 25 Minutos 25 Segundos 0 lances Leilão Único 18/12/2026 15:00 R$ 145.000,00 Incremento R$ 2.000,00 Lance atual - - Status do Lote Aberto para Lances Faça Login para participar Leia atentamente o Edital de Leilão Documentos Matricula Metragem Terreno 324 Matrícula do imóvel 6.700 Imóvel desocupado Este imóvel encontra-se desocupado no momento. Leiloeiro Ulisses Donizete Ramos (JUCESC AARC-309 | FAESC-041 | JUCEMG 1242 | JUCEPAR 22/363-L |JUCEG 153) Comitente CIS ENTERPRISE LTDA Código Leilão 74/2026 Código Lote 011805 Número Lote LOTE 1 Tipo Extrajudicial Recebimento de lances Somente online Descrição 01 IMÓVEL URBANO com MATRÍCULA Nº 6.700 descrição da matricula: IMÓVEL: UM TERRENO, sem benfeitorias, situado no lugar ITAJUBA, zona urbana desta cidade e Comarca de BARRA VELHA, Estado de Santa Catarina, constituído pelo LOTE 03, da QUADRA D-07, do Loteamento JARDIM PRAIA DO GRANT, medindo 12,00m de frente para a Rua X e 12,00m de largura nos fundos com o lote 05; 27,00m de extensão de ambos os lados, estremando do lado Direito de quem de frente olha o imóvel com o lote 04 e do lado Esquerdo com o lote 02, com a área total de 324,00 metros quadrados.. O bem vai a leilão no estado e nas condições (intrínsecas e extrínsecas) em que se encontra. Visitação AGENDAMENTO PRÉVIO Tels. (47) 3063-0319 e 98827 3500 ou pelo E-mail: contato@donizetteleiloes.leilão.br Formas de pagamento À vista Utilização de carta de crédito não é permitido. Histórico de Lances Data Usuário Parcelamento Automático Valor Nenhum lance até o momento Localização e Proximidades João Basílio de Borba (Antiga Rua 1920) SN Terreno, Itajuba, Barra Velha - SC. CEP 88390000"
       },
       "newly_discovered_at": "2026-12-02T11:35:55-03:00"
+    },
+    {
+      "id": "71db12339b027e313c21",
+      "source_ids": [
+        "daniel_garcia"
+      ],
+      "source_listing_ids": [
+        "81671"
+      ],
+      "source_listing_urls": [
+        "https://danielgarcialeiloes.com.br/item/81671/detalhes"
+      ],
+      "city": "Barra Velha",
+      "state": "SC",
+      "neighborhood": "Quinta dos Açorianos",
+      "address": "Rua Cintra, 346, casa 01, Condomínio Residencial Dona Alzira",
+      "property_type": "Casa",
+      "area_privative_m2": 48.6,
+      "area_built_m2": 48.6,
+      "area_total_m2": 111.366,
+      "registry_number": "31.371",
+      "registry_office": "Ofício de Registro de Imóveis de Barra Velha/SC",
+      "auction_lot": "001",
+      "auctioneer": "Daniel Garcia Leilões",
+      "seller": "Tribunal Regional do Trabalho - 12ª região",
+      "modality": "judicial",
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": 155782.7,
+      "second_minimum_bid_brl": 77891.35,
+      "current_minimum_bid_brl": 77891.35,
+      "source_listing_price_brl": 77891.35,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [
+        {
+          "date": "2026-12-10",
+          "time": "14:00",
+          "minimum_bid_brl": 155782.7,
+          "stage": "first"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "14:00",
+          "minimum_bid_brl": 77891.35,
+          "stage": "second"
+        }
+      ],
+      "commission_percent": 5.0,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "active",
+      "official_url": "https://danielgarcialeiloes.com.br/item/81671/detalhes",
+      "source_listing_url": "https://danielgarcialeiloes.com.br/item/81671/detalhes",
+      "validation_status": "verified",
+      "edital_url": "https://24e53253961aecf7.cdn.gocache.net/leiloes/0000008178/arquivos/edital-6aec81894a0dc.pdf",
+      "document_urls": [
+        "https://24e53253961aecf7.cdn.gocache.net/leiloes/0000008178/arquivos/matricula-6ae4c3513942d.pdf",
+        "https://24e53253961aecf7.cdn.gocache.net/leiloes/0000008178/arquivos/edital-6aec81894a0dc.pdf"
+      ],
+      "image_urls": [
+        "https://24e53253961aecf7.cdn.gocache.net/watermark/bens/0000088628/img-88628-6ae4bbe31dc46.jpg"
+      ],
+      "first_seen_at": "2026-12-11T08:10:48-03:00",
+      "last_checked_at": "2026-12-11T08:13:05-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "declared",
+        "second_minimum_bid_brl": "declared",
+        "current_minimum_bid_brl": "declared",
+        "occupancy": "unknown",
+        "registry_number": "declared",
+        "auction_events": "declared",
+        "source_listing_price_brl": "declared",
+        "official_url": "verified",
+        "address": "declared",
+        "neighborhood": "declared",
+        "registry_office": "declared",
+        "area_privative_m2": "declared",
+        "area_built_m2": "declared",
+        "area_total_m2": "declared",
+        "seller": "declared",
+        "payment_conditions": "unknown",
+        "auction_lot": "declared",
+        "edital_url": "verified",
+        "modality": "declared"
+      },
+      "provenance": {
+        "source_id": "daniel_garcia",
+        "captured_from": "https://danielgarcialeiloes.com.br/item/81671/detalhes",
+        "is_aggregator": false,
+        "raw_text": "Lote 001 Direitos Aquisitivos Cidade: Barra Velha/SC Descrição: os direitos aquisitivos decorrentes do contrato de alienação fiduciária sobre 01 (uma) casa designada pelo n. 01, unidade integrante do Condomínio Residencial Dona Alzira, situada na Rua Cintra, n. 346, Bairro Quinta dos Açorianos, em Barra Velha/SC, sendo a primeira construção da direita para a esquerda de quem de frente olha o imóvel, fazendo frente, ao Sul, com a área de uso comum; nos fundos, ao Norte, com a casa 03; do lado direito, ao Leste, com o Lote n. 1.373; e do lado esquerdo, ao Oest... Processo: 0001397-38.2018.5.12.0056 Exequente: Luiza Fernanda Policarpo. Executado: Claudiomar Lucio dos Santos, Ivone de Mello dos Santos e outros. ABERTO PARA LANCES Lance Inicial R$77.891,35 Detalhes do Lote LOTE 001 Voltar a Lista LOTE 001 Direitos Aquisitivos Favorito As fotos são meramente ilustrativas Aberto para Lances LANCE INICIAL R$77.891,35 + Comissão: 5% Incremento Mínimo: R$5.000,00 visualizações: 5178 encerra em: Dê seu Lance LEILOEIRO OFICIAL DANIEL ELIAS GARCIA AARC306 Leilão Online da Vara do Trabalho de Navegantes/SC. LEILÃO JUDICIAL Online (Ao Vivo) Data de abertura para lances: 10/12/2026 às 14:00 Data 1º Leilão: 10/12/2026 14:00 Lance Inicial: R$155.782,70 Data 2º Leilão: 14/12/2026 14:00 Lance Inicial: R$77.891,35 Últimos Lances O que é isso? () Documentos Matrícula Edital Mais Informações Detalhes do Lote Compartilhar: Comitente: Tribunal Regional do Trabalho - 12ª região Cidade: Barra Velha/SC Endereço: Descrição: os direitos aquisitivos decorrentes do contrato de alienação fiduciária sobre 01 (uma) casa designada pelo n. 01, unidade integrante do Condomínio Residencial Dona Alzira, situada na Rua Cintra, n. 346, Bairro Quinta dos Açorianos, em Barra Velha/SC, sendo a primeira construção da direita para a esquerda de quem de frente olha o imóvel, fazendo frente, ao Sul, com a área de uso comum; nos fundos, ao Norte, com a casa 03; do lado direito, ao Leste, com o Lote n. 1.373; e do lado esquerdo, ao Oeste, com a casa 02, com a área privativa principal e total de construção de 48,60m², área de uso exclusivo de 57,60m², área de terreno de uso comum de 53,766m², área total de terreno de 111,366m², correspondente a 31,96% da fração ideal de terreno, matriculado sob o n. 31.371 no Ofício de Registro de Imóveis de Barra Velha/SC. Obs.: trata-se de uma casa térrea geminada de padrão econômico, apresentando fachada com platibanda, porta de madeira e janela frontal em vidro temperado escuro, com fechamento frontal por muro de alvenaria e portão de correr de madeira com estrutura metálica branca. Quanto ao estado de conservação físico-estrutural, constata-se regular estado geral, porém com evidente desgaste na pintura externa e manchas escuras decorrentes de umidade acumulada na platibanda frontal superior, demandando reparos de conservação estética e nova pintura. Ônus: alienado fiduciariamente em favor de Caixa Econômica Federal, cujo saldo devedor perfaz a quantia de R$ "
+      },
+      "newly_discovered_at": "2026-12-11T08:13:05-03:00"
     },
     {
       "id": "8c976a933bd3e52a902b",
@@ -12170,8 +12268,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.68,
-      "finished_at": "2026-12-10T08:41:42-03:00"
+      "duration_seconds": 0.22,
+      "finished_at": "2026-12-11T08:05:33-03:00"
     },
     {
       "source_id": "caixa",
@@ -12191,8 +12289,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.6,
-      "finished_at": "2026-12-10T08:41:46-03:00"
+      "duration_seconds": 2.52,
+      "finished_at": "2026-12-11T08:05:35-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -12212,9 +12310,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 29.21,
-      "finished_at": "2026-12-10T08:42:15-03:00",
-      "last_success_at": "2026-12-10T08:42:15-03:00"
+      "duration_seconds": 25.77,
+      "finished_at": "2026-12-11T08:06:01-03:00",
+      "last_success_at": "2026-12-11T08:06:01-03:00"
     },
     {
       "source_id": "superbid",
@@ -12234,8 +12332,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.15,
-      "finished_at": "2026-12-10T08:42:15-03:00"
+      "duration_seconds": 0.34,
+      "finished_at": "2026-12-11T08:06:01-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -12255,9 +12353,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.43,
-      "finished_at": "2026-12-10T08:42:22-03:00",
-      "last_success_at": "2026-12-10T08:42:22-03:00"
+      "duration_seconds": 6.34,
+      "finished_at": "2026-12-11T08:06:08-03:00",
+      "last_success_at": "2026-12-11T08:06:08-03:00"
     },
     {
       "source_id": "duarte",
@@ -12277,9 +12375,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.34,
-      "finished_at": "2026-12-10T08:42:33-03:00",
-      "last_success_at": "2026-12-10T08:42:33-03:00"
+      "duration_seconds": 10.5,
+      "finished_at": "2026-12-11T08:06:18-03:00",
+      "last_success_at": "2026-12-11T08:06:18-03:00"
     },
     {
       "source_id": "zampieri",
@@ -12299,9 +12397,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.05,
-      "finished_at": "2026-12-10T08:42:38-03:00",
-      "last_success_at": "2026-12-10T08:42:38-03:00"
+      "duration_seconds": 5.02,
+      "finished_at": "2026-12-11T08:06:24-03:00",
+      "last_success_at": "2026-12-11T08:06:24-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -12321,9 +12419,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.54,
-      "finished_at": "2026-12-10T08:42:41-03:00",
-      "last_success_at": "2026-12-10T08:42:41-03:00"
+      "duration_seconds": 2.42,
+      "finished_at": "2026-12-11T08:06:26-03:00",
+      "last_success_at": "2026-12-11T08:06:26-03:00"
     },
     {
       "source_id": "freitas",
@@ -12343,9 +12441,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 9.03,
-      "finished_at": "2026-12-10T08:42:50-03:00",
-      "last_success_at": "2026-12-10T08:42:50-03:00"
+      "duration_seconds": 7.98,
+      "finished_at": "2026-12-11T08:06:34-03:00",
+      "last_success_at": "2026-12-11T08:06:34-03:00"
     },
     {
       "source_id": "comprei",
@@ -12365,8 +12463,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.26,
-      "finished_at": "2026-12-10T08:42:51-03:00"
+      "duration_seconds": 1.28,
+      "finished_at": "2026-12-11T08:06:35-03:00"
     },
     {
       "source_id": "sampaio",
@@ -12386,9 +12484,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 18.97,
-      "finished_at": "2026-12-10T08:43:10-03:00",
-      "last_success_at": "2026-12-10T08:43:10-03:00"
+      "duration_seconds": 12.19,
+      "finished_at": "2026-12-11T08:06:48-03:00",
+      "last_success_at": "2026-12-11T08:06:48-03:00"
     },
     {
       "source_id": "machado",
@@ -12408,9 +12506,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.7,
-      "finished_at": "2026-12-10T08:43:17-03:00",
-      "last_success_at": "2026-12-10T08:43:17-03:00"
+      "duration_seconds": 6.8,
+      "finished_at": "2026-12-11T08:06:54-03:00",
+      "last_success_at": "2026-12-11T08:06:54-03:00"
     },
     {
       "source_id": "hasta",
@@ -12430,9 +12528,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 24.55,
-      "finished_at": "2026-12-10T08:43:42-03:00",
-      "last_success_at": "2026-12-10T08:43:42-03:00"
+      "duration_seconds": 23.19,
+      "finished_at": "2026-12-11T08:07:18-03:00",
+      "last_success_at": "2026-12-11T08:07:18-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -12452,15 +12550,15 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 50.11,
-      "finished_at": "2026-12-10T08:44:32-03:00",
-      "last_success_at": "2026-12-10T08:44:32-03:00"
+      "duration_seconds": 48.44,
+      "finished_at": "2026-12-11T08:08:06-03:00",
+      "last_success_at": "2026-12-11T08:08:06-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
       "name": "Leiloeiro Público",
       "status": "success",
-      "pages_read": 75,
+      "pages_read": 72,
       "listings_found": 6,
       "error": null,
       "listings_by_city": {
@@ -12474,9 +12572,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 1
       },
-      "duration_seconds": 104.34,
-      "finished_at": "2026-12-10T08:46:16-03:00",
-      "last_success_at": "2026-12-10T08:46:16-03:00"
+      "duration_seconds": 102.74,
+      "finished_at": "2026-12-11T08:09:49-03:00",
+      "last_success_at": "2026-12-11T08:09:49-03:00"
     },
     {
       "source_id": "donizette",
@@ -12496,9 +12594,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 55.78,
-      "finished_at": "2026-12-10T08:47:12-03:00",
-      "last_success_at": "2026-12-10T08:47:12-03:00"
+      "duration_seconds": 52.97,
+      "finished_at": "2026-12-11T08:10:42-03:00",
+      "last_success_at": "2026-12-11T08:10:42-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -12518,19 +12616,19 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.49,
-      "finished_at": "2026-12-10T08:47:29-03:00",
-      "last_success_at": "2026-12-10T08:47:29-03:00"
+      "duration_seconds": 16.27,
+      "finished_at": "2026-12-11T08:10:58-03:00",
+      "last_success_at": "2026-12-11T08:10:58-03:00"
     },
     {
       "source_id": "central_sul",
       "name": "Central Sul de Leilões",
       "status": "success",
       "pages_read": 1,
-      "listings_found": 3,
+      "listings_found": 1,
       "error": null,
       "listings_by_city": {
-        "Joinville": 2,
+        "Joinville": 0,
         "Balneário Camboriú": 1,
         "Itapema": 0,
         "Balneário Piçarras": 0,
@@ -12540,9 +12638,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 22.58,
-      "finished_at": "2026-12-10T08:47:51-03:00",
-      "last_success_at": "2026-12-10T08:47:51-03:00"
+      "duration_seconds": 17.96,
+      "finished_at": "2026-12-11T08:11:16-03:00",
+      "last_success_at": "2026-12-11T08:11:16-03:00"
     },
     {
       "source_id": "daux",
@@ -12562,9 +12660,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 17.61,
-      "finished_at": "2026-12-10T08:48:09-03:00",
-      "last_success_at": "2026-12-10T08:48:09-03:00"
+      "duration_seconds": 16.34,
+      "finished_at": "2026-12-11T08:11:33-03:00",
+      "last_success_at": "2026-12-11T08:11:33-03:00"
     },
     {
       "source_id": "baldissera",
@@ -12584,9 +12682,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.55,
-      "finished_at": "2026-12-10T08:48:21-03:00",
-      "last_success_at": "2026-12-10T08:48:21-03:00"
+      "duration_seconds": 11.61,
+      "finished_at": "2026-12-11T08:11:44-03:00",
+      "last_success_at": "2026-12-11T08:11:44-03:00"
     },
     {
       "source_id": "junkes",
@@ -12606,21 +12704,21 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.59,
-      "finished_at": "2026-12-10T08:48:23-03:00",
-      "last_success_at": "2026-12-10T08:48:23-03:00"
+      "duration_seconds": 2.61,
+      "finished_at": "2026-12-11T08:11:47-03:00",
+      "last_success_at": "2026-12-11T08:11:47-03:00"
     },
     {
       "source_id": "damiani",
       "name": "Damiani Leilões",
       "status": "success",
       "pages_read": 1,
-      "listings_found": 4,
+      "listings_found": 2,
       "error": null,
       "listings_by_city": {
         "Joinville": 1,
-        "Balneário Camboriú": 1,
-        "Itapema": 1,
+        "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 1,
@@ -12628,17 +12726,17 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 27.93,
-      "finished_at": "2026-12-10T08:48:51-03:00",
-      "last_success_at": "2026-12-10T08:48:51-03:00"
+      "duration_seconds": 19.51,
+      "finished_at": "2026-12-11T08:12:07-03:00",
+      "last_success_at": "2026-12-11T08:12:07-03:00"
     },
     {
       "source_id": "delucca",
       "name": "De Lucca Leilões",
-      "status": "success",
-      "pages_read": 1,
+      "status": "failed",
+      "pages_read": 0,
       "listings_found": 0,
-      "error": null,
+      "error": "Página carregada, mas o formato dos resultados ainda não foi reconhecido.",
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
@@ -12650,9 +12748,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.8,
-      "finished_at": "2026-12-10T08:48:54-03:00",
-      "last_success_at": "2026-12-10T08:48:54-03:00"
+      "duration_seconds": 1.74,
+      "finished_at": "2026-12-11T08:12:08-03:00"
     },
     {
       "source_id": "je",
@@ -12672,9 +12769,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 54.77,
-      "finished_at": "2026-12-10T08:49:49-03:00",
-      "last_success_at": "2026-12-10T08:49:49-03:00"
+      "duration_seconds": 36.48,
+      "finished_at": "2026-12-11T08:12:45-03:00",
+      "last_success_at": "2026-12-11T08:12:45-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -12694,9 +12791,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.1,
-      "finished_at": "2026-12-10T08:49:54-03:00",
-      "last_success_at": "2026-12-10T08:49:54-03:00"
+      "duration_seconds": 5.62,
+      "finished_at": "2026-12-11T08:12:51-03:00",
+      "last_success_at": "2026-12-11T08:12:51-03:00"
     },
     {
       "source_id": "capta",
@@ -12716,9 +12813,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 13.33,
-      "finished_at": "2026-12-10T08:50:08-03:00",
-      "last_success_at": "2026-12-10T08:50:08-03:00"
+      "duration_seconds": 14.46,
+      "finished_at": "2026-12-11T08:13:05-03:00",
+      "last_success_at": "2026-12-11T08:13:05-03:00"
     }
   ]
 }

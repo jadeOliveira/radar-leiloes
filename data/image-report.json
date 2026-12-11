@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-10T08:50:54-03:00",
-  "total_listings": 138,
-  "listings_with_images": 132,
+  "checked_at": "2026-12-11T08:13:26-03:00",
+  "total_listings": 139,
+  "listings_with_images": 133,
   "recovered_ids": [],
   "missing_image_ids": [
     "258ad2955eb080d86d9b",
@@ -33,7 +33,89 @@
       "error": "Fonte bloqueada nesta execução; sem novas tentativas."
     }
   ],
-  "discarded_recovery_ids": [
-    "5d221589d1966d793db1"
+  "discarded_recoveries": [
+    {
+      "property_id": "5d221589d1966d793db1",
+      "reason": "Provável duplicata do Hasta 3ec07dc11fd1af05a147: apartamento Penha 118,19m² R$1.885.630; não mesclar sem confirmação.",
+      "observation": {
+        "id": "5d221589d1966d793db1",
+        "source_ids": [
+          "leiloeiro_publico"
+        ],
+        "source_listing_ids": [
+          "22.190:4352:1"
+        ],
+        "source_listing_urls": [
+          "https://www.leiloeiropublico.com.br/DetalheLote.aspx?Leilao=22.190&Lote=4352&Sublote=1"
+        ],
+        "city": "Penha",
+        "state": "SC",
+        "neighborhood": null,
+        "address": null,
+        "property_type": "Apartamento",
+        "area_privative_m2": 118.19,
+        "area_built_m2": null,
+        "area_total_m2": null,
+        "registry_number": null,
+        "registry_office": null,
+        "auction_lot": "4352",
+        "auctioneer": "Leiloeiro Público",
+        "seller": null,
+        "modality": null,
+        "appraisal_value_brl": 1885630.0,
+        "first_minimum_bid_brl": null,
+        "second_minimum_bid_brl": null,
+        "current_minimum_bid_brl": 1885630.0,
+        "source_listing_price_brl": null,
+        "discount_on_appraisal_percent": 0.0,
+        "auction_events": [],
+        "commission_percent": null,
+        "payment_conditions": null,
+        "occupancy": null,
+        "status": "unknown",
+        "official_url": "https://www.leiloeiropublico.com.br/DetalheLote.aspx?Leilao=22.190&Lote=4352&Sublote=1",
+        "source_listing_url": "https://www.leiloeiropublico.com.br/DetalheLote.aspx?Leilao=22.190&Lote=4352&Sublote=1",
+        "validation_status": "verified",
+        "edital_url": null,
+        "document_urls": [],
+        "image_urls": [
+          "https://arquivos.leiloeiropublico.com.br/Foto/2022/22.190/Lote.4352.1/4352E.jpg",
+          "https://arquivos.leiloeiropublico.com.br/Foto/2022/22.190/Lote.4352.1/4352A.jpg",
+          "https://arquivos.leiloeiropublico.com.br/Foto/2022/22.190/Lote.4352.1/4352B.jpg",
+          "https://arquivos.leiloeiropublico.com.br/Foto/2022/22.190/Lote.4352.1/4352C.jpg",
+          "https://arquivos.leiloeiropublico.com.br/Foto/2022/22.190/Lote.4352.1/4352D.jpg",
+          "https://arquivos.leiloeiropublico.com.br/Foto/2022/22.190/Lote.4352.1/4352a.jpg"
+        ],
+        "first_seen_at": "2026-12-11T08:09:49-03:00",
+        "last_checked_at": "2026-12-11T08:13:05-03:00",
+        "classification": "B",
+        "risk_flags": [
+          "occupancy_unknown"
+        ],
+        "field_verification": {
+          "city": "declared",
+          "property_type": "declared",
+          "appraisal_value_brl": "declared",
+          "first_minimum_bid_brl": "unknown",
+          "second_minimum_bid_brl": "unknown",
+          "current_minimum_bid_brl": "declared",
+          "occupancy": "unknown",
+          "registry_number": "unknown",
+          "auction_events": "unknown",
+          "source_listing_price_brl": "unknown",
+          "official_url": "verified",
+          "address": "unknown",
+          "registry_office": "unknown"
+        },
+        "provenance": {
+          "source_id": "leiloeiro_publico",
+          "captured_from": "https://www.leiloeiropublico.com.br/DetalheLote.aspx?Leilao=22.190&Lote=4352&Sublote=1",
+          "is_aggregator": false,
+          "raw_text": "Penha/SC 4352 PENHA (SC): APARTAMENTO 118,19 M² R$ *** R$ 1.885.630,00 R$ 1.885.630,00 Venda Direta"
+        },
+        "newly_discovered_at": "2026-12-11T08:13:05-03:00",
+        "image_source_url": "https://www.leiloeiropublico.com.br/DetalheLote.aspx?Leilao=22.190&Lote=4352&Sublote=1"
+      }
+    }
   ]
 }

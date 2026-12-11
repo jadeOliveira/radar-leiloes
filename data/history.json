@@ -2149,6 +2149,21 @@
         }
       ],
       "detected_at": "2026-12-10T08:50:08-03:00"
+    },
+    {
+      "property_id": "71db12339b027e313c21",
+      "city": "Barra Velha",
+      "source_ids": [
+        "daniel_garcia"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-11T08:13:05-03:00"
     }
   ]
 }
