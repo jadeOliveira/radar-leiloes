@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:13:26-03:00",
+  "updated_at": "2026-12-12T10:37:24-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -1549,6 +1549,78 @@
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
     {
+      "id": "a54a4afec57dd58e92a7",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3399449-edificio-santa-marta-balneario-camboriu"
+      ],
+      "city": "Balneário Camboriú",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 2090000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3399449-edificio-santa-marta-balneario-camboriu",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://venda-imoveis.caixa.gov.br/fotos/F000001032214021.jpg"
+      ],
+      "first_seen_at": "2026-12-12T08:35:27-03:00",
+      "last_checked_at": "2026-12-12T09:37:46-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3399449-edificio-santa-marta-balneario-camboriu",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Edifício santa marta 📍 Balneário Camboriú, SC R$ 2.090.000,00"
+      },
+      "newly_discovered_at": "2026-12-12T09:37:46-03:00"
+    },
+    {
       "id": "b1f1e0aee20d64f59b19",
       "source_ids": [
         "hasta"
@@ -1834,6 +1906,78 @@
       "newly_discovered_at": "2026-11-29T08:18:34-03:00"
     },
     {
+      "id": "c2bb77b2f5e5578fdedb",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3412193-apartamento-no-centro-de-balneario-camboriu-sc-1-suite-terraco-vaga-ao-lado-do"
+      ],
+      "city": "Balneário Camboriú",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 640000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3412193-apartamento-no-centro-de-balneario-camboriu-sc-1-suite-terraco-vaga-ao-lado-do",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://ms.sbwebservices.net/photos/655227d0-4928-4b43-aa0a-ccc926db79c2.jpg"
+      ],
+      "first_seen_at": "2026-12-12T08:35:27-03:00",
+      "last_checked_at": "2026-12-12T09:37:46-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3412193-apartamento-no-centro-de-balneario-camboriu-sc-1-suite-terraco-vaga-ao-lado-do",
+        "is_aggregator": true,
+        "raw_text": "Apartamento APARTAMENTO NO CENTRO DE BALNEÁRIO CAMBORIÚ/SC 1 SUÍTE | TERRAÇO | VAGA - Ao lado do Atlântico Shopping Center 📍 Balneário Camboriú, SC R$ 640.000,00"
+      },
+      "newly_discovered_at": "2026-12-12T09:37:46-03:00"
+    },
+    {
       "id": "c3df0e42a7ce5c71b90c",
       "source_ids": [
         "central_sul"
@@ -2009,6 +2153,78 @@
         "raw_text": "Apartamento Apartamento Condomínio, Residencial, 2 dormitório(s), 1 vaga(s) de garagem 📍 Balneário Camboriú, SC R$ 1.100.000,00"
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
+    },
+    {
+      "id": "d91d57deae7279989f86",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2871035-terreno-balneario-camboriu-santa-catarina"
+      ],
+      "city": "Balneário Camboriú",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 3430000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2871035-terreno-balneario-camboriu-santa-catarina",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/ac/acd90252585605793350e2e70aa3351c98897e9e7768253defe15e97d2d66b23.jpg"
+      ],
+      "first_seen_at": "2026-12-12T08:35:25-03:00",
+      "last_checked_at": "2026-12-12T09:37:46-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2871035-terreno-balneario-camboriu-santa-catarina",
+        "is_aggregator": true,
+        "raw_text": "Terreno Terreno - balneário camboriú | santa catarina 📍 Balneário Camboriú, SC R$ 3.430.000,00"
+      },
+      "newly_discovered_at": "2026-12-12T09:37:46-03:00"
     },
     {
       "id": "f7f523862b7cbec7e7c8",
@@ -12268,8 +12484,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.22,
-      "finished_at": "2026-12-11T08:05:33-03:00"
+      "duration_seconds": 0.26,
+      "finished_at": "2026-12-12T08:02:29-03:00"
     },
     {
       "source_id": "caixa",
@@ -12289,8 +12505,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.52,
-      "finished_at": "2026-12-11T08:05:35-03:00"
+      "duration_seconds": 2.62,
+      "finished_at": "2026-12-12T08:02:31-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -12310,9 +12526,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 25.77,
-      "finished_at": "2026-12-11T08:06:01-03:00",
-      "last_success_at": "2026-12-11T08:06:01-03:00"
+      "duration_seconds": 25.94,
+      "finished_at": "2026-12-12T08:18:10-03:00",
+      "last_success_at": "2026-12-12T08:18:10-03:00"
     },
     {
       "source_id": "superbid",
@@ -12332,8 +12548,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.34,
-      "finished_at": "2026-12-11T08:06:01-03:00"
+      "duration_seconds": 0.16,
+      "finished_at": "2026-12-12T08:18:10-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -12353,9 +12569,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.34,
-      "finished_at": "2026-12-11T08:06:08-03:00",
-      "last_success_at": "2026-12-11T08:06:08-03:00"
+      "duration_seconds": 6.19,
+      "finished_at": "2026-12-12T08:18:16-03:00",
+      "last_success_at": "2026-12-12T08:18:16-03:00"
     },
     {
       "source_id": "duarte",
@@ -12375,9 +12591,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.5,
-      "finished_at": "2026-12-11T08:06:18-03:00",
-      "last_success_at": "2026-12-11T08:06:18-03:00"
+      "duration_seconds": 10.37,
+      "finished_at": "2026-12-12T08:18:27-03:00",
+      "last_success_at": "2026-12-12T08:18:27-03:00"
     },
     {
       "source_id": "zampieri",
@@ -12397,9 +12613,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.02,
-      "finished_at": "2026-12-11T08:06:24-03:00",
-      "last_success_at": "2026-12-11T08:06:24-03:00"
+      "duration_seconds": 5.1,
+      "finished_at": "2026-12-12T08:18:32-03:00",
+      "last_success_at": "2026-12-12T08:18:32-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -12419,9 +12635,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.42,
-      "finished_at": "2026-12-11T08:06:26-03:00",
-      "last_success_at": "2026-12-11T08:06:26-03:00"
+      "duration_seconds": 2.64,
+      "finished_at": "2026-12-12T08:18:34-03:00",
+      "last_success_at": "2026-12-12T08:18:34-03:00"
     },
     {
       "source_id": "freitas",
@@ -12441,9 +12657,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 7.98,
-      "finished_at": "2026-12-11T08:06:34-03:00",
-      "last_success_at": "2026-12-11T08:06:34-03:00"
+      "duration_seconds": 8.13,
+      "finished_at": "2026-12-12T08:18:43-03:00",
+      "last_success_at": "2026-12-12T08:18:43-03:00"
     },
     {
       "source_id": "comprei",
@@ -12463,8 +12679,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.28,
-      "finished_at": "2026-12-11T08:06:35-03:00"
+      "duration_seconds": 1.32,
+      "finished_at": "2026-12-12T08:18:44-03:00"
     },
     {
       "source_id": "sampaio",
@@ -12484,9 +12700,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 12.19,
-      "finished_at": "2026-12-11T08:06:48-03:00",
-      "last_success_at": "2026-12-11T08:06:48-03:00"
+      "duration_seconds": 12.16,
+      "finished_at": "2026-12-12T08:18:56-03:00",
+      "last_success_at": "2026-12-12T08:18:56-03:00"
     },
     {
       "source_id": "machado",
@@ -12506,20 +12722,20 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.8,
-      "finished_at": "2026-12-11T08:06:54-03:00",
-      "last_success_at": "2026-12-11T08:06:54-03:00"
+      "duration_seconds": 5.1,
+      "finished_at": "2026-12-12T08:19:01-03:00",
+      "last_success_at": "2026-12-12T08:19:01-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
       "status": "partial",
-      "pages_read": 1,
-      "listings_found": 29,
-      "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Itapema: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
+      "pages_read": 2,
+      "listings_found": 24,
+      "error": "Itapema: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
       "listings_by_city": {
-        "Joinville": 29,
-        "Balneário Camboriú": 0,
+        "Joinville": 0,
+        "Balneário Camboriú": 24,
         "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
@@ -12528,9 +12744,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 23.19,
-      "finished_at": "2026-12-11T08:07:18-03:00",
-      "last_success_at": "2026-12-11T08:07:18-03:00"
+      "duration_seconds": 23.55,
+      "finished_at": "2026-12-12T08:35:32-03:00",
+      "last_success_at": "2026-12-12T08:35:32-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -12550,9 +12766,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 48.44,
-      "finished_at": "2026-12-11T08:08:06-03:00",
-      "last_success_at": "2026-12-11T08:08:06-03:00"
+      "duration_seconds": 49.4,
+      "finished_at": "2026-12-12T08:51:33-03:00",
+      "last_success_at": "2026-12-12T08:51:33-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -12572,19 +12788,19 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 1
       },
-      "duration_seconds": 102.74,
-      "finished_at": "2026-12-11T08:09:49-03:00",
-      "last_success_at": "2026-12-11T08:09:49-03:00"
+      "duration_seconds": 101.09,
+      "finished_at": "2026-12-12T09:19:38-03:00",
+      "last_success_at": "2026-12-12T09:19:38-03:00"
     },
     {
       "source_id": "donizette",
       "name": "Donizette Leilões",
       "status": "success",
-      "pages_read": 6,
-      "listings_found": 7,
+      "pages_read": 3,
+      "listings_found": 6,
       "error": null,
       "listings_by_city": {
-        "Joinville": 3,
+        "Joinville": 2,
         "Balneário Camboriú": 3,
         "Itapema": 0,
         "Balneário Piçarras": 0,
@@ -12594,9 +12810,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 52.97,
-      "finished_at": "2026-12-11T08:10:42-03:00",
-      "last_success_at": "2026-12-11T08:10:42-03:00"
+      "duration_seconds": 42.54,
+      "finished_at": "2026-12-12T09:25:18-03:00",
+      "last_success_at": "2026-12-12T09:25:18-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -12616,9 +12832,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.27,
-      "finished_at": "2026-12-11T08:10:58-03:00",
-      "last_success_at": "2026-12-11T08:10:58-03:00"
+      "duration_seconds": 16.39,
+      "finished_at": "2026-12-12T09:25:35-03:00",
+      "last_success_at": "2026-12-12T09:25:35-03:00"
     },
     {
       "source_id": "central_sul",
@@ -12638,9 +12854,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 17.96,
-      "finished_at": "2026-12-11T08:11:16-03:00",
-      "last_success_at": "2026-12-11T08:11:16-03:00"
+      "duration_seconds": 22.22,
+      "finished_at": "2026-12-12T09:25:57-03:00",
+      "last_success_at": "2026-12-12T09:25:57-03:00"
     },
     {
       "source_id": "daux",
@@ -12660,9 +12876,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.34,
-      "finished_at": "2026-12-11T08:11:33-03:00",
-      "last_success_at": "2026-12-11T08:11:33-03:00"
+      "duration_seconds": 22.48,
+      "finished_at": "2026-12-12T09:26:19-03:00",
+      "last_success_at": "2026-12-12T09:26:19-03:00"
     },
     {
       "source_id": "baldissera",
@@ -12682,9 +12898,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.61,
-      "finished_at": "2026-12-11T08:11:44-03:00",
-      "last_success_at": "2026-12-11T08:11:44-03:00"
+      "duration_seconds": 11.53,
+      "finished_at": "2026-12-12T09:26:31-03:00",
+      "last_success_at": "2026-12-12T09:26:31-03:00"
     },
     {
       "source_id": "junkes",
@@ -12704,9 +12920,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.61,
-      "finished_at": "2026-12-11T08:11:47-03:00",
-      "last_success_at": "2026-12-11T08:11:47-03:00"
+      "duration_seconds": 2.85,
+      "finished_at": "2026-12-12T09:26:34-03:00",
+      "last_success_at": "2026-12-12T09:26:34-03:00"
     },
     {
       "source_id": "damiani",
@@ -12726,9 +12942,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.51,
-      "finished_at": "2026-12-11T08:12:07-03:00",
-      "last_success_at": "2026-12-11T08:12:07-03:00"
+      "duration_seconds": 19.72,
+      "finished_at": "2026-12-12T09:31:52-03:00",
+      "last_success_at": "2026-12-12T09:31:52-03:00"
     },
     {
       "source_id": "delucca",
@@ -12748,8 +12964,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.74,
-      "finished_at": "2026-12-11T08:12:08-03:00"
+      "duration_seconds": 1.39,
+      "finished_at": "2026-12-12T09:31:53-03:00"
     },
     {
       "source_id": "je",
@@ -12769,9 +12985,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 36.48,
-      "finished_at": "2026-12-11T08:12:45-03:00",
-      "last_success_at": "2026-12-11T08:12:45-03:00"
+      "duration_seconds": 37.0,
+      "finished_at": "2026-12-12T09:32:30-03:00",
+      "last_success_at": "2026-12-12T09:32:30-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -12791,9 +13007,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.62,
-      "finished_at": "2026-12-11T08:12:51-03:00",
-      "last_success_at": "2026-12-11T08:12:51-03:00"
+      "duration_seconds": 8.09,
+      "finished_at": "2026-12-12T09:37:37-03:00",
+      "last_success_at": "2026-12-12T09:37:37-03:00"
     },
     {
       "source_id": "capta",
@@ -12813,9 +13029,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 14.46,
-      "finished_at": "2026-12-11T08:13:05-03:00",
-      "last_success_at": "2026-12-11T08:13:05-03:00"
+      "duration_seconds": 9.21,
+      "finished_at": "2026-12-12T09:37:46-03:00",
+      "last_success_at": "2026-12-12T09:37:46-03:00"
     }
   ]
 }

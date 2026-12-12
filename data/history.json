@@ -2164,6 +2164,51 @@
         }
       ],
       "detected_at": "2026-12-11T08:13:05-03:00"
+    },
+    {
+      "property_id": "d91d57deae7279989f86",
+      "city": "Balneário Camboriú",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-12T09:37:46-03:00"
+    },
+    {
+      "property_id": "a54a4afec57dd58e92a7",
+      "city": "Balneário Camboriú",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-12T09:37:46-03:00"
+    },
+    {
+      "property_id": "c2bb77b2f5e5578fdedb",
+      "city": "Balneário Camboriú",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-12T09:37:46-03:00"
     }
   ]
 }
