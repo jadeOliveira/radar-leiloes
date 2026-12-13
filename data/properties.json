@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:37:24-03:00",
+  "updated_at": "2026-12-13T10:09:15-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -4488,6 +4488,78 @@
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
     {
+      "id": "23f004918a6d1ba0729e",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2255866-res-spazio-jardim-de-viena"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 144000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2255866-res-spazio-jardim-de-viena",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/91/91b81147a7d151ff0d07fb3db77b39b78caac44db2162c18ec904e6fa891e45e.jpg"
+      ],
+      "first_seen_at": "2026-12-13T08:35:49-03:00",
+      "last_checked_at": "2026-12-13T09:59:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2255866-res-spazio-jardim-de-viena",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Res spazio jardim de viena 📍 Joinville, SC R$ 144.000,00"
+      },
+      "newly_discovered_at": "2026-12-13T09:59:41-03:00"
+    },
+    {
       "id": "30a95faa59307c10f75b",
       "source_ids": [
         "hasta"
@@ -6011,6 +6083,78 @@
         "raw_text": "Apartamento Res vila germanica cj res bremen 📍 Joinville, SC R$ 240.000,00"
       },
       "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "635c3cd85a14d4651e24",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3393150-apartamento-joinville-sc-floresta-avenida-antonio-ramos-alvim-1095"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 800840.92,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3393150-apartamento-joinville-sc-floresta-avenida-antonio-ramos-alvim-1095",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://imagens.portalzuk.com.br/mini/2026/12/8cac5e9c1d9a0fec9c53cc49dd811381.jpg"
+      ],
+      "first_seen_at": "2026-12-13T08:35:52-03:00",
+      "last_checked_at": "2026-12-13T09:59:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3393150-apartamento-joinville-sc-floresta-avenida-antonio-ramos-alvim-1095",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento - Joinville / SC - Floresta Avenida Antônio Ramos Alvim, 1095 📍 Joinville, SC R$ 800.840,92"
+      },
+      "newly_discovered_at": "2026-12-13T09:59:41-03:00"
     },
     {
       "id": "69f3ebac3b9d21554d6e",
@@ -9058,6 +9202,78 @@
         "raw_text": "Casa Casa joinville sc 40.946 📍 Joinville, SC R$ 1.092.462,19"
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
+    },
+    {
+      "id": "cc4ab7f133f8020f3dc7",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3400151-joinville-floresta"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 1017406.56,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3400151-joinville-floresta",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/e2/e2a26a9dc14f0756c1b3087774b06d5072b28e7fac86cbcea14e311f46fd4172.jpg"
+      ],
+      "first_seen_at": "2026-12-13T08:35:53-03:00",
+      "last_checked_at": "2026-12-13T09:59:41-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3400151-joinville-floresta",
+        "is_aggregator": true,
+        "raw_text": "Casa Joinville - floresta 📍 Joinville, SC R$ 1.017.406,56"
+      },
+      "newly_discovered_at": "2026-12-13T09:59:41-03:00"
     },
     {
       "id": "ce53bc97541685740e5d",
@@ -12484,8 +12700,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.26,
-      "finished_at": "2026-12-12T08:02:29-03:00"
+      "duration_seconds": 0.19,
+      "finished_at": "2026-12-13T08:01:20-03:00"
     },
     {
       "source_id": "caixa",
@@ -12505,8 +12721,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.62,
-      "finished_at": "2026-12-12T08:02:31-03:00"
+      "duration_seconds": 2.73,
+      "finished_at": "2026-12-13T08:01:23-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -12526,9 +12742,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 25.94,
-      "finished_at": "2026-12-12T08:18:10-03:00",
-      "last_success_at": "2026-12-12T08:18:10-03:00"
+      "duration_seconds": 27.99,
+      "finished_at": "2026-12-13T08:18:20-03:00",
+      "last_success_at": "2026-12-13T08:18:20-03:00"
     },
     {
       "source_id": "superbid",
@@ -12548,8 +12764,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.16,
-      "finished_at": "2026-12-12T08:18:10-03:00"
+      "duration_seconds": 0.12,
+      "finished_at": "2026-12-13T08:18:20-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -12569,9 +12785,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.19,
-      "finished_at": "2026-12-12T08:18:16-03:00",
-      "last_success_at": "2026-12-12T08:18:16-03:00"
+      "duration_seconds": 6.26,
+      "finished_at": "2026-12-13T08:18:26-03:00",
+      "last_success_at": "2026-12-13T08:18:26-03:00"
     },
     {
       "source_id": "duarte",
@@ -12591,9 +12807,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.37,
-      "finished_at": "2026-12-12T08:18:27-03:00",
-      "last_success_at": "2026-12-12T08:18:27-03:00"
+      "duration_seconds": 9.85,
+      "finished_at": "2026-12-13T08:18:36-03:00",
+      "last_success_at": "2026-12-13T08:18:36-03:00"
     },
     {
       "source_id": "zampieri",
@@ -12613,9 +12829,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.1,
-      "finished_at": "2026-12-12T08:18:32-03:00",
-      "last_success_at": "2026-12-12T08:18:32-03:00"
+      "duration_seconds": 5.07,
+      "finished_at": "2026-12-13T08:18:41-03:00",
+      "last_success_at": "2026-12-13T08:18:41-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -12635,9 +12851,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.64,
-      "finished_at": "2026-12-12T08:18:34-03:00",
-      "last_success_at": "2026-12-12T08:18:34-03:00"
+      "duration_seconds": 2.48,
+      "finished_at": "2026-12-13T08:18:44-03:00",
+      "last_success_at": "2026-12-13T08:18:44-03:00"
     },
     {
       "source_id": "freitas",
@@ -12657,9 +12873,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.13,
-      "finished_at": "2026-12-12T08:18:43-03:00",
-      "last_success_at": "2026-12-12T08:18:43-03:00"
+      "duration_seconds": 8.41,
+      "finished_at": "2026-12-13T08:18:52-03:00",
+      "last_success_at": "2026-12-13T08:18:52-03:00"
     },
     {
       "source_id": "comprei",
@@ -12679,8 +12895,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.32,
-      "finished_at": "2026-12-12T08:18:44-03:00"
+      "duration_seconds": 1.44,
+      "finished_at": "2026-12-13T08:18:54-03:00"
     },
     {
       "source_id": "sampaio",
@@ -12700,9 +12916,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 12.16,
-      "finished_at": "2026-12-12T08:18:56-03:00",
-      "last_success_at": "2026-12-12T08:18:56-03:00"
+      "duration_seconds": 12.14,
+      "finished_at": "2026-12-13T08:19:06-03:00",
+      "last_success_at": "2026-12-13T08:19:06-03:00"
     },
     {
       "source_id": "machado",
@@ -12722,20 +12938,20 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.1,
-      "finished_at": "2026-12-12T08:19:01-03:00",
-      "last_success_at": "2026-12-12T08:19:01-03:00"
+      "duration_seconds": 4.99,
+      "finished_at": "2026-12-13T08:19:11-03:00",
+      "last_success_at": "2026-12-13T08:19:11-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
       "status": "partial",
-      "pages_read": 2,
-      "listings_found": 24,
-      "error": "Itapema: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
+      "pages_read": 1,
+      "listings_found": 31,
+      "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Itapema: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
       "listings_by_city": {
-        "Joinville": 0,
-        "Balneário Camboriú": 24,
+        "Joinville": 31,
+        "Balneário Camboriú": 0,
         "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
@@ -12744,9 +12960,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 23.55,
-      "finished_at": "2026-12-12T08:35:32-03:00",
-      "last_success_at": "2026-12-12T08:35:32-03:00"
+      "duration_seconds": 27.2,
+      "finished_at": "2026-12-13T08:35:55-03:00",
+      "last_success_at": "2026-12-13T08:35:55-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -12766,9 +12982,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 49.4,
-      "finished_at": "2026-12-12T08:51:33-03:00",
-      "last_success_at": "2026-12-12T08:51:33-03:00"
+      "duration_seconds": 72.11,
+      "finished_at": "2026-12-13T08:37:07-03:00",
+      "last_success_at": "2026-12-13T08:37:07-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -12788,9 +13004,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 1
       },
-      "duration_seconds": 101.09,
-      "finished_at": "2026-12-12T09:19:38-03:00",
-      "last_success_at": "2026-12-12T09:19:38-03:00"
+      "duration_seconds": 110.26,
+      "finished_at": "2026-12-13T09:18:06-03:00",
+      "last_success_at": "2026-12-13T09:18:06-03:00"
     },
     {
       "source_id": "donizette",
@@ -12810,9 +13026,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 42.54,
-      "finished_at": "2026-12-12T09:25:18-03:00",
-      "last_success_at": "2026-12-12T09:25:18-03:00"
+      "duration_seconds": 39.2,
+      "finished_at": "2026-12-13T09:18:45-03:00",
+      "last_success_at": "2026-12-13T09:18:45-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -12832,9 +13048,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.39,
-      "finished_at": "2026-12-12T09:25:35-03:00",
-      "last_success_at": "2026-12-12T09:25:35-03:00"
+      "duration_seconds": 19.51,
+      "finished_at": "2026-12-13T09:35:01-03:00",
+      "last_success_at": "2026-12-13T09:35:01-03:00"
     },
     {
       "source_id": "central_sul",
@@ -12854,9 +13070,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 22.22,
-      "finished_at": "2026-12-12T09:25:57-03:00",
-      "last_success_at": "2026-12-12T09:25:57-03:00"
+      "duration_seconds": 22.24,
+      "finished_at": "2026-12-13T09:35:23-03:00",
+      "last_success_at": "2026-12-13T09:35:23-03:00"
     },
     {
       "source_id": "daux",
@@ -12876,9 +13092,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 22.48,
-      "finished_at": "2026-12-12T09:26:19-03:00",
-      "last_success_at": "2026-12-12T09:26:19-03:00"
+      "duration_seconds": 15.76,
+      "finished_at": "2026-12-13T09:35:39-03:00",
+      "last_success_at": "2026-12-13T09:35:39-03:00"
     },
     {
       "source_id": "baldissera",
@@ -12898,9 +13114,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.53,
-      "finished_at": "2026-12-12T09:26:31-03:00",
-      "last_success_at": "2026-12-12T09:26:31-03:00"
+      "duration_seconds": 12.49,
+      "finished_at": "2026-12-13T09:53:24-03:00",
+      "last_success_at": "2026-12-13T09:53:24-03:00"
     },
     {
       "source_id": "junkes",
@@ -12920,9 +13136,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.85,
-      "finished_at": "2026-12-12T09:26:34-03:00",
-      "last_success_at": "2026-12-12T09:26:34-03:00"
+      "duration_seconds": 2.6,
+      "finished_at": "2026-12-13T09:53:26-03:00",
+      "last_success_at": "2026-12-13T09:53:26-03:00"
     },
     {
       "source_id": "damiani",
@@ -12942,9 +13158,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.72,
-      "finished_at": "2026-12-12T09:31:52-03:00",
-      "last_success_at": "2026-12-12T09:31:52-03:00"
+      "duration_seconds": 19.52,
+      "finished_at": "2026-12-13T09:53:46-03:00",
+      "last_success_at": "2026-12-13T09:53:46-03:00"
     },
     {
       "source_id": "delucca",
@@ -12964,8 +13180,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.39,
-      "finished_at": "2026-12-12T09:31:53-03:00"
+      "duration_seconds": 1.38,
+      "finished_at": "2026-12-13T09:53:47-03:00"
     },
     {
       "source_id": "je",
@@ -12985,9 +13201,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 37.0,
-      "finished_at": "2026-12-12T09:32:30-03:00",
-      "last_success_at": "2026-12-12T09:32:30-03:00"
+      "duration_seconds": 38.56,
+      "finished_at": "2026-12-13T09:59:25-03:00",
+      "last_success_at": "2026-12-13T09:59:25-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -13007,9 +13223,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.09,
-      "finished_at": "2026-12-12T09:37:37-03:00",
-      "last_success_at": "2026-12-12T09:37:37-03:00"
+      "duration_seconds": 5.57,
+      "finished_at": "2026-12-13T09:59:30-03:00",
+      "last_success_at": "2026-12-13T09:59:30-03:00"
     },
     {
       "source_id": "capta",
@@ -13029,9 +13245,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 9.21,
-      "finished_at": "2026-12-12T09:37:46-03:00",
-      "last_success_at": "2026-12-12T09:37:46-03:00"
+      "duration_seconds": 10.88,
+      "finished_at": "2026-12-13T09:59:41-03:00",
+      "last_success_at": "2026-12-13T09:59:41-03:00"
     }
   ]
 }
