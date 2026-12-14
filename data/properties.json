@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T10:09:15-03:00",
+  "updated_at": "2026-12-14T08:21:53-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -5417,8 +5417,8 @@
       "appraisal_value_brl": null,
       "first_minimum_bid_brl": 420000.0,
       "second_minimum_bid_brl": 210000.0,
-      "current_minimum_bid_brl": 420000.0,
-      "source_listing_price_brl": 420000.0,
+      "current_minimum_bid_brl": 210000.0,
+      "source_listing_price_brl": 210000.0,
       "discount_on_appraisal_percent": null,
       "auction_events": [
         {
@@ -5463,7 +5463,7 @@
         "https://static.suporteleiloes.com.br/donizetteleiloescombr/bens/9168/arquivos/sl-bem-9168-6b0ec6a04263c-6b0ec6a042e67.jpg"
       ],
       "first_seen_at": "2026-12-02T11:34:37-03:00",
-      "last_checked_at": "2026-12-02T11:35:55-03:00",
+      "last_checked_at": "2026-12-14T08:20:37-03:00",
       "classification": "B",
       "risk_flags": [
         "occupied"
@@ -5495,7 +5495,10 @@
         "source_id": "donizette",
         "captured_from": "https://www.donizetteleiloes.com.br/eventos/leilao/apartamento-area-privativa-101m-residencial-milena-no-bairro-costa-e-silva-em-joinville-sc/lote/11831/apartamento-area-privativa-101-64-m-residencial-milena-no-bairro-costa-e-silva-em-joinville-sc",
         "is_aggregator": false,
-        "raw_text": "Lote 1 COD. 9168 ABERTO PARA LANCES Apartamentos APARTAMENTO COM DE 101.64 M²ÁREA PRIVATIVA NO EDIFÍCIO MILENA EM JOINVILLE/SC Joinville - SC Lance Inicial R$ 420.000,00 0 WhatsApp Facebook Twitter E-mail APARTAMENTO ÁREA PRIVATIVA 101.64 M² RESIDENCIAL MILENA NO BAIRRO COSTA E SILVA EM JOINVILLE/SC Joinville - SC Rua Benjamin Constant, Costa e Silva Voltar para o evento Imagem meramente ilustrativa +19 Fotos Mapa Street View Encerra em 09/12/2026 a partir das 14:00 07 Dias 02 Horas 25 Minutos 22 Segundos 0 lances 1º Leilão 09/12/2026 14:00 R$ 420.000,00 2º Leilão 16/12/2026 14:00 R$ 210.000,00 Incremento R$ 200,00 Lance atual - - Status do Lote Aberto para Lances Faça Login para participar Leia atentamente o Edital de Leilão Documentos mapas mapas DEBITOS Número do Processo 5001625-94.2018.8.24.0038 Copiar Matrícula do imóvel 63.367 Débitos R$ 173.235,71 Imóvel ocupado Este imóvel encontra-se ocupado no momento. Avaliação Não informado Leiloeiro Ulisses Donizete Ramos (JUCESC AARC-309 | FAESC-041 | JUCEMG 1242 | JUCEPAR 22/363-L |JUCEG 153) Comitente 3ª VARA CÍVEL DA COMARCA DE JOINVILLE/SC Código Leilão 82/2026 Código Lote 011831 Número Lote LOTE 1 Tipo Judicial Recebimento de lances Somente online Descrição 01 APARTAMENTO Nº 1102, BLOCO B SITUADO NO EDIFÍCIO MILENA, sito na rua Benjamin Constant 1798, matriculado sob o nº 63.367 junto ao 1º Registro de Imóveis de Joinville/SC, descrito em sua área privativa de 101.64 m². Contendo 3 quartos sendo 1 suíte Sala de estar e jantar integradas Cozinha Área de serviço 2 banheiros Prédio conta ainda com: Vaga coberta 2 elevadores sendo um social e um de serviço Playground Área Pet Mercadinho 24 horas Quadra esportiva 2 salões de festas e Portaria. Localizado próximo de colégios, padaria, farmácias, PA Norte e com fácil acesso à BR-101. IMÓVEL:- Apartamento Residencial nº 1102, localizado no 12º pavimento do Bloco \"B\" do Conjunto Residencial MILENA, sito na rua Benjamim Constant, 1798, nesta cidade, com a área privativa de 101,64 ms2; área comum de 11,22 ms2; área construída de 112,86 ms2; e fração ideal de 0,75%, com direito a vaga para estacionamento de veículo de porte médio na garagem coletiva de nº 02 localizada na área externa do Conjunto. O referido Conjunto acha-se construído sobre um terreno situado nesta cidade, de forma irregular, fazendo frente com 4 linhas para a rua Benjamim Constant, lado Par, a primeira partindo da rua Guilherme medindo 15,00 metros, a segunda 17,00 metros, a terceira com 30,00 metros e a quarta também com 30,00 metros; tendo de fundos pelo lado direito de quem da rua olha 71,10 metros, limitando-se com a rua Guilherme e pelo lado esquerdo com terras de Luiz Witti e de Alvino Muller, numa extensão de 59,50 metros, fazendo o travessão dos fundos com 61,00 metros para terras de Guilherme Germano Hardt, contendo a área total de 4.950,00 metros quadrados. Observações PARCELAMENTO ADMITIDO 25% ENTRADA SALDO EM 30 PARCELAS parcelas mensais corrigidas pelo INPC/IBGE e acrescida"
+        "raw_text": "Lote 1 COD. 9168 ABERTO PARA LANCES Apartamentos APARTAMENTO COM DE 101.64 M²ÁREA PRIVATIVA NO EDIFÍCIO MILENA EM JOINVILLE/SC Joinville - SC Lance Inicial R$ 210.000,00 0 WhatsApp Facebook Twitter E-mail APARTAMENTO ÁREA PRIVATIVA 101.64 M² RESIDENCIAL MILENA NO BAIRRO COSTA E SILVA EM JOINVILLE/SC Joinville - SC Rua Benjamin Constant, Costa e Silva Voltar para o evento Imagem meramente ilustrativa +19 Fotos Mapa Street View Encerra em 16/12/2026 a partir das 14:00 02 Dias 05 Horas 42 Minutos 10 Segundos 0 lances 1º Leilão 09/12/2026 14:00 R$ 420.000,00 2º Leilão 16/12/2026 14:00 R$ 210.000,00 Incremento R$ 1.000,00 Lance atual - - Status do Lote Aberto para Lances Faça Login para participar Leia atentamente o Edital de Leilão Documentos mapas mapas DEBITOS 309_MATRIMOVEL3.pdf Número do Processo 5001625-94.2018.8.24.0038 Copiar Matrícula do imóvel 63.367 Débitos R$ 173.235,71 Imóvel ocupado Este imóvel encontra-se ocupado no momento. Avaliação Não informado Leiloeiro Ulisses Donizete Ramos (JUCESC AARC-309 | FAESC-041 | JUCEMG 1242 | JUCEPAR 22/363-L |JUCEG 153) Comitente 3ª VARA CÍVEL DA COMARCA DE JOINVILLE/SC Código Leilão 82/2026 Código Lote 011831 Número Lote LOTE 1 Tipo Judicial Recebimento de lances Somente online Descrição 01 APARTAMENTO Nº 1102, BLOCO B SITUADO NO EDIFÍCIO MILENA, sito na rua Benjamin Constant 1798, matriculado sob o nº 63.367 junto ao 1º Registro de Imóveis de Joinville/SC, descrito em sua área privativa de 101.64 m². Contendo 3 quartos sendo 1 suíte Sala de estar e jantar integradas Cozinha Área de serviço 2 banheiros Prédio conta ainda com: Vaga coberta 2 elevadores sendo um social e um de serviço Playground Área Pet Mercadinho 24 horas Quadra esportiva 2 salões de festas e Portaria. Localizado próximo de colégios, padaria, farmácias, PA Norte e com fácil acesso à BR-101. IMÓVEL:- Apartamento Residencial nº 1102, localizado no 12º pavimento do Bloco \"B\" do Conjunto Residencial MILENA, sito na rua Benjamim Constant, 1798, nesta cidade, com a área privativa de 101,64 ms2; área comum de 11,22 ms2; área construída de 112,86 ms2; e fração ideal de 0,75%, com direito a vaga para estacionamento de veículo de porte médio na garagem coletiva de nº 02 localizada na área externa do Conjunto. O referido Conjunto acha-se construído sobre um terreno situado nesta cidade, de forma irregular, fazendo frente com 4 linhas para a rua Benjamim Constant, lado Par, a primeira partindo da rua Guilherme medindo 15,00 metros, a segunda 17,00 metros, a terceira com 30,00 metros e a quarta também com 30,00 metros; tendo de fundos pelo lado direito de quem da rua olha 71,10 metros, limitando-se com a rua Guilherme e pelo lado esquerdo com terras de Luiz Witti e de Alvino Muller, numa extensão de 59,50 metros, fazendo o travessão dos fundos com 61,00 metros para terras de Guilherme Germano Hardt, contendo a área total de 4.950,00 metros quadrados. Observações PARCELAMENTO ADMITIDO 25% ENTRADA SALDO EM 30 PARCELAS parcelas mensais corrigidas pelo",
+        "source_listing_urls": [
+          "https://www.donizetteleiloes.com.br/eventos/leilao/apartamento-area-privativa-101m-residencial-milena-no-bairro-costa-e-silva-em-joinville-sc/lote/11831/apartamento-area-privativa-101-64-m-residencial-milena-no-bairro-costa-e-silva-em-joinville-sc"
+        ]
       },
       "newly_discovered_at": "2026-12-02T11:35:55-03:00"
     },
@@ -10791,6 +10794,77 @@
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
     {
+      "id": "fe47b9a686b986399335",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3397394-cond-parque-jardim-di-stuttgart-joinville"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 215930.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3397394-cond-parque-jardim-di-stuttgart-joinville",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/41/41bd0613ad958388812339dbbed6cbf8f0be757cd758b50957cdfbed5adffd22.jpg"
+      ],
+      "first_seen_at": "2026-12-14T08:13:08-03:00",
+      "last_checked_at": "2026-12-14T08:20:37-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3397394-cond-parque-jardim-di-stuttgart-joinville",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Cond parque jardim di stuttgart 📍 Joinville, SC R$ 215.930,00"
+      },
+      "newly_discovered_at": "2026-12-14T08:20:37-03:00"
+    },
+    {
       "id": "ff0550aaa13075996096",
       "source_ids": [
         "hasta"
@@ -12700,8 +12774,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.19,
-      "finished_at": "2026-12-13T08:01:20-03:00"
+      "duration_seconds": 0.26,
+      "finished_at": "2026-12-14T08:02:39-03:00"
     },
     {
       "source_id": "caixa",
@@ -12721,8 +12795,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.73,
-      "finished_at": "2026-12-13T08:01:23-03:00"
+      "duration_seconds": 3.58,
+      "finished_at": "2026-12-14T08:02:43-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -12742,9 +12816,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 27.99,
-      "finished_at": "2026-12-13T08:18:20-03:00",
-      "last_success_at": "2026-12-13T08:18:20-03:00"
+      "duration_seconds": 29.17,
+      "finished_at": "2026-12-14T08:03:16-03:00",
+      "last_success_at": "2026-12-14T08:03:16-03:00"
     },
     {
       "source_id": "superbid",
@@ -12764,8 +12838,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.12,
-      "finished_at": "2026-12-13T08:18:20-03:00"
+      "duration_seconds": 0.45,
+      "finished_at": "2026-12-14T08:03:16-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -12785,9 +12859,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.26,
-      "finished_at": "2026-12-13T08:18:26-03:00",
-      "last_success_at": "2026-12-13T08:18:26-03:00"
+      "duration_seconds": 6.87,
+      "finished_at": "2026-12-14T08:03:23-03:00",
+      "last_success_at": "2026-12-14T08:03:23-03:00"
     },
     {
       "source_id": "duarte",
@@ -12807,17 +12881,17 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 9.85,
-      "finished_at": "2026-12-13T08:18:36-03:00",
-      "last_success_at": "2026-12-13T08:18:36-03:00"
+      "duration_seconds": 13.0,
+      "finished_at": "2026-12-14T08:03:36-03:00",
+      "last_success_at": "2026-12-14T08:03:36-03:00"
     },
     {
       "source_id": "zampieri",
       "name": "Zampieri Leiloeiro",
-      "status": "success",
-      "pages_read": 1,
+      "status": "failed",
+      "pages_read": 0,
       "listings_found": 0,
-      "error": null,
+      "error": "Página carregada, mas o formato dos resultados ainda não foi reconhecido.",
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
@@ -12829,9 +12903,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.07,
-      "finished_at": "2026-12-13T08:18:41-03:00",
-      "last_success_at": "2026-12-13T08:18:41-03:00"
+      "duration_seconds": 2.83,
+      "finished_at": "2026-12-14T08:06:06-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -12851,9 +12924,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.48,
-      "finished_at": "2026-12-13T08:18:44-03:00",
-      "last_success_at": "2026-12-13T08:18:44-03:00"
+      "duration_seconds": 4.67,
+      "finished_at": "2026-12-14T08:06:11-03:00",
+      "last_success_at": "2026-12-14T08:06:11-03:00"
     },
     {
       "source_id": "freitas",
@@ -12873,9 +12946,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.41,
-      "finished_at": "2026-12-13T08:18:52-03:00",
-      "last_success_at": "2026-12-13T08:18:52-03:00"
+      "duration_seconds": 8.22,
+      "finished_at": "2026-12-14T08:06:19-03:00",
+      "last_success_at": "2026-12-14T08:06:19-03:00"
     },
     {
       "source_id": "comprei",
@@ -12896,7 +12969,7 @@
         "São Francisco do Sul": 0
       },
       "duration_seconds": 1.44,
-      "finished_at": "2026-12-13T08:18:54-03:00"
+      "finished_at": "2026-12-14T08:06:21-03:00"
     },
     {
       "source_id": "sampaio",
@@ -12916,9 +12989,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 12.14,
-      "finished_at": "2026-12-13T08:19:06-03:00",
-      "last_success_at": "2026-12-13T08:19:06-03:00"
+      "duration_seconds": 12.41,
+      "finished_at": "2026-12-14T08:06:33-03:00",
+      "last_success_at": "2026-12-14T08:06:33-03:00"
     },
     {
       "source_id": "machado",
@@ -12938,9 +13011,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 4.99,
-      "finished_at": "2026-12-13T08:19:11-03:00",
-      "last_success_at": "2026-12-13T08:19:11-03:00"
+      "duration_seconds": 5.11,
+      "finished_at": "2026-12-14T08:06:38-03:00",
+      "last_success_at": "2026-12-14T08:06:38-03:00"
     },
     {
       "source_id": "hasta",
@@ -12960,9 +13033,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 27.2,
-      "finished_at": "2026-12-13T08:35:55-03:00",
-      "last_success_at": "2026-12-13T08:35:55-03:00"
+      "duration_seconds": 28.86,
+      "finished_at": "2026-12-14T08:13:09-03:00",
+      "last_success_at": "2026-12-14T08:13:09-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -12982,9 +13055,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 72.11,
-      "finished_at": "2026-12-13T08:37:07-03:00",
-      "last_success_at": "2026-12-13T08:37:07-03:00"
+      "duration_seconds": 53.16,
+      "finished_at": "2026-12-14T08:15:49-03:00",
+      "last_success_at": "2026-12-14T08:15:49-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -13004,9 +13077,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 1
       },
-      "duration_seconds": 110.26,
-      "finished_at": "2026-12-13T09:18:06-03:00",
-      "last_success_at": "2026-12-13T09:18:06-03:00"
+      "duration_seconds": 104.38,
+      "finished_at": "2026-12-14T08:17:33-03:00",
+      "last_success_at": "2026-12-14T08:17:33-03:00"
     },
     {
       "source_id": "donizette",
@@ -13026,9 +13099,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 39.2,
-      "finished_at": "2026-12-13T09:18:45-03:00",
-      "last_success_at": "2026-12-13T09:18:45-03:00"
+      "duration_seconds": 40.3,
+      "finished_at": "2026-12-14T08:18:13-03:00",
+      "last_success_at": "2026-12-14T08:18:13-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -13048,9 +13121,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.51,
-      "finished_at": "2026-12-13T09:35:01-03:00",
-      "last_success_at": "2026-12-13T09:35:01-03:00"
+      "duration_seconds": 16.53,
+      "finished_at": "2026-12-14T08:18:30-03:00",
+      "last_success_at": "2026-12-14T08:18:30-03:00"
     },
     {
       "source_id": "central_sul",
@@ -13070,9 +13143,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 22.24,
-      "finished_at": "2026-12-13T09:35:23-03:00",
-      "last_success_at": "2026-12-13T09:35:23-03:00"
+      "duration_seconds": 22.38,
+      "finished_at": "2026-12-14T08:18:52-03:00",
+      "last_success_at": "2026-12-14T08:18:52-03:00"
     },
     {
       "source_id": "daux",
@@ -13092,9 +13165,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.76,
-      "finished_at": "2026-12-13T09:35:39-03:00",
-      "last_success_at": "2026-12-13T09:35:39-03:00"
+      "duration_seconds": 16.37,
+      "finished_at": "2026-12-14T08:19:09-03:00",
+      "last_success_at": "2026-12-14T08:19:09-03:00"
     },
     {
       "source_id": "baldissera",
@@ -13114,9 +13187,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 12.49,
-      "finished_at": "2026-12-13T09:53:24-03:00",
-      "last_success_at": "2026-12-13T09:53:24-03:00"
+      "duration_seconds": 11.64,
+      "finished_at": "2026-12-14T08:19:21-03:00",
+      "last_success_at": "2026-12-14T08:19:21-03:00"
     },
     {
       "source_id": "junkes",
@@ -13136,9 +13209,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.6,
-      "finished_at": "2026-12-13T09:53:26-03:00",
-      "last_success_at": "2026-12-13T09:53:26-03:00"
+      "duration_seconds": 2.45,
+      "finished_at": "2026-12-14T08:19:23-03:00",
+      "last_success_at": "2026-12-14T08:19:23-03:00"
     },
     {
       "source_id": "damiani",
@@ -13158,9 +13231,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.52,
-      "finished_at": "2026-12-13T09:53:46-03:00",
-      "last_success_at": "2026-12-13T09:53:46-03:00"
+      "duration_seconds": 19.62,
+      "finished_at": "2026-12-14T08:19:43-03:00",
+      "last_success_at": "2026-12-14T08:19:43-03:00"
     },
     {
       "source_id": "delucca",
@@ -13180,8 +13253,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.38,
-      "finished_at": "2026-12-13T09:53:47-03:00"
+      "duration_seconds": 1.49,
+      "finished_at": "2026-12-14T08:19:44-03:00"
     },
     {
       "source_id": "je",
@@ -13201,9 +13274,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 38.56,
-      "finished_at": "2026-12-13T09:59:25-03:00",
-      "last_success_at": "2026-12-13T09:59:25-03:00"
+      "duration_seconds": 38.61,
+      "finished_at": "2026-12-14T08:20:23-03:00",
+      "last_success_at": "2026-12-14T08:20:23-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -13223,9 +13296,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.57,
-      "finished_at": "2026-12-13T09:59:30-03:00",
-      "last_success_at": "2026-12-13T09:59:30-03:00"
+      "duration_seconds": 5.58,
+      "finished_at": "2026-12-14T08:20:29-03:00",
+      "last_success_at": "2026-12-14T08:20:29-03:00"
     },
     {
       "source_id": "capta",
@@ -13245,9 +13318,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.88,
-      "finished_at": "2026-12-13T09:59:41-03:00",
-      "last_success_at": "2026-12-13T09:59:41-03:00"
+      "duration_seconds": 8.46,
+      "finished_at": "2026-12-14T08:20:37-03:00",
+      "last_success_at": "2026-12-14T08:20:37-03:00"
     }
   ]
 }

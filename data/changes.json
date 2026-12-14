@@ -2356,6 +2356,47 @@
           "detected_at": "2026-12-13T09:59:41-03:00"
         }
       ]
+    },
+    {
+      "run_id": "b53ee657-e72d-415d-8a88-50ed405b1384",
+      "detected_at": "2026-12-14T08:20:37-03:00",
+      "changes": [
+        {
+          "property_id": "fe47b9a686b986399335",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-12-14T08:20:37-03:00"
+        },
+        {
+          "property_id": "44b0167868540bd91d7c",
+          "city": "Joinville",
+          "source_ids": [
+            "donizette"
+          ],
+          "changes": [
+            {
+              "field": "current_minimum_bid_brl",
+              "before": 420000.0,
+              "after": 210000.0
+            },
+            {
+              "field": "source_listing_price_brl",
+              "before": 420000.0,
+              "after": 210000.0
+            }
+          ],
+          "detected_at": "2026-12-14T08:20:37-03:00"
+        }
+      ]
     }
   ]
 }
