@@ -2397,6 +2397,32 @@
           "detected_at": "2026-12-14T08:20:37-03:00"
         }
       ]
+    },
+    {
+      "run_id": "c0c1b6da-3049-4f21-82e6-3a3b657c1ac3",
+      "detected_at": "2026-12-15T08:59:39-03:00",
+      "changes": [
+        {
+          "property_id": "cc82fdfc9650e4cfabce",
+          "city": "Balneário Piçarras",
+          "source_ids": [
+            "baldissera"
+          ],
+          "changes": [
+            {
+              "field": "source_listing_price_brl",
+              "before": 292576.84,
+              "after": 149214.19
+            },
+            {
+              "field": "official_url",
+              "before": "https://www.baldisseraleiloes.com.br/pregao/6b04526b64dcc8f8d5005d74/6b0452a48cd98fb0b239bdc2",
+              "after": "https://www.baldisseraleiloes.com.br/pregao/6b04536264dcc8f8d50061a3/6b04536264dcc8f8d50061a7"
+            }
+          ],
+          "detected_at": "2026-12-15T08:59:39-03:00"
+        }
+      ]
     }
   ]
 }

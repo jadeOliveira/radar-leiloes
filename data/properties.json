@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T08:21:53-03:00",
+  "updated_at": "2026-12-15T09:00:47-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -2528,7 +2528,7 @@
       "first_minimum_bid_brl": 292576.84,
       "second_minimum_bid_brl": 149214.19,
       "current_minimum_bid_brl": 149214.19,
-      "source_listing_price_brl": 292576.84,
+      "source_listing_price_brl": 149214.19,
       "discount_on_appraisal_percent": 49.0,
       "auction_events": [
         {
@@ -2548,14 +2548,14 @@
       "payment_conditions": null,
       "occupancy": null,
       "status": "active",
-      "official_url": "https://www.baldisseraleiloes.com.br/pregao/6b04526b64dcc8f8d5005d74/6b0452a48cd98fb0b239bdc2",
+      "official_url": "https://www.baldisseraleiloes.com.br/pregao/6b04536264dcc8f8d50061a3/6b04536264dcc8f8d50061a7",
       "source_listing_url": "https://www.baldisseraleiloes.com.br/pregao/6b04526b64dcc8f8d5005d74/6b0452a48cd98fb0b239bdc2",
       "validation_status": "verified",
       "edital_url": null,
       "document_urls": [],
       "image_urls": [],
       "first_seen_at": "2026-12-07T13:34:28-03:00",
-      "last_checked_at": "2026-12-07T13:34:28-03:00",
+      "last_checked_at": "2026-12-15T08:59:39-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown"
@@ -2584,9 +2584,13 @@
       },
       "provenance": {
         "source_id": "baldissera",
-        "captured_from": "https://www.baldisseraleiloes.com.br/pregao/6b04526b64dcc8f8d5005d74/6b0452a48cd98fb0b239bdc2",
+        "captured_from": "https://www.baldisseraleiloes.com.br/pregao/6b04536264dcc8f8d50061a3/6b04536264dcc8f8d50061a7",
         "is_aggregator": false,
-        "raw_text": "01 casa com 04 quatro quartos Balneário Piçarras/SC R$ 292.576,84 15/01/2027 ABERTO 1º LEILÃO home arrow_back Baldissera Leilões Andréa Baldissera Leiloeira Oficial AARC-375 Rural FAESC-042 search account_circle more_vert ABERTO Oferta Data Valor Licitante Lote: ( 001 ) visibility VISITAS: 1075 01 CASA COM 04 QUATRO QUARTOS Valor: R$ 292.576,84 Escolha sua oferta: R$ 292.576,84 R$ 302.576,84 R$ 317.576,84 keyboard_arrow_up keyboard_arrow_down CONFIRMA Programar oferta: R$ 307.576,84 keyboard_arrow_up keyboard_arrow_down PROGRAMAR Vai para lote no pregão first_page keyboard_arrow_left keyboard_arrow_right last_page 1/1 001 Aberto 01 casa com 04 quatro quartos Início: 23/11 12:00 Encerra a partir: 15/01 14:00 Valor avaliação: R$ 292.576,84 attach_file attach_file Descrição do bem Favoritos star Imóvel matricula nº 52.172 do OI da Comarca de Balneário Piçarras/SC: Um terreno, situado no Bairro Nossa Senhora da Conceição, zona urbana do Município e Comarca de Balneário Piçarras/SC, representado pelo Lote 20, da Quadra 35, do Loteamento \"Alfredo Leonardo\", com a área de 356m², com as seguintes medidas e confrontações: Fazendo frente ao NORTE, com a Rua 6.000 - Vereador Altair de Souza, onde mede 14,50m; fundos ao SUL, com o lote 17, onde mede 9,10m, e com o lote 19, de Liomar Manoel dos Santos, onde mede 7,40m; estremando do lado direito ao OESTE, com o lote 22, de Maciel Osvaldo Izing, onde mede 22,80m; e, do lado esquerdo ao LESTE, com o lote nº 18, de Ademar Silivi Gonçalves, onde mede 21,90m. Imóvel localizado no lado esquerdo (ímpar) da Rua onde faz frente, distante da esquina com a Rua 6.020 - Alfredo Leonardo, ao Leste, em 141m. Inscrição Imobiliária nº 01.10.035.0292.001.01.01. BENFEITORIA(S): 01 casa com 04 quatro quartos, 01 banheiro, sala e cozinha. AVALIAÇÃO: R$ 280.000,00 em 18/11/2025, atualizado em R$ 292.576,84 (Duzentos e noventa e dois mil e quinhentos e setenta e seis Reais e oitenta e quatro centavos) até 10/2026. ÔNUS: AV-2/52.172: Penhora nos autos nº 5000037-22.2018.8.24.0048 (em epígrafe), da 1ª Vara Civel desta Comarca, Exequente: Recicle Catarinense de Resíduos Ltda. AV-3/52.172: Penhora nos autos nº 5002280-94.2022.8.24.0048, da 1ª Vara Civel desta Comarca, Exequente: Recicle Catarinense de Resíduos Ltda. Pagamento Dados do leilão Disponibilidade: Aberto 1º Leilão: 15/01/2027 14:00 Local: Datas dos Leilões 1º Leilão: 15/01/2027 14:00 Valor leilão: R$ 292.576,84 2º Leilão: 29/01/2027 15:00 Valor leilão: R$ 149.214,19 placeLocal do leilao placeLocal do bem Dados do Processo Vara da Justiça: COMARCA DE Balneário Piçarras/SC - 1ª VARA CÍVEL Magistrado: . Processo: 5000037-22.2018.8.24.0048 Tipo de processo: CUMPRIMENTO DE SENTENÇA Exequente: RECICLE CATARINENSE DE RESIDUOS LTDA Executado: MARIA LUZIA DE ALMEIDA Depositário: Maria Luiza de Almeida Cidade/UF: Balneário Piçarras/SC Endereço: Rua Joao Bento Vieira, 411, Nossa Senhora da Conceição, Balneário Piçarras/SC. - Visitação: Retirada: signal_wifi_statusbar_4_barON mailAvisos"
+        "raw_text": "01 casa com 04 quatro quartos Balneário Piçarras/SC R$ 149.214,19 29/01/2027 ABERTO 2º LEILÃO home arrow_back Baldissera Leilões Andréa Baldissera Leiloeira Oficial AARC-375 Rural FAESC-042 search account_circle more_vert ABERTO Oferta Data Valor Licitante Lote: ( 001 ) visibility VISITAS: 1592 01 CASA COM 04 QUATRO QUARTOS Valor: R$ 149.214,19 Escolha sua oferta: R$ 149.214,19 R$ 159.214,19 R$ 174.214,19 keyboard_arrow_up keyboard_arrow_down CONFIRMA Programar oferta: R$ 164.214,19 keyboard_arrow_up keyboard_arrow_down PROGRAMAR Vai para lote no pregão first_page keyboard_arrow_left keyboard_arrow_right last_page 1/1 001 Aberto 01 casa com 04 quatro quartos Início: 15/01 14:00 Encerra a partir: 29/01 15:00 Valor avaliação: R$ 292.576,84 attach_file attach_file Descrição do bem Favoritos star Imóvel matricula nº 52.172 do OI da Comarca de Balneário Piçarras/SC: Um terreno, situado no Bairro Nossa Senhora da Conceição, zona urbana do Município e Comarca de Balneário Piçarras/SC, representado pelo Lote 20, da Quadra 35, do Loteamento \"Alfredo Leonardo\", com a área de 356m², com as seguintes medidas e confrontações: Fazendo frente ao NORTE, com a Rua 6.000 - Vereador Altair de Souza, onde mede 14,50m; fundos ao SUL, com o lote 17, onde mede 9,10m, e com o lote 19, de Liomar Manoel dos Santos, onde mede 7,40m; estremando do lado direito ao OESTE, com o lote 22, de Maciel Osvaldo Izing, onde mede 22,80m; e, do lado esquerdo ao LESTE, com o lote nº 18, de Ademar Silivi Gonçalves, onde mede 21,90m. Imóvel localizado no lado esquerdo (ímpar) da Rua onde faz frente, distante da esquina com a Rua 6.020 - Alfredo Leonardo, ao Leste, em 141m. Inscrição Imobiliária nº 01.10.035.0292.001.01.01. BENFEITORIA(S): 01 casa com 04 quatro quartos, 01 banheiro, sala e cozinha. AVALIAÇÃO: R$ 280.000,00 em 18/11/2025, atualizado em R$ 292.576,84 (Duzentos e noventa e dois mil e quinhentos e setenta e seis Reais e oitenta e quatro centavos) até 10/2026. ÔNUS: AV-2/52.172: Penhora nos autos nº 5000037-22.2018.8.24.0048 (em epígrafe), da 1ª Vara Civel desta Comarca, Exequente: Recicle Catarinense de Resíduos Ltda. AV-3/52.172: Penhora nos autos nº 5002280-94.2022.8.24.0048, da 1ª Vara Civel desta Comarca, Exequente: Recicle Catarinense de Resíduos Ltda. Pagamento Dados do leilão Disponibilidade: Aberto 2º Leilão: 29/01/2027 15:00 Local: Datas dos Leilões 1º Leilão: 15/01/2027 14:00 Valor leilão: R$ 292.576,84 2º Leilão: 29/01/2027 15:00 Valor leilão: R$ 149.214,19 placeLocal do leilao placeLocal do bem Dados do Processo Vara da Justiça: COMARCA DE Balneário Piçarras/SC - 1ª VARA CÍVEL Magistrado: . Processo: 5000037-22.2018.8.24.0048 Tipo de processo: CUMPRIMENTO DE SENTENÇA Exequente: RECICLE CATARINENSE DE RESIDUOS LTDA Executado: MARIA LUZIA DE ALMEIDA Depositário: Maria Luiza de Almeida Cidade/UF: Balneário Piçarras/SC Endereço: Rua Joao Bento Vieira, 411, Nossa Senhora da Conceição, Balneário Piçarras/SC. - Visitação: Retirada: signal_wifi_statusbar_4_barON mailAvisos",
+        "source_listing_urls": [
+          "https://www.baldisseraleiloes.com.br/pregao/6b04526b64dcc8f8d5005d74/6b0452a48cd98fb0b239bdc2",
+          "https://www.baldisseraleiloes.com.br/pregao/6b04536264dcc8f8d50061a3/6b04536264dcc8f8d50061a7"
+        ]
       },
       "newly_discovered_at": "2026-12-07T13:36:44-03:00"
     },
@@ -12774,8 +12778,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.26,
-      "finished_at": "2026-12-14T08:02:39-03:00"
+      "duration_seconds": 0.24,
+      "finished_at": "2026-12-15T08:03:34-03:00"
     },
     {
       "source_id": "caixa",
@@ -12795,8 +12799,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.58,
-      "finished_at": "2026-12-14T08:02:43-03:00"
+      "duration_seconds": 3.21,
+      "finished_at": "2026-12-15T08:03:37-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -12816,9 +12820,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 29.17,
-      "finished_at": "2026-12-14T08:03:16-03:00",
-      "last_success_at": "2026-12-14T08:03:16-03:00"
+      "duration_seconds": 32.01,
+      "finished_at": "2026-12-15T08:05:15-03:00",
+      "last_success_at": "2026-12-15T08:05:15-03:00"
     },
     {
       "source_id": "superbid",
@@ -12838,19 +12842,19 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.45,
-      "finished_at": "2026-12-14T08:03:16-03:00"
+      "duration_seconds": 0.37,
+      "finished_at": "2026-12-15T08:05:16-03:00"
     },
     {
       "source_id": "diego_leiloes",
       "name": "Diego Leilões",
-      "status": "success",
-      "pages_read": 1,
-      "listings_found": 1,
-      "error": null,
+      "status": "failed",
+      "pages_read": 0,
+      "listings_found": 0,
+      "error": "Fonte limitada (HTTP 403); acesso não contornado.",
       "listings_by_city": {
         "Joinville": 0,
-        "Balneário Camboriú": 1,
+        "Balneário Camboriú": 0,
         "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
@@ -12859,9 +12863,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.87,
-      "finished_at": "2026-12-14T08:03:23-03:00",
-      "last_success_at": "2026-12-14T08:03:23-03:00"
+      "duration_seconds": 0.67,
+      "finished_at": "2026-12-15T08:05:16-03:00"
     },
     {
       "source_id": "duarte",
@@ -12881,17 +12884,17 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 13.0,
-      "finished_at": "2026-12-14T08:03:36-03:00",
-      "last_success_at": "2026-12-14T08:03:36-03:00"
+      "duration_seconds": 13.27,
+      "finished_at": "2026-12-15T08:05:30-03:00",
+      "last_success_at": "2026-12-15T08:05:30-03:00"
     },
     {
       "source_id": "zampieri",
       "name": "Zampieri Leiloeiro",
-      "status": "failed",
-      "pages_read": 0,
+      "status": "success",
+      "pages_read": 1,
       "listings_found": 0,
-      "error": "Página carregada, mas o formato dos resultados ainda não foi reconhecido.",
+      "error": null,
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
@@ -12903,8 +12906,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.83,
-      "finished_at": "2026-12-14T08:06:06-03:00"
+      "duration_seconds": 5.09,
+      "finished_at": "2026-12-15T08:14:53-03:00",
+      "last_success_at": "2026-12-15T08:14:53-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -12924,9 +12928,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 4.67,
-      "finished_at": "2026-12-14T08:06:11-03:00",
-      "last_success_at": "2026-12-14T08:06:11-03:00"
+      "duration_seconds": 4.04,
+      "finished_at": "2026-12-15T08:14:57-03:00",
+      "last_success_at": "2026-12-15T08:14:57-03:00"
     },
     {
       "source_id": "freitas",
@@ -12946,9 +12950,9 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.22,
-      "finished_at": "2026-12-14T08:06:19-03:00",
-      "last_success_at": "2026-12-14T08:06:19-03:00"
+      "duration_seconds": 8.85,
+      "finished_at": "2026-12-15T08:15:06-03:00",
+      "last_success_at": "2026-12-15T08:15:06-03:00"
     },
     {
       "source_id": "comprei",
@@ -12968,8 +12972,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.44,
-      "finished_at": "2026-12-14T08:06:21-03:00"
+      "duration_seconds": 1.27,
+      "finished_at": "2026-12-15T08:15:07-03:00"
     },
     {
       "source_id": "sampaio",
@@ -12989,9 +12993,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 12.41,
-      "finished_at": "2026-12-14T08:06:33-03:00",
-      "last_success_at": "2026-12-14T08:06:33-03:00"
+      "duration_seconds": 7.79,
+      "finished_at": "2026-12-15T08:15:15-03:00",
+      "last_success_at": "2026-12-15T08:15:15-03:00"
     },
     {
       "source_id": "machado",
@@ -13011,19 +13015,19 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.11,
-      "finished_at": "2026-12-14T08:06:38-03:00",
-      "last_success_at": "2026-12-14T08:06:38-03:00"
+      "duration_seconds": 6.55,
+      "finished_at": "2026-12-15T08:15:22-03:00",
+      "last_success_at": "2026-12-15T08:15:22-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
       "status": "partial",
       "pages_read": 1,
-      "listings_found": 31,
+      "listings_found": 29,
       "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Itapema: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
       "listings_by_city": {
-        "Joinville": 31,
+        "Joinville": 29,
         "Balneário Camboriú": 0,
         "Itapema": 0,
         "Balneário Piçarras": 0,
@@ -13033,9 +13037,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 28.86,
-      "finished_at": "2026-12-14T08:13:09-03:00",
-      "last_success_at": "2026-12-14T08:13:09-03:00"
+      "duration_seconds": 34.74,
+      "finished_at": "2026-12-15T08:18:04-03:00",
+      "last_success_at": "2026-12-15T08:18:04-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -13055,15 +13059,15 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 53.16,
-      "finished_at": "2026-12-14T08:15:49-03:00",
-      "last_success_at": "2026-12-14T08:15:49-03:00"
+      "duration_seconds": 56.46,
+      "finished_at": "2026-12-15T08:22:41-03:00",
+      "last_success_at": "2026-12-15T08:22:41-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
       "name": "Leiloeiro Público",
       "status": "success",
-      "pages_read": 72,
+      "pages_read": 69,
       "listings_found": 6,
       "error": null,
       "listings_by_city": {
@@ -13077,15 +13081,15 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 1
       },
-      "duration_seconds": 104.38,
-      "finished_at": "2026-12-14T08:17:33-03:00",
-      "last_success_at": "2026-12-14T08:17:33-03:00"
+      "duration_seconds": 105.83,
+      "finished_at": "2026-12-15T08:56:45-03:00",
+      "last_success_at": "2026-12-15T08:56:45-03:00"
     },
     {
       "source_id": "donizette",
       "name": "Donizette Leilões",
       "status": "success",
-      "pages_read": 3,
+      "pages_read": 2,
       "listings_found": 6,
       "error": null,
       "listings_by_city": {
@@ -13099,31 +13103,30 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 40.3,
-      "finished_at": "2026-12-14T08:18:13-03:00",
-      "last_success_at": "2026-12-14T08:18:13-03:00"
+      "duration_seconds": 26.5,
+      "finished_at": "2026-12-15T08:57:11-03:00",
+      "last_success_at": "2026-12-15T08:57:11-03:00"
     },
     {
       "source_id": "daniel_garcia",
       "name": "Daniel Garcia Leilões",
-      "status": "success",
-      "pages_read": 3,
-      "listings_found": 4,
-      "error": null,
+      "status": "failed",
+      "pages_read": 0,
+      "listings_found": 0,
+      "error": "Fonte limitada (HTTP 403); acesso não contornado.",
       "listings_by_city": {
-        "Joinville": 1,
-        "Balneário Camboriú": 1,
-        "Itapema": 1,
+        "Joinville": 0,
+        "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
-        "Barra Velha": 1,
+        "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.53,
-      "finished_at": "2026-12-14T08:18:30-03:00",
-      "last_success_at": "2026-12-14T08:18:30-03:00"
+      "duration_seconds": 0.18,
+      "finished_at": "2026-12-15T08:57:12-03:00"
     },
     {
       "source_id": "central_sul",
@@ -13143,9 +13146,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 22.38,
-      "finished_at": "2026-12-14T08:18:52-03:00",
-      "last_success_at": "2026-12-14T08:18:52-03:00"
+      "duration_seconds": 21.63,
+      "finished_at": "2026-12-15T08:57:33-03:00",
+      "last_success_at": "2026-12-15T08:57:33-03:00"
     },
     {
       "source_id": "daux",
@@ -13165,9 +13168,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.37,
-      "finished_at": "2026-12-14T08:19:09-03:00",
-      "last_success_at": "2026-12-14T08:19:09-03:00"
+      "duration_seconds": 34.9,
+      "finished_at": "2026-12-15T08:58:08-03:00",
+      "last_success_at": "2026-12-15T08:58:08-03:00"
     },
     {
       "source_id": "baldissera",
@@ -13187,9 +13190,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.64,
-      "finished_at": "2026-12-14T08:19:21-03:00",
-      "last_success_at": "2026-12-14T08:19:21-03:00"
+      "duration_seconds": 11.66,
+      "finished_at": "2026-12-15T08:58:20-03:00",
+      "last_success_at": "2026-12-15T08:58:20-03:00"
     },
     {
       "source_id": "junkes",
@@ -13209,9 +13212,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.45,
-      "finished_at": "2026-12-14T08:19:23-03:00",
-      "last_success_at": "2026-12-14T08:19:23-03:00"
+      "duration_seconds": 2.92,
+      "finished_at": "2026-12-15T08:58:23-03:00",
+      "last_success_at": "2026-12-15T08:58:23-03:00"
     },
     {
       "source_id": "damiani",
@@ -13231,9 +13234,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.62,
-      "finished_at": "2026-12-14T08:19:43-03:00",
-      "last_success_at": "2026-12-14T08:19:43-03:00"
+      "duration_seconds": 19.69,
+      "finished_at": "2026-12-15T08:58:43-03:00",
+      "last_success_at": "2026-12-15T08:58:43-03:00"
     },
     {
       "source_id": "delucca",
@@ -13253,8 +13256,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.49,
-      "finished_at": "2026-12-14T08:19:44-03:00"
+      "duration_seconds": 1.69,
+      "finished_at": "2026-12-15T08:58:45-03:00"
     },
     {
       "source_id": "je",
@@ -13274,9 +13277,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 38.61,
-      "finished_at": "2026-12-14T08:20:23-03:00",
-      "last_success_at": "2026-12-14T08:20:23-03:00"
+      "duration_seconds": 39.48,
+      "finished_at": "2026-12-15T08:59:24-03:00",
+      "last_success_at": "2026-12-15T08:59:24-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -13296,9 +13299,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.58,
-      "finished_at": "2026-12-14T08:20:29-03:00",
-      "last_success_at": "2026-12-14T08:20:29-03:00"
+      "duration_seconds": 5.72,
+      "finished_at": "2026-12-15T08:59:30-03:00",
+      "last_success_at": "2026-12-15T08:59:30-03:00"
     },
     {
       "source_id": "capta",
@@ -13318,9 +13321,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.46,
-      "finished_at": "2026-12-14T08:20:37-03:00",
-      "last_success_at": "2026-12-14T08:20:37-03:00"
+      "duration_seconds": 8.54,
+      "finished_at": "2026-12-15T08:59:38-03:00",
+      "last_success_at": "2026-12-15T08:59:38-03:00"
     }
   ]
 }
