@@ -2309,6 +2309,57 @@
         }
       ],
       "detected_at": "2026-12-15T08:59:39-03:00"
+    },
+    {
+      "property_id": "4c7276b76bcea57a760b",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "image_urls",
+          "before": [
+            "https://hasta.com.br/foto/1514941/0.jpg?w=800"
+          ],
+          "after": [
+            "https://hasta.com.br/foto/1514941/0.jpg?w=800",
+            "https://hasta.com.br/foto/1514941/0.jpg",
+            "https://hasta.com.br/foto/1514941/1.jpg",
+            "https://hasta.com.br/foto/1514941/2.jpg",
+            "https://hasta.com.br/foto/1514941/3.jpg",
+            "https://hasta.com.br/foto/1514941/4.jpg",
+            "https://hasta.com.br/foto/1514941/5.jpg"
+          ]
+        }
+      ],
+      "detected_at": "2026-12-16T08:07:41-03:00"
+    },
+    {
+      "property_id": "44b0167868540bd91d7c",
+      "city": "Joinville",
+      "source_ids": [
+        "donizette"
+      ],
+      "changes": [
+        {
+          "field": "document_urls",
+          "before": [
+            "https://static.suporteleiloes.com.br/donizetteleiloescombr/leiloes/709/documentos/sl-doc-709-6aeb34b467eb0-6aeb34b46d3ce.pdf",
+            "https://static.suporteleiloes.com.br/donizetteleiloescombr/bens/9168/arquivos/sl-bem-9168-6abfb0664b6c3-6abfb0664e084.pdf",
+            "https://static.suporteleiloes.com.br/donizetteleiloescombr/bens/9168/arquivos/sl-bem-9168-6abfb067e164c-6abfb067e4b18.pdf",
+            "https://static.suporteleiloes.com.br/donizetteleiloescombr/bens/9168/arquivos/sl-bem-9168-6ad8b101ba09b-6ad8b101bac1d.pdf"
+          ],
+          "after": [
+            "https://static.suporteleiloes.com.br/donizetteleiloescombr/leiloes/709/documentos/sl-doc-709-6aeb34b467eb0-6aeb34b46d3ce.pdf",
+            "https://static.suporteleiloes.com.br/donizetteleiloescombr/bens/9168/arquivos/sl-bem-9168-6abfb0664b6c3-6abfb0664e084.pdf",
+            "https://static.suporteleiloes.com.br/donizetteleiloescombr/bens/9168/arquivos/sl-bem-9168-6abfb067e164c-6abfb067e4b18.pdf",
+            "https://static.suporteleiloes.com.br/donizetteleiloescombr/bens/9168/arquivos/sl-bem-9168-6ad8b101ba09b-6ad8b101bac1d.pdf",
+            "https://static.suporteleiloes.com.br/donizetteleiloescombr/bens/9168/arquivos/sl-bem-9168-6b12e95a7d7c2-6b12e95a81930.pdf"
+          ]
+        }
+      ],
+      "detected_at": "2026-12-16T08:07:41-03:00"
     }
   ]
 }

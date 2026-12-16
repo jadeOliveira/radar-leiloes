@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T09:00:47-03:00",
+  "checked_at": "2026-12-16T08:08:35-03:00",
   "total_listings": 146,
   "listings_with_images": 140,
   "recovered_ids": [],
@@ -11,178 +11,29 @@
     "ec0762dfdbebfdbed9b6",
     "f4e1c13a5ed19c4f3fc5"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "id": "c12b2778236e958bfd40",
+      "source_url": "https://hasta.com.br/imovel/2027070-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
+      "error": "Fonte limitada (HTTP 429); acesso não contornado."
+    },
+    {
+      "id": "dff52e1a5cffa71ca249",
+      "source_url": "https://hasta.com.br/imovel/2459224-terreno-joinville-joinville-sc",
+      "error": "Fonte bloqueada nesta execução; sem novas tentativas."
+    },
+    {
+      "id": "ec0762dfdbebfdbed9b6",
+      "source_url": "https://hasta.com.br/imovel/2027072-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
+      "error": "Fonte bloqueada nesta execução; sem novas tentativas."
+    },
+    {
+      "id": "f4e1c13a5ed19c4f3fc5",
+      "source_url": "https://hasta.com.br/imovel/1109607-terreno-joinville-sc",
+      "error": "Fonte bloqueada nesta execução; sem novas tentativas."
+    }
+  ],
   "discarded_recoveries": [
-    {
-      "property_id": "c12b2778236e958bfd40",
-      "observation": {
-        "id": "c12b2778236e958bfd40",
-        "source_ids": [
-          "hasta"
-        ],
-        "source_listing_ids": [
-          "1012"
-        ],
-        "source_listing_urls": [
-          "https://hasta.com.br/imovel/2027070-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen"
-        ],
-        "city": "Joinville",
-        "state": "SC",
-        "neighborhood": null,
-        "address": null,
-        "property_type": "Apartamento",
-        "area_privative_m2": null,
-        "area_built_m2": null,
-        "area_total_m2": null,
-        "registry_number": null,
-        "registry_office": null,
-        "auction_lot": null,
-        "auctioneer": null,
-        "seller": null,
-        "modality": null,
-        "appraisal_value_brl": null,
-        "first_minimum_bid_brl": null,
-        "second_minimum_bid_brl": null,
-        "current_minimum_bid_brl": null,
-        "source_listing_price_brl": 2092731.38,
-        "discount_on_appraisal_percent": null,
-        "auction_events": [],
-        "commission_percent": null,
-        "payment_conditions": null,
-        "occupancy": null,
-        "status": "unknown",
-        "official_url": null,
-        "source_listing_url": "https://hasta.com.br/imovel/2027070-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
-        "validation_status": "nao_verificado",
-        "edital_url": null,
-        "document_urls": [],
-        "image_urls": [
-          "https://hasta.com.br/foto/2027070/0.jpg?w=800",
-          "https://hasta.com.br/foto/2027070/0.jpg",
-          "https://hasta.com.br/foto/2027070/1.jpg",
-          "https://hasta.com.br/foto/2027070/2.jpg",
-          "https://hasta.com.br/foto/2027070/3.jpg",
-          "https://hasta.com.br/foto/2027070/4.jpg"
-        ],
-        "first_seen_at": "2026-11-30T08:05:44-03:00",
-        "last_checked_at": "2026-11-30T08:08:41-03:00",
-        "classification": "B",
-        "risk_flags": [
-          "occupancy_unknown",
-          "aggregator_listing_unverified"
-        ],
-        "field_verification": {
-          "city": "declared",
-          "property_type": "declared",
-          "appraisal_value_brl": "unknown",
-          "first_minimum_bid_brl": "unknown",
-          "second_minimum_bid_brl": "unknown",
-          "current_minimum_bid_brl": "unknown",
-          "occupancy": "unknown",
-          "registry_number": "unknown",
-          "auction_events": "unknown",
-          "source_listing_price_brl": "declared",
-          "official_url": "unknown",
-          "auctioneer": "unverified",
-          "registry_office": "unknown",
-          "area_privative_m2": "unknown"
-        },
-        "provenance": {
-          "source_id": "hasta",
-          "captured_from": "https://hasta.com.br/imovel/2027070-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
-          "is_aggregator": true,
-          "raw_text": "Apartamento Direitos aquisitivos em face de plaza monet incorporação spe ltda- (a) um apartamento de n°1012, 10º pavimento, do residencial plaza monet e suas respectivas vagas de garagem. 📍 Joinville, SC R$ 2.092.731,38"
-        },
-        "newly_discovered_at": "2026-11-30T08:08:41-03:00",
-        "image_source_url": "https://hasta.com.br/imovel/2027070-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen"
-      },
-      "reason": "Recuperação sem confirmação suficiente; preservada versão anterior."
-    },
-    {
-      "property_id": "ec0762dfdbebfdbed9b6",
-      "observation": {
-        "id": "ec0762dfdbebfdbed9b6",
-        "source_ids": [
-          "hasta"
-        ],
-        "source_listing_ids": [
-          "1011"
-        ],
-        "source_listing_urls": [
-          "https://hasta.com.br/imovel/2027072-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen"
-        ],
-        "city": "Joinville",
-        "state": "SC",
-        "neighborhood": null,
-        "address": null,
-        "property_type": "Apartamento",
-        "area_privative_m2": null,
-        "area_built_m2": null,
-        "area_total_m2": null,
-        "registry_number": null,
-        "registry_office": null,
-        "auction_lot": null,
-        "auctioneer": null,
-        "seller": null,
-        "modality": null,
-        "appraisal_value_brl": null,
-        "first_minimum_bid_brl": null,
-        "second_minimum_bid_brl": null,
-        "current_minimum_bid_brl": null,
-        "source_listing_price_brl": 2551660.87,
-        "discount_on_appraisal_percent": null,
-        "auction_events": [],
-        "commission_percent": null,
-        "payment_conditions": null,
-        "occupancy": null,
-        "status": "unknown",
-        "official_url": null,
-        "source_listing_url": "https://hasta.com.br/imovel/2027072-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
-        "validation_status": "nao_verificado",
-        "edital_url": null,
-        "document_urls": [],
-        "image_urls": [
-          "https://hasta.com.br/foto/2027072/0.jpg?w=800",
-          "https://hasta.com.br/foto/2027072/0.jpg",
-          "https://hasta.com.br/foto/2027072/1.jpg",
-          "https://hasta.com.br/foto/2027072/2.jpg",
-          "https://hasta.com.br/foto/2027072/3.jpg",
-          "https://hasta.com.br/foto/2027072/4.jpg"
-        ],
-        "first_seen_at": "2026-11-30T08:05:43-03:00",
-        "last_checked_at": "2026-11-30T08:08:41-03:00",
-        "classification": "B",
-        "risk_flags": [
-          "occupancy_unknown",
-          "aggregator_listing_unverified"
-        ],
-        "field_verification": {
-          "city": "declared",
-          "property_type": "declared",
-          "appraisal_value_brl": "unknown",
-          "first_minimum_bid_brl": "unknown",
-          "second_minimum_bid_brl": "unknown",
-          "current_minimum_bid_brl": "unknown",
-          "occupancy": "unknown",
-          "registry_number": "unknown",
-          "auction_events": "unknown",
-          "source_listing_price_brl": "declared",
-          "official_url": "unknown",
-          "auctioneer": "unverified",
-          "registry_office": "unknown",
-          "area_privative_m2": "unknown"
-        },
-        "provenance": {
-          "source_id": "hasta",
-          "captured_from": "https://hasta.com.br/imovel/2027072-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
-          "is_aggregator": true,
-          "raw_text": "Apartamento Direitos aquisitivos em face de plaza monet incorporação spe ltda- (a) um apartamento de n°1011, 10º pavimento, do residencial plaza monet e suas respectivas vagas de garagem. 📍 Joinville, SC R$ 2.551.660,87"
-        },
-        "newly_discovered_at": "2026-11-30T08:08:41-03:00",
-        "image_source_url": "https://hasta.com.br/imovel/2027072-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen"
-      },
-      "reason": "Recuperação sem confirmação suficiente; preservada versão anterior."
-    },
     {
       "property_id": "5d221589d1966d793db1",
       "observation": {
@@ -234,8 +85,8 @@
           "https://arquivos.leiloeiropublico.com.br/Foto/2022/22.190/Lote.4352.1/4352D.jpg",
           "https://arquivos.leiloeiropublico.com.br/Foto/2022/22.190/Lote.4352.1/4352a.jpg"
         ],
-        "first_seen_at": "2026-12-15T08:56:45-03:00",
-        "last_checked_at": "2026-12-15T08:59:39-03:00",
+        "first_seen_at": "2026-12-16T08:04:32-03:00",
+        "last_checked_at": "2026-12-16T08:07:41-03:00",
         "classification": "B",
         "risk_flags": [
           "occupancy_unknown"
@@ -261,7 +112,7 @@
           "is_aggregator": false,
           "raw_text": "Penha/SC 4352 PENHA (SC): APARTAMENTO 118,19 M² R$ *** R$ 1.885.630,00 R$ 1.885.630,00 Venda Direta"
         },
-        "newly_discovered_at": "2026-12-15T08:59:39-03:00",
+        "newly_discovered_at": "2026-12-16T08:07:41-03:00",
         "image_source_url": "https://www.leiloeiropublico.com.br/DetalheLote.aspx?Leilao=22.190&Lote=4352&Sublote=1"
       },
       "reason": "Recuperação sem confirmação suficiente; preservada versão anterior."
