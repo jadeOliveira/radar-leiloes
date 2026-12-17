@@ -2480,6 +2480,27 @@
           "detected_at": "2026-12-16T08:07:41-03:00"
         }
       ]
+    },
+    {
+      "run_id": "fcd6b55f-9e0e-40bf-9863-ac05f9f44556",
+      "detected_at": "2026-12-17T08:03:49-03:00",
+      "changes": [
+        {
+          "property_id": "0f40da248788372ab4d1",
+          "city": "São Francisco do Sul",
+          "source_ids": [
+            "mega_leiloes"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-12-17T08:03:49-03:00"
+        }
+      ]
     }
   ]
 }

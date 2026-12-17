@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:08:35-03:00",
+  "updated_at": "2026-12-17T08:04:34-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -12597,6 +12597,101 @@
       "newly_discovered_at": "2026-11-29T08:18:34-03:00"
     },
     {
+      "id": "0f40da248788372ab4d1",
+      "source_ids": [
+        "mega_leiloes"
+      ],
+      "source_listing_ids": [
+        "X132625"
+      ],
+      "source_listing_urls": [
+        "https://www.megaleiloes.com.br/imoveis/imoveis-rurais/sc/sao-francisco-do-sul/area-rural-978-ha-sao-francisco-do-sul-sc-fazenda-lamin-vila-da-gloria-x132625?utm_source=megaleiloes&utm_medium=link&utm_campaign=area-rural-978-ha-sao-francisco-do-sul-sc-fazenda-lamin-vila-da-gloria-x132625&utm_term=X132625&utm_content=link"
+      ],
+      "city": "São Francisco do Sul",
+      "state": "SC",
+      "neighborhood": "Vila da Glória",
+      "address": "Fazenda Lamin, Vila da Glória, São Francisco do Sul, SC",
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": "15.700",
+      "registry_office": "2º RI de São Francisco do Sul",
+      "auction_lot": "3",
+      "auctioneer": "Fernando José Cerello G. Pereira",
+      "seller": "BANCO BRADESCO S.A.",
+      "modality": "extrajudicial",
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": 2995000.0,
+      "second_minimum_bid_brl": 2677069.41,
+      "current_minimum_bid_brl": 2995000.0,
+      "source_listing_price_brl": 2995000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [
+        {
+          "date": "2027-02-24",
+          "time": "15:04",
+          "minimum_bid_brl": 2995000.0,
+          "stage": "first"
+        },
+        {
+          "date": "2027-02-26",
+          "time": "15:04",
+          "minimum_bid_brl": 2677069.41,
+          "stage": "second"
+        }
+      ],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "active",
+      "official_url": "https://www.megaleiloes.com.br/imoveis/imoveis-rurais/sc/sao-francisco-do-sul/area-rural-978-ha-sao-francisco-do-sul-sc-fazenda-lamin-vila-da-gloria-x132625?utm_source=megaleiloes&utm_medium=link&utm_campaign=area-rural-978-ha-sao-francisco-do-sul-sc-fazenda-lamin-vila-da-gloria-x132625&utm_term=X132625&utm_content=link",
+      "source_listing_url": "https://www.megaleiloes.com.br/imoveis/imoveis-rurais/sc/sao-francisco-do-sul/area-rural-978-ha-sao-francisco-do-sul-sc-fazenda-lamin-vila-da-gloria-x132625?utm_source=megaleiloes&utm_medium=link&utm_campaign=area-rural-978-ha-sao-francisco-do-sul-sc-fazenda-lamin-vila-da-gloria-x132625&utm_term=X132625&utm_content=link",
+      "validation_status": "verified",
+      "edital_url": "https://cdn1.megaleiloes.com.br/batches/132625/megaleiloes_edital_X132625_261216-162543.pdf",
+      "document_urls": [
+        "https://cdn1.megaleiloes.com.br/auctions/35396/megaleiloes_condicoes_de_pagamento__261216-094428.pdf",
+        "https://cdn1.megaleiloes.com.br/batches/132625/megaleiloes_edital_X132625_261216-162543.pdf",
+        "https://cdn1.megaleiloes.com.br/batches/132625/megaleiloes_matricula_X132625_261216-162543.pdf"
+      ],
+      "image_urls": [
+        "https://cdn1.megaleiloes.com.br/batches/132625/4168315dd75320078c12eb244ebfefe5_670x380.jpg"
+      ],
+      "first_seen_at": "2026-12-17T07:58:13-03:00",
+      "last_checked_at": "2026-12-17T08:03:49-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "unknown",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "declared",
+        "second_minimum_bid_brl": "declared",
+        "current_minimum_bid_brl": "declared",
+        "occupancy": "unknown",
+        "registry_number": "declared",
+        "auction_events": "declared",
+        "source_listing_price_brl": "declared",
+        "official_url": "verified",
+        "edital_url": "verified",
+        "registry_office": "declared",
+        "neighborhood": "declared",
+        "modality": "declared",
+        "seller": "declared",
+        "auctioneer": "declared",
+        "payment_conditions": "unknown"
+      },
+      "provenance": {
+        "source_id": "mega_leiloes",
+        "captured_from": "https://www.megaleiloes.com.br/imoveis/imoveis-rurais/sc/sao-francisco-do-sul/area-rural-978-ha-sao-francisco-do-sul-sc-fazenda-lamin-vila-da-gloria-x132625?utm_source=megaleiloes&utm_medium=link&utm_campaign=area-rural-978-ha-sao-francisco-do-sul-sc-fazenda-lamin-vila-da-gloria-x132625&utm_term=X132625&utm_content=link",
+        "is_aggregator": false,
+        "raw_text": "11% ABAIXO NA 2ª PRAÇA R$ 2.995.000,00 363 0 Área Rural 978 ha - São Francisco do Sul - SC - Fazenda Lamin - Vila da Glória X132625 São Francisco Do Sul, SC ABERTO PARA LANCES 1ª Praça: 24/02/2027 às 15:04 R$ 2.995.000,00 2ª Praça: 26/02/2027 às 15:04 R$ 2.677.069,41 IR Explore por Categorias Pesquisa Avançada FAQ Entrar ou Criar conta 11% ABAIXO NA 2ª PRAÇA Valor inicial R$ 2.995.000,00 Extrajudicial Leilão ML35396 Código Lote X132625 Número Lote LOTE 3 Visitas 364 Habilitados 0 Lances 0 Mega Leilões Imóveis Imóveis Rurais Santa Catarina São Francisco do Sul Área Rural 978 ha - São Francisco do Sul - SC - Fazenda Lamin - Vila da Glória Navegue pelos lotes: Lote 1 Lote 2 Lote 3 Localização Fazenda Lamin, Vila da Glória, São Francisco do Sul, SC Comitente BANCO BRADESCO S.A. Leiloeiro Fernando José Cerello G. Pereira JUCESP Nº 844 - Leiloeiro oficial do Estado de São Paulo JUCEMG Nº 1192 - Leiloeiro oficial do Estado de Minas Gerais JUCEMAT Nº 73 - Leiloeiro oficial do Estado de Mato Grosso Valor de Avaliação R$ 0,00 ( Nao informado) . A descrição dos lotes é uma cópia fiel das informações fornecidas pelos cartórios, comitente ou outro órgão responsável pelo bem. O bem será vendido no estado em que se encontra conforme edital publicado. Reservamo-nos o direito de corrigir possíveis erros de digitação. Cumpre informar, que nos leilões Judiciais e de Falência, o procedimento do pós-arrematação, deve ser realizado pelo arrematante junto ao seu procurador/advogado, diretamente nos autos do processo, uma vez que o Leiloeiro é auxiliar da justiça e está impedido de atuar nessa esfera devido ao conflito de interesses a ser gerado. Aquele que tentar fraudar a arrematação, além da reparação do dano na esfera cível - arts. 186 e 927 do Código Civil - ficará sujeito as penalidades do artigo 358 do Código Penal: Art. 358 - Impedir, perturbar ou fraudar arrematação judicial; afastar ou procurar afastar concorrente ou licitante, por meio de violência, grave ameaça, fraude ou oferecimento de vantagem: Pena - detenção, de 2 (dois) meses a 1 (um) ano, ou multa, além da pena correspondente à violência. Descrição Condições de pagamento Contrato de compra e venda Lances São Francisco do Sul - SC. Bairro Vila da Glória. Fração ideal de 25,66% de um terreno rural (Cadastro de Imóvel Rural consta 978.1837ha), denominado Fazenda Lamin, Gleba Gibraltar, no lugar denominado Rio Comprido. ÁREA RURAL. CAR nº SC-4216206-0B6761A2038341F5A626FBD8E49D42B7 e CCIR nº 801.089.009.156-8. AV.15 da Matr. 15.700 do 2º RI Local. Obs.: (i) Competirá exclusivamente ao arrematante, providenciar às suas expensas, toda e qualquer regularização física e documental do imóvel, perante os órgãos competentes; (ii) Georreferenciamento e demarcação física do imóvel; (iii) Verificar a existência de reserva legal (AVs.01 e 05 a 10 da citada matrícula), adotando as medidas judiciais ou extrajudiciais que venham a ser necessárias, incluindo ajustes em geral com os confrontantes e retificação dos regist"
+      },
+      "newly_discovered_at": "2026-12-17T08:03:49-03:00"
+    },
+    {
       "id": "435a0e5ffc96da5b1319",
       "source_ids": [
         "leiloeiro_publico"
@@ -12786,7 +12881,7 @@
         "São Francisco do Sul": 0
       },
       "duration_seconds": 0.22,
-      "finished_at": "2026-12-16T08:00:45-03:00"
+      "finished_at": "2026-12-17T07:57:48-03:00"
     },
     {
       "source_id": "caixa",
@@ -12806,15 +12901,15 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.71,
-      "finished_at": "2026-12-16T08:00:48-03:00"
+      "duration_seconds": 2.59,
+      "finished_at": "2026-12-17T07:57:50-03:00"
     },
     {
       "source_id": "mega_leiloes",
       "name": "Mega Leilões",
       "status": "partial",
       "pages_read": 2,
-      "listings_found": 1,
+      "listings_found": 2,
       "error": "A paginação repetiu a mesma página; a fonte não avançou para novos resultados.",
       "listings_by_city": {
         "Joinville": 0,
@@ -12825,11 +12920,11 @@
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
-        "São Francisco do Sul": 0
+        "São Francisco do Sul": 1
       },
-      "duration_seconds": 26.64,
-      "finished_at": "2026-12-16T08:01:14-03:00",
-      "last_success_at": "2026-12-16T08:01:14-03:00"
+      "duration_seconds": 27.6,
+      "finished_at": "2026-12-17T07:58:18-03:00",
+      "last_success_at": "2026-12-17T07:58:18-03:00"
     },
     {
       "source_id": "superbid",
@@ -12849,8 +12944,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.32,
-      "finished_at": "2026-12-16T08:01:15-03:00"
+      "duration_seconds": 0.33,
+      "finished_at": "2026-12-17T07:58:18-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -12870,8 +12965,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.17,
-      "finished_at": "2026-12-16T08:01:15-03:00"
+      "duration_seconds": 0.44,
+      "finished_at": "2026-12-17T07:58:19-03:00"
     },
     {
       "source_id": "duarte",
@@ -12891,9 +12986,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 9.89,
-      "finished_at": "2026-12-16T08:01:25-03:00",
-      "last_success_at": "2026-12-16T08:01:25-03:00"
+      "duration_seconds": 9.88,
+      "finished_at": "2026-12-17T07:58:29-03:00",
+      "last_success_at": "2026-12-17T07:58:29-03:00"
     },
     {
       "source_id": "zampieri",
@@ -12913,9 +13008,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.07,
-      "finished_at": "2026-12-16T08:01:30-03:00",
-      "last_success_at": "2026-12-16T08:01:30-03:00"
+      "duration_seconds": 5.06,
+      "finished_at": "2026-12-17T07:58:34-03:00",
+      "last_success_at": "2026-12-17T07:58:34-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -12935,9 +13030,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.39,
-      "finished_at": "2026-12-16T08:01:33-03:00",
-      "last_success_at": "2026-12-16T08:01:33-03:00"
+      "duration_seconds": 2.41,
+      "finished_at": "2026-12-17T07:58:36-03:00",
+      "last_success_at": "2026-12-17T07:58:36-03:00"
     },
     {
       "source_id": "freitas",
@@ -12958,8 +13053,8 @@
         "São Francisco do Sul": 0
       },
       "duration_seconds": 8.12,
-      "finished_at": "2026-12-16T08:01:41-03:00",
-      "last_success_at": "2026-12-16T08:01:41-03:00"
+      "finished_at": "2026-12-17T07:58:44-03:00",
+      "last_success_at": "2026-12-17T07:58:44-03:00"
     },
     {
       "source_id": "comprei",
@@ -12979,8 +13074,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.26,
-      "finished_at": "2026-12-16T08:01:43-03:00"
+      "duration_seconds": 1.3,
+      "finished_at": "2026-12-17T07:58:46-03:00"
     },
     {
       "source_id": "sampaio",
@@ -13000,9 +13095,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 7.73,
-      "finished_at": "2026-12-16T08:01:51-03:00",
-      "last_success_at": "2026-12-16T08:01:51-03:00"
+      "duration_seconds": 8.98,
+      "finished_at": "2026-12-17T07:58:55-03:00",
+      "last_success_at": "2026-12-17T07:58:55-03:00"
     },
     {
       "source_id": "machado",
@@ -13022,8 +13117,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.28,
-      "finished_at": "2026-12-16T08:01:51-03:00"
+      "duration_seconds": 0.23,
+      "finished_at": "2026-12-17T07:58:55-03:00"
     },
     {
       "source_id": "hasta",
@@ -13043,9 +13138,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 27.49,
-      "finished_at": "2026-12-16T08:02:18-03:00",
-      "last_success_at": "2026-12-16T08:02:18-03:00"
+      "duration_seconds": 26.49,
+      "finished_at": "2026-12-17T07:59:22-03:00",
+      "last_success_at": "2026-12-17T07:59:22-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -13065,9 +13160,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 37.78,
-      "finished_at": "2026-12-16T08:02:56-03:00",
-      "last_success_at": "2026-12-16T08:02:56-03:00"
+      "duration_seconds": 33.84,
+      "finished_at": "2026-12-17T07:59:56-03:00",
+      "last_success_at": "2026-12-17T07:59:56-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -13087,19 +13182,19 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 95.57,
-      "finished_at": "2026-12-16T08:04:32-03:00",
-      "last_success_at": "2026-12-16T08:04:32-03:00"
+      "duration_seconds": 98.48,
+      "finished_at": "2026-12-17T08:01:34-03:00",
+      "last_success_at": "2026-12-17T08:01:34-03:00"
     },
     {
       "source_id": "donizette",
       "name": "Donizette Leilões",
       "status": "success",
-      "pages_read": 5,
-      "listings_found": 6,
+      "pages_read": 2,
+      "listings_found": 5,
       "error": null,
       "listings_by_city": {
-        "Joinville": 2,
+        "Joinville": 1,
         "Balneário Camboriú": 3,
         "Itapema": 0,
         "Balneário Piçarras": 0,
@@ -13109,9 +13204,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 38.06,
-      "finished_at": "2026-12-16T08:05:10-03:00",
-      "last_success_at": "2026-12-16T08:05:10-03:00"
+      "duration_seconds": 17.57,
+      "finished_at": "2026-12-17T08:01:52-03:00",
+      "last_success_at": "2026-12-17T08:01:52-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -13131,8 +13226,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.22,
-      "finished_at": "2026-12-16T08:05:10-03:00"
+      "duration_seconds": 0.17,
+      "finished_at": "2026-12-17T08:01:52-03:00"
     },
     {
       "source_id": "central_sul",
@@ -13152,30 +13247,31 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 18.66,
-      "finished_at": "2026-12-16T08:05:29-03:00",
-      "last_success_at": "2026-12-16T08:05:29-03:00"
+      "duration_seconds": 14.57,
+      "finished_at": "2026-12-17T08:02:07-03:00",
+      "last_success_at": "2026-12-17T08:02:07-03:00"
     },
     {
       "source_id": "daux",
       "name": "Daux Leilões",
-      "status": "failed",
-      "pages_read": 0,
-      "listings_found": 0,
-      "error": "Falha ao abrir a fonte: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.daux.com/agenda\", waiting until \"domcontentloaded\"\n",
+      "status": "success",
+      "pages_read": 1,
+      "listings_found": 1,
+      "error": null,
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
+        "Balneário Piçarras": 1,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 51.03,
-      "finished_at": "2026-12-16T08:06:20-03:00"
+      "duration_seconds": 19.72,
+      "finished_at": "2026-12-17T08:02:26-03:00",
+      "last_success_at": "2026-12-17T08:02:26-03:00"
     },
     {
       "source_id": "baldissera",
@@ -13195,9 +13291,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.5,
-      "finished_at": "2026-12-16T08:06:36-03:00",
-      "last_success_at": "2026-12-16T08:06:36-03:00"
+      "duration_seconds": 15.47,
+      "finished_at": "2026-12-17T08:02:42-03:00",
+      "last_success_at": "2026-12-17T08:02:42-03:00"
     },
     {
       "source_id": "junkes",
@@ -13217,8 +13313,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.15,
-      "finished_at": "2026-12-16T08:06:36-03:00"
+      "duration_seconds": 0.16,
+      "finished_at": "2026-12-17T08:02:42-03:00"
     },
     {
       "source_id": "damiani",
@@ -13238,9 +13334,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.46,
-      "finished_at": "2026-12-16T08:06:55-03:00",
-      "last_success_at": "2026-12-16T08:06:55-03:00"
+      "duration_seconds": 15.5,
+      "finished_at": "2026-12-17T08:02:58-03:00",
+      "last_success_at": "2026-12-17T08:02:58-03:00"
     },
     {
       "source_id": "delucca",
@@ -13260,14 +13356,14 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.38,
-      "finished_at": "2026-12-16T08:06:57-03:00"
+      "duration_seconds": 2.16,
+      "finished_at": "2026-12-17T08:03:00-03:00"
     },
     {
       "source_id": "je",
       "name": "JE Leilões",
       "status": "success",
-      "pages_read": 9,
+      "pages_read": 8,
       "listings_found": 1,
       "error": null,
       "listings_by_city": {
@@ -13281,9 +13377,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 36.58,
-      "finished_at": "2026-12-16T08:07:34-03:00",
-      "last_success_at": "2026-12-16T08:07:34-03:00"
+      "duration_seconds": 36.72,
+      "finished_at": "2026-12-17T08:03:37-03:00",
+      "last_success_at": "2026-12-17T08:03:37-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -13303,8 +13399,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.37,
-      "finished_at": "2026-12-16T08:07:34-03:00"
+      "duration_seconds": 0.18,
+      "finished_at": "2026-12-17T08:03:37-03:00"
     },
     {
       "source_id": "capta",
@@ -13324,9 +13420,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 7.44,
-      "finished_at": "2026-12-16T08:07:41-03:00",
-      "last_success_at": "2026-12-16T08:07:41-03:00"
+      "duration_seconds": 12.05,
+      "finished_at": "2026-12-17T08:03:49-03:00",
+      "last_success_at": "2026-12-17T08:03:49-03:00"
     }
   ]
 }
