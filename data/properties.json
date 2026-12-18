@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:04:34-03:00",
+  "updated_at": "2026-12-18T08:07:41-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -7363,6 +7363,77 @@
       "image_source_url": "https://www.leiloeiropublico.com.br/DetalheLote.aspx?Leilao=22.190&Lote=3784&Sublote=1"
     },
     {
+      "id": "8736b026502922e5aade",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3590980-apartamento-paranaguamirim-joinville-sc"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 106667.03,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3590980-apartamento-paranaguamirim-joinville-sc",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3590980/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-18T08:02:30-03:00",
+      "last_checked_at": "2026-12-18T08:07:15-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3590980-apartamento-paranaguamirim-joinville-sc",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento 📍 Joinville, SC R$ 106.667,03 40% OFF"
+      },
+      "newly_discovered_at": "2026-12-18T08:07:15-03:00"
+    },
+    {
       "id": "9044d69eecc8665be4b8",
       "source_ids": [
         "hasta"
@@ -8186,6 +8257,77 @@
         "raw_text": "Terreno Imóvel situado na Rua Ouro Verde, S/N - Bairro Saguaçu, Joinville / SC -Terreno com área de 450,19m², sem benfeitorias. 📍 Joinville, SC R$ 745.330,00"
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
+    },
+    {
+      "id": "a992230498dd68cff596",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3591242-apartamento-vila-nova-joinville-sc"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 150014.6,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3591242-apartamento-vila-nova-joinville-sc",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3591242/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-18T08:02:29-03:00",
+      "last_checked_at": "2026-12-18T08:07:15-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3591242-apartamento-vila-nova-joinville-sc",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento 📍 Joinville, SC R$ 150.014,60 38% OFF"
+      },
+      "newly_discovered_at": "2026-12-18T08:07:15-03:00"
     },
     {
       "id": "ab26f2057047fa3b3a48",
@@ -9218,6 +9360,77 @@
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
     {
+      "id": "cafd8cb5d564223ee015",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3591187-apartamento-jarivatuba-joinville-sc"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 100741.08,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3591187-apartamento-jarivatuba-joinville-sc",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3591187/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-18T08:02:27-03:00",
+      "last_checked_at": "2026-12-18T08:07:15-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3591187-apartamento-jarivatuba-joinville-sc",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento 📍 Joinville, SC R$ 100.741,08 40% OFF"
+      },
+      "newly_discovered_at": "2026-12-18T08:07:15-03:00"
+    },
+    {
       "id": "cc4ab7f133f8020f3dc7",
       "source_ids": [
         "hasta"
@@ -9900,6 +10113,77 @@
         "raw_text": "Apartamento Lote 409 lote 409 - santa catarina - cidade: joinville - apartamento. matrícula: 56221. ofício: 3 📍 Joinville, SC R$ 301.376,00"
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
+    },
+    {
+      "id": "db1e152ea3b7a1637b2c",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3591236-apartamento-santo-antonio-joinville-sc"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 853363.85,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3591236-apartamento-santo-antonio-joinville-sc",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3591236/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-18T08:02:31-03:00",
+      "last_checked_at": "2026-12-18T08:07:15-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3591236-apartamento-santo-antonio-joinville-sc",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento 📍 Joinville, SC R$ 853.363,85 36% OFF"
+      },
+      "newly_discovered_at": "2026-12-18T08:07:15-03:00"
     },
     {
       "id": "dc0b54f0ff94236ea430",
@@ -12859,6 +13143,189 @@
         "raw_text": "Terreno TERRENO COM 525,00M² Nº 13, DA QUADRA Nº 33 📍 São Francisco do Sul, SC R$ 343.100,00 40% OFF"
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
+    },
+    {
+      "id": "9848d823a5a6ea92c4a5",
+      "source_ids": [
+        "freitas"
+      ],
+      "source_listing_ids": [
+        "123"
+      ],
+      "source_listing_urls": [
+        "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8236&loteNumero=123"
+      ],
+      "city": "São Francisco do Sul",
+      "state": "SC",
+      "neighborhood": null,
+      "address": "Rua Checoslováquia, lote 17, quadra 063, Loteamento Cidade Balneária Luzemar, São Francisco do Sul/SC",
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": 360.0,
+      "registry_number": "34.392",
+      "registry_office": "1º RI de São Francisco do Sul",
+      "auction_lot": "123",
+      "auctioneer": "Sérgio Villa Nova de Freitas",
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": 25600.0,
+      "source_listing_price_brl": 25600.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [
+        {
+          "date": "2027-01-15",
+          "time": "14:06",
+          "stage": "unknown",
+          "minimum_bid_brl": 25600.0
+        }
+      ],
+      "commission_percent": 5.0,
+      "payment_conditions": null,
+      "occupancy": "ocupado",
+      "status": "active",
+      "official_url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8236&loteNumero=123",
+      "source_listing_url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8236&loteNumero=123",
+      "validation_status": "verified",
+      "edital_url": "https://cdn3.freitasleiloeiro.com.br/leiloes/8236/edital/edital_8236.pdf",
+      "document_urls": [
+        "https://cdn3.freitasleiloeiro.com.br/leiloes/8236/condicao/condicao_8236.pdf",
+        "https://cdn3.freitasleiloeiro.com.br/leiloes/8236/edital/edital_8236.pdf",
+        "https://cdn3.freitasleiloeiro.com.br/leiloes/8236/catalogo/catalogo_8236.pdf",
+        "https://cdn3.freitasleiloeiro.com.br/leiloes/8236/matricula/123/matricula_123.pdf"
+      ],
+      "image_urls": [
+        "https://cdn3.freitasleiloeiro.com.br/LEILOES/8236/FOTOS/123/LT123_01.JPG"
+      ],
+      "first_seen_at": "2026-12-18T08:02:07-03:00",
+      "last_checked_at": "2026-12-18T08:07:15-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupied"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "declared",
+        "occupancy": "declared",
+        "registry_number": "declared",
+        "auction_events": "declared",
+        "source_listing_price_brl": "declared",
+        "official_url": "verified",
+        "edital_url": "verified",
+        "registry_office": "declared",
+        "auction_lot": "declared",
+        "seller": "unknown",
+        "auctioneer": "declared",
+        "area_privative_m2": "unknown",
+        "area_total_m2": "declared",
+        "commission_percent": "declared",
+        "address": "declared"
+      },
+      "provenance": {
+        "source_id": "freitas",
+        "captured_from": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8236&loteNumero=123",
+        "is_aggregator": false,
+        "raw_text": "123 15/01/2027 10:00 São Francisco do Sul-SC. Rua Checoslováquia, lote 17, quadra 063, Loteamento Cid... R$ 25.600,00 Lance Inicial SAO FRANCISCO DO SUL/SC ABERTO PARA LANCES Início Agenda Organização Cadastre-se Contato Serviços Login 215 IMÓVEIS DISPONÍVEIS. Terreno/Lote | São Francisco do Sul/SC Favoritar Ver Favoritos Previous Next Lote 123 Data do Leilão 15/01/2027 Horário 10:00 Anterior Lotes Próximo Navegar Visitas 24 Curtidas 0 ABERTO Condições de venda Edital / Anúncio Catálogo do leilão Como participar Endereço: ua Checoslováquia, lote 17, quadra 063, Loteamento Cidade Balneária Luzemar. , Loteamento Cidade Balneária Luzemar. - São Francisco do Sul/SC Descrição completa: São Francisco do Sul-SC. Rua Checoslováquia, lote 17, quadra 063, Loteamento Cidade Balneária Luzemar. Terreno c/ 360,00m². Matr. 34.392 do 1º RI local. Obs.: O Vendedor providenciará, sem prazo determinado, a baixa das Indisponibilidades constantes nas Avs. 07 e 08 da citada matrícula. Ocupado. Informações importantes: Fotos Meramente Ilustrativas; 5% referente à comissão do leiloeiro acrescido ao valor da arrematação; Abertura p/ lances: 16/12/2026 15:00 Leiloeiro: Sérgio Villa Nova de Freitas Modalidade: SOMENTE ONLINE Local do leilão: INTERNET (São Paulo/SP) Arquivos: Matrícula Edital Leia atentamente as condições antes de participar do leilão: CONDIÇÃO DE PAGAMENTO PARA ESTE IMÓVEL: Sobre o valor do arremate, incorrerá a comissão de 5% ao leiloeiro a ser pago pelo arrematante. 1) Pagamento à vista, sem desconto Obs.: Sem uso do FGTS. R$ 25.600,00 Lance Inicial R$ 500,00 Incremento Mínimo Maior lance: Aguardando lances Encerramento prev.: 15/01/2027 14:06:00 Restando: 28 dia(s) e 06h 03m 52s ABERTO PARA LANCES Área de lances Efetuar Login Praça da Liberdade, 130 - 15º andar - Liberdade - São Paulo/SP - CEP: 01503-010 - Fone: (11) 3117-1000 Atendimento presencial de segunda a sexta das 09:00 às 16:30. Atendimento Cadastro Telefone: (11) 3117-1000 - Ramais: 132, 133 e 134 online@freitasleiloeiro.com.br Pagamento e Emissão de Nota de Venda de Veículos Telefone / WhatsApp: (11) 3117-1006 pagamento@freitasleiloeiro.com.br Documentos de Veículos Telefone: (11) 3117-1005 documentacao@freitasleiloeiro.com.br Atendimento Imóveis Telefone: (11) 3117-1001 sac@freitasleiloeiro.com.br Esclarecimentos de dúvidas Veículos: contato@freitasleiloeiro.com.br Imóveis: sac@freitasleiloeiro.com.br Serviços Consultar documentos de Veículos Emissão de nota de venda Informações Como funciona Dúvidas Newsletter Comunicado Detran nº 07/2014 Privacidade Política de Privacidade Política de Cookies Aplicativo App Store Play Store Redes Sociais Facebook Instagram TikTok Twitter LinkedIn Youtube ©2026 Freitas Leiloeiro - Todos os direitos reservados - www.freitasleiloeiro.com.br Política de Privacidade - Política de Cookies Controle sua privacidade AdOpt Nosso site usa cookies para melhorar a navegação. Política de Privacidade - Termos de uso - Opt-out Customizar Rejeitar Aceitar"
+      },
+      "newly_discovered_at": "2026-12-18T08:07:15-03:00"
+    },
+    {
+      "id": "d3ef38de204f422d0be4",
+      "source_ids": [
+        "freitas"
+      ],
+      "source_listing_ids": [
+        "124"
+      ],
+      "source_listing_urls": [
+        "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8236&loteNumero=124"
+      ],
+      "city": "São Francisco do Sul",
+      "state": "SC",
+      "neighborhood": null,
+      "address": "Rua Colômbia, lote 01, quadra 097, , Loteamento Cidade Balneária Luzemar. - São Francisco do Sul/SC",
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": 360.0,
+      "registry_number": "34.393",
+      "registry_office": "1º RI de São Francisco do Sul",
+      "auction_lot": "124",
+      "auctioneer": "Sérgio Villa Nova de Freitas",
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": 25600.0,
+      "source_listing_price_brl": 25600.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [
+        {
+          "date": "2027-01-15",
+          "time": "14:08",
+          "stage": "unknown",
+          "minimum_bid_brl": 25600.0
+        }
+      ],
+      "commission_percent": 5.0,
+      "payment_conditions": null,
+      "occupancy": "ocupado",
+      "status": "active",
+      "official_url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8236&loteNumero=124",
+      "source_listing_url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8236&loteNumero=124",
+      "validation_status": "verified",
+      "edital_url": "https://cdn3.freitasleiloeiro.com.br/leiloes/8236/edital/edital_8236.pdf",
+      "document_urls": [
+        "https://cdn3.freitasleiloeiro.com.br/leiloes/8236/condicao/condicao_8236.pdf",
+        "https://cdn3.freitasleiloeiro.com.br/leiloes/8236/edital/edital_8236.pdf",
+        "https://cdn3.freitasleiloeiro.com.br/leiloes/8236/catalogo/catalogo_8236.pdf",
+        "https://cdn3.freitasleiloeiro.com.br/leiloes/8236/matricula/124/matricula_124.pdf"
+      ],
+      "image_urls": [
+        "https://cdn3.freitasleiloeiro.com.br/LEILOES/8236/FOTOS/124/LT124_01.jpg"
+      ],
+      "first_seen_at": "2026-12-18T08:02:08-03:00",
+      "last_checked_at": "2026-12-18T08:07:15-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupied"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "declared",
+        "occupancy": "declared",
+        "registry_number": "declared",
+        "auction_events": "declared",
+        "source_listing_price_brl": "declared",
+        "official_url": "verified",
+        "edital_url": "verified",
+        "registry_office": "declared",
+        "auction_lot": "declared",
+        "seller": "unknown",
+        "auctioneer": "declared",
+        "area_privative_m2": "unknown",
+        "area_total_m2": "declared",
+        "commission_percent": "declared"
+      },
+      "provenance": {
+        "source_id": "freitas",
+        "captured_from": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8236&loteNumero=124",
+        "is_aggregator": false,
+        "raw_text": "124 15/01/2027 10:00 São Francisco do Sul-SC. Rua Colômbia, lote 01, quadra 097, Loteamento Cidade Ba... R$ 25.600,00 Lance Inicial SAO FRANCISCO DO SUL/SC ABERTO PARA LANCES Início Agenda Organização Cadastre-se Contato Serviços Login 215 IMÓVEIS DISPONÍVEIS. Terreno/Lote | São Francisco do Sul/SC Favoritar Ver Favoritos Previous Next Lote 124 Data do Leilão 15/01/2027 Horário 10:00 Anterior Lotes Próximo Navegar Visitas 17 Curtidas 0 ABERTO Condições de venda Edital / Anúncio Catálogo do leilão Como participar Endereço: Rua Colômbia, lote 01, quadra 097, , Loteamento Cidade Balneária Luzemar. - São Francisco do Sul/SC Descrição completa: São Francisco do Sul-SC. Rua Colômbia, lote 01, quadra 097, Loteamento Cidade Balneária Luzemar. Terreno c/ 360,00m². Matr. 34.393 do 1º RI local. Obs.: O Vendedor providenciará, sem prazo determinado, a baixa das Indisponibilidades constantes nas Avs. 07 e 08 da citada matrícula. Ocupado. Informações importantes: Fotos Meramente Ilustrativas; 5% referente à comissão do leiloeiro acrescido ao valor da arrematação; Abertura p/ lances: 16/12/2026 15:00 Leiloeiro: Sérgio Villa Nova de Freitas Modalidade: SOMENTE ONLINE Local do leilão: INTERNET (São Paulo/SP) Arquivos: Matrícula Edital Leia atentamente as condições antes de participar do leilão: R$ 25.600,00 Lance Inicial R$ 0,00 Incremento Mínimo Maior lance: Aguardando lances Encerramento prev.: 15/01/2027 14:08:00 Restando: 28 dia(s) e 06h 05m 51s ABERTO PARA LANCES Área de lances Efetuar Login Praça da Liberdade, 130 - 15º andar - Liberdade - São Paulo/SP - CEP: 01503-010 - Fone: (11) 3117-1000 Atendimento presencial de segunda a sexta das 09:00 às 16:30. Atendimento Cadastro Telefone: (11) 3117-1000 - Ramais: 132, 133 e 134 online@freitasleiloeiro.com.br Pagamento e Emissão de Nota de Venda de Veículos Telefone / WhatsApp: (11) 3117-1006 pagamento@freitasleiloeiro.com.br Documentos de Veículos Telefone: (11) 3117-1005 documentacao@freitasleiloeiro.com.br Atendimento Imóveis Telefone: (11) 3117-1001 sac@freitasleiloeiro.com.br Esclarecimentos de dúvidas Veículos: contato@freitasleiloeiro.com.br Imóveis: sac@freitasleiloeiro.com.br Serviços Consultar documentos de Veículos Emissão de nota de venda Informações Como funciona Dúvidas Newsletter Comunicado Detran nº 07/2014 Privacidade Política de Privacidade Política de Cookies Aplicativo App Store Play Store Redes Sociais Facebook Instagram TikTok Twitter LinkedIn Youtube ©2026 Freitas Leiloeiro - Todos os direitos reservados - www.freitasleiloeiro.com.br Política de Privacidade - Política de Cookies Controle sua privacidade AdOpt Nosso site usa cookies para melhorar a navegação. Política de Privacidade - Termos de uso - Opt-out Customizar Rejeitar Aceitar"
+      },
+      "newly_discovered_at": "2026-12-18T08:07:15-03:00"
     }
   ],
   "sources": [
@@ -12880,8 +13347,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.22,
-      "finished_at": "2026-12-17T07:57:48-03:00"
+      "duration_seconds": 0.23,
+      "finished_at": "2026-12-18T08:01:13-03:00"
     },
     {
       "source_id": "caixa",
@@ -12901,15 +13368,15 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.59,
-      "finished_at": "2026-12-17T07:57:50-03:00"
+      "duration_seconds": 2.75,
+      "finished_at": "2026-12-18T08:01:16-03:00"
     },
     {
       "source_id": "mega_leiloes",
       "name": "Mega Leilões",
       "status": "partial",
       "pages_read": 2,
-      "listings_found": 2,
+      "listings_found": 1,
       "error": "A paginação repetiu a mesma página; a fonte não avançou para novos resultados.",
       "listings_by_city": {
         "Joinville": 0,
@@ -12920,11 +13387,11 @@
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
-        "São Francisco do Sul": 1
+        "São Francisco do Sul": 0
       },
-      "duration_seconds": 27.6,
-      "finished_at": "2026-12-17T07:58:18-03:00",
-      "last_success_at": "2026-12-17T07:58:18-03:00"
+      "duration_seconds": 28.13,
+      "finished_at": "2026-12-18T08:01:44-03:00",
+      "last_success_at": "2026-12-18T08:01:44-03:00"
     },
     {
       "source_id": "superbid",
@@ -12944,8 +13411,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.33,
-      "finished_at": "2026-12-17T07:58:18-03:00"
+      "duration_seconds": 0.31,
+      "finished_at": "2026-12-18T08:01:45-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -12965,8 +13432,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.44,
-      "finished_at": "2026-12-17T07:58:19-03:00"
+      "duration_seconds": 0.25,
+      "finished_at": "2026-12-18T08:01:45-03:00"
     },
     {
       "source_id": "duarte",
@@ -12986,9 +13453,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 9.88,
-      "finished_at": "2026-12-17T07:58:29-03:00",
-      "last_success_at": "2026-12-17T07:58:29-03:00"
+      "duration_seconds": 10.09,
+      "finished_at": "2026-12-18T08:01:55-03:00",
+      "last_success_at": "2026-12-18T08:01:55-03:00"
     },
     {
       "source_id": "zampieri",
@@ -13008,9 +13475,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.06,
-      "finished_at": "2026-12-17T07:58:34-03:00",
-      "last_success_at": "2026-12-17T07:58:34-03:00"
+      "duration_seconds": 5.17,
+      "finished_at": "2026-12-18T08:02:00-03:00",
+      "last_success_at": "2026-12-18T08:02:00-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -13030,16 +13497,16 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.41,
-      "finished_at": "2026-12-17T07:58:36-03:00",
-      "last_success_at": "2026-12-17T07:58:36-03:00"
+      "duration_seconds": 2.6,
+      "finished_at": "2026-12-18T08:02:03-03:00",
+      "last_success_at": "2026-12-18T08:02:03-03:00"
     },
     {
       "source_id": "freitas",
       "name": "Freitas Leiloeiro",
       "status": "partial",
       "pages_read": 2,
-      "listings_found": 1,
+      "listings_found": 2,
       "error": "A paginação repetiu a mesma página; a fonte não avançou para novos resultados.",
       "listings_by_city": {
         "Joinville": 0,
@@ -13049,12 +13516,12 @@
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
-        "Rio do Sul": 1,
-        "São Francisco do Sul": 0
+        "Rio do Sul": 0,
+        "São Francisco do Sul": 2
       },
-      "duration_seconds": 8.12,
-      "finished_at": "2026-12-17T07:58:44-03:00",
-      "last_success_at": "2026-12-17T07:58:44-03:00"
+      "duration_seconds": 9.33,
+      "finished_at": "2026-12-18T08:02:12-03:00",
+      "last_success_at": "2026-12-18T08:02:12-03:00"
     },
     {
       "source_id": "comprei",
@@ -13074,8 +13541,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.3,
-      "finished_at": "2026-12-17T07:58:46-03:00"
+      "duration_seconds": 1.29,
+      "finished_at": "2026-12-18T08:02:14-03:00"
     },
     {
       "source_id": "sampaio",
@@ -13095,9 +13562,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.98,
-      "finished_at": "2026-12-17T07:58:55-03:00",
-      "last_success_at": "2026-12-17T07:58:55-03:00"
+      "duration_seconds": 8.82,
+      "finished_at": "2026-12-18T08:02:23-03:00",
+      "last_success_at": "2026-12-18T08:02:23-03:00"
     },
     {
       "source_id": "machado",
@@ -13117,18 +13584,18 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.23,
-      "finished_at": "2026-12-17T07:58:55-03:00"
+      "duration_seconds": 0.75,
+      "finished_at": "2026-12-18T08:02:23-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
       "status": "partial",
       "pages_read": 1,
-      "listings_found": 29,
+      "listings_found": 31,
       "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Itapema: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
       "listings_by_city": {
-        "Joinville": 29,
+        "Joinville": 31,
         "Balneário Camboriú": 0,
         "Itapema": 0,
         "Balneário Piçarras": 0,
@@ -13138,9 +13605,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 26.49,
-      "finished_at": "2026-12-17T07:59:22-03:00",
-      "last_success_at": "2026-12-17T07:59:22-03:00"
+      "duration_seconds": 26.67,
+      "finished_at": "2026-12-18T08:02:50-03:00",
+      "last_success_at": "2026-12-18T08:02:50-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -13160,15 +13627,15 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 33.84,
-      "finished_at": "2026-12-17T07:59:56-03:00",
-      "last_success_at": "2026-12-17T07:59:56-03:00"
+      "duration_seconds": 37.78,
+      "finished_at": "2026-12-18T08:03:28-03:00",
+      "last_success_at": "2026-12-18T08:03:28-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
       "name": "Leiloeiro Público",
       "status": "success",
-      "pages_read": 69,
+      "pages_read": 65,
       "listings_found": 5,
       "error": null,
       "listings_by_city": {
@@ -13182,9 +13649,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 98.48,
-      "finished_at": "2026-12-17T08:01:34-03:00",
-      "last_success_at": "2026-12-17T08:01:34-03:00"
+      "duration_seconds": 91.84,
+      "finished_at": "2026-12-18T08:05:00-03:00",
+      "last_success_at": "2026-12-18T08:05:00-03:00"
     },
     {
       "source_id": "donizette",
@@ -13204,9 +13671,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 17.57,
-      "finished_at": "2026-12-17T08:01:52-03:00",
-      "last_success_at": "2026-12-17T08:01:52-03:00"
+      "duration_seconds": 18.94,
+      "finished_at": "2026-12-18T08:05:19-03:00",
+      "last_success_at": "2026-12-18T08:05:19-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -13226,19 +13693,19 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.17,
-      "finished_at": "2026-12-17T08:01:52-03:00"
+      "duration_seconds": 0.19,
+      "finished_at": "2026-12-18T08:05:19-03:00"
     },
     {
       "source_id": "central_sul",
       "name": "Central Sul de Leilões",
       "status": "success",
       "pages_read": 1,
-      "listings_found": 1,
+      "listings_found": 3,
       "error": null,
       "listings_by_city": {
-        "Joinville": 1,
-        "Balneário Camboriú": 0,
+        "Joinville": 2,
+        "Balneário Camboriú": 1,
         "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
@@ -13247,9 +13714,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 14.57,
-      "finished_at": "2026-12-17T08:02:07-03:00",
-      "last_success_at": "2026-12-17T08:02:07-03:00"
+      "duration_seconds": 13.04,
+      "finished_at": "2026-12-18T08:05:32-03:00",
+      "last_success_at": "2026-12-18T08:05:32-03:00"
     },
     {
       "source_id": "daux",
@@ -13269,9 +13736,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.72,
-      "finished_at": "2026-12-17T08:02:26-03:00",
-      "last_success_at": "2026-12-17T08:02:26-03:00"
+      "duration_seconds": 18.41,
+      "finished_at": "2026-12-18T08:05:51-03:00",
+      "last_success_at": "2026-12-18T08:05:51-03:00"
     },
     {
       "source_id": "baldissera",
@@ -13291,9 +13758,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.47,
-      "finished_at": "2026-12-17T08:02:42-03:00",
-      "last_success_at": "2026-12-17T08:02:42-03:00"
+      "duration_seconds": 15.5,
+      "finished_at": "2026-12-18T08:06:06-03:00",
+      "last_success_at": "2026-12-18T08:06:06-03:00"
     },
     {
       "source_id": "junkes",
@@ -13313,8 +13780,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.16,
-      "finished_at": "2026-12-17T08:02:42-03:00"
+      "duration_seconds": 0.24,
+      "finished_at": "2026-12-18T08:06:06-03:00"
     },
     {
       "source_id": "damiani",
@@ -13334,9 +13801,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.5,
-      "finished_at": "2026-12-17T08:02:58-03:00",
-      "last_success_at": "2026-12-17T08:02:58-03:00"
+      "duration_seconds": 15.48,
+      "finished_at": "2026-12-18T08:06:22-03:00",
+      "last_success_at": "2026-12-18T08:06:22-03:00"
     },
     {
       "source_id": "delucca",
@@ -13356,14 +13823,14 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.16,
-      "finished_at": "2026-12-17T08:03:00-03:00"
+      "duration_seconds": 1.68,
+      "finished_at": "2026-12-18T08:06:24-03:00"
     },
     {
       "source_id": "je",
       "name": "JE Leilões",
       "status": "success",
-      "pages_read": 8,
+      "pages_read": 9,
       "listings_found": 1,
       "error": null,
       "listings_by_city": {
@@ -13377,9 +13844,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 36.72,
-      "finished_at": "2026-12-17T08:03:37-03:00",
-      "last_success_at": "2026-12-17T08:03:37-03:00"
+      "duration_seconds": 38.5,
+      "finished_at": "2026-12-18T08:07:02-03:00",
+      "last_success_at": "2026-12-18T08:07:02-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -13399,8 +13866,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.18,
-      "finished_at": "2026-12-17T08:03:37-03:00"
+      "duration_seconds": 0.25,
+      "finished_at": "2026-12-18T08:07:03-03:00"
     },
     {
       "source_id": "capta",
@@ -13420,9 +13887,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 12.05,
-      "finished_at": "2026-12-17T08:03:49-03:00",
-      "last_success_at": "2026-12-17T08:03:49-03:00"
+      "duration_seconds": 12.32,
+      "finished_at": "2026-12-18T08:07:15-03:00",
+      "last_success_at": "2026-12-18T08:07:15-03:00"
     }
   ]
 }

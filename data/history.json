@@ -2375,6 +2375,96 @@
         }
       ],
       "detected_at": "2026-12-17T08:03:49-03:00"
+    },
+    {
+      "property_id": "9848d823a5a6ea92c4a5",
+      "city": "São Francisco do Sul",
+      "source_ids": [
+        "freitas"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-18T08:07:15-03:00"
+    },
+    {
+      "property_id": "d3ef38de204f422d0be4",
+      "city": "São Francisco do Sul",
+      "source_ids": [
+        "freitas"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-18T08:07:15-03:00"
+    },
+    {
+      "property_id": "cafd8cb5d564223ee015",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-18T08:07:15-03:00"
+    },
+    {
+      "property_id": "a992230498dd68cff596",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-18T08:07:15-03:00"
+    },
+    {
+      "property_id": "8736b026502922e5aade",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-18T08:07:15-03:00"
+    },
+    {
+      "property_id": "db1e152ea3b7a1637b2c",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-18T08:07:15-03:00"
     }
   ]
 }
