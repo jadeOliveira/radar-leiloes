@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-18T08:07:41-03:00",
-  "total_listings": 153,
-  "listings_with_images": 147,
+  "checked_at": "2026-12-19T08:07:44-03:00",
+  "total_listings": 155,
+  "listings_with_images": 149,
   "recovered_ids": [],
   "missing_image_ids": [
     "258ad2955eb080d86d9b",
@@ -85,8 +85,8 @@
           "https://arquivos.leiloeiropublico.com.br/Foto/2022/22.190/Lote.4352.1/4352D.jpg",
           "https://arquivos.leiloeiropublico.com.br/Foto/2022/22.190/Lote.4352.1/4352a.jpg"
         ],
-        "first_seen_at": "2026-12-18T08:05:00-03:00",
-        "last_checked_at": "2026-12-18T08:07:15-03:00",
+        "first_seen_at": "2026-12-19T08:04:55-03:00",
+        "last_checked_at": "2026-12-19T08:07:01-03:00",
         "classification": "B",
         "risk_flags": [
           "occupancy_unknown"
@@ -112,7 +112,7 @@
           "is_aggregator": false,
           "raw_text": "Penha/SC 4352 PENHA (SC): APARTAMENTO 118,19 M² R$ *** R$ 1.885.630,00 R$ 1.885.630,00 Venda Direta"
         },
-        "newly_discovered_at": "2026-12-18T08:07:15-03:00",
+        "newly_discovered_at": "2026-12-19T08:07:01-03:00",
         "image_source_url": "https://www.leiloeiropublico.com.br/DetalheLote.aspx?Leilao=22.190&Lote=4352&Sublote=1"
       },
       "reason": "Recuperação sem confirmação suficiente; versão anterior preservada."

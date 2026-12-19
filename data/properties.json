@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:07:41-03:00",
+  "updated_at": "2026-12-19T08:07:44-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -7284,6 +7284,77 @@
       "newly_discovered_at": "2026-12-07T13:36:44-03:00"
     },
     {
+      "id": "7f7ae4a9ec27d8455569",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3605141-sc-joinville"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 144000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3605141-sc-joinville",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3605141/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-19T08:02:16-03:00",
+      "last_checked_at": "2026-12-19T08:07:01-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3605141-sc-joinville",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Sc - joinville 📍 Joinville, SC R$ 144.000,00 40% OFF"
+      },
+      "newly_discovered_at": "2026-12-19T08:07:01-03:00"
+    },
+    {
       "id": "7fd9ceef4e7d891c951a",
       "source_ids": [
         "leiloeiro_publico"
@@ -11444,6 +11515,90 @@
       "newly_discovered_at": "2026-12-07T14:59:15-03:00"
     },
     {
+      "id": "97ab962d477d8bcfca29",
+      "source_ids": [
+        "capta"
+      ],
+      "source_listing_ids": [
+        "2994398"
+      ],
+      "source_listing_urls": [
+        "https://captaleiloes.com.br/imovel/sc/navegantes/apartamento-em-leilao-em-navegantes-sc-imovel-caixa-economica-federal-cef-2994398"
+      ],
+      "city": "Navegantes",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": "Capta — Navegantes (fonte complementar)",
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 238798.76,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://captaleiloes.com.br/imovel/sc/navegantes/apartamento-em-leilao-em-navegantes-sc-imovel-caixa-economica-federal-cef-2994398",
+      "validation_status": "nao_verificado",
+      "edital_url": "https://venda-imoveis.caixa.gov.br/editais/EA00480326CPVERE.PDF",
+      "document_urls": [
+        "https://venda-imoveis.caixa.gov.br/editais/matricula/SC/8444422708942.pdf",
+        "https://venda-imoveis.caixa.gov.br/editais/EA00480326CPVERE.PDF"
+      ],
+      "image_urls": [
+        "https://image.leilaoimovel.com.br/images/98/apartamento-caixa-em-navegantes-sc-2994398-imovel-2994398-0db1bb6a791be3546ee84c3ae3ec0e7177fc9851-g.webp"
+      ],
+      "first_seen_at": "2026-12-19T08:06:54-03:00",
+      "last_checked_at": "2026-12-19T08:07:01-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "address": "unknown",
+        "neighborhood": "unknown",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown",
+        "area_built_m2": "unknown",
+        "area_total_m2": "unknown",
+        "seller": "unknown",
+        "payment_conditions": "unknown",
+        "auction_lot": "unknown",
+        "edital_url": "unverified"
+      },
+      "provenance": {
+        "source_id": "capta",
+        "captured_from": "https://captaleiloes.com.br/imovel/sc/navegantes/apartamento-em-leilao-em-navegantes-sc-imovel-caixa-economica-federal-cef-2994398",
+        "is_aggregator": true,
+        "raw_text": "Data de encerramento: 08/01/2027 10:00 Caixa FGTS Licitação Aberta Caixa R$ 238.798,76 R$ 390.000,00 39% Apartamento em Leilão em Navegantes / SC - 2994398 TRAVESSA BORNHAUSEN,N. 145 APTO. 104, SAO DOMINGOS - CEP: 88370-879, NAVEGANTES - SANTA CATARINA Praça única: 08/01/2027 10:00 R$ 238.798,76 + <iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-PHV373M\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe> Entre em contato conosco! Em breve um de nossos representantes entrará em contato com você. Nome* Telefone* +55 244 results foundNo results foundAfeganistão (+93)África do Sul (+27)Albânia (+355)Alemanha (+49)Andorra (+376)Angola (+244)Anguila (+1)Antígua e Barbuda (+1)Arábia Saudita (+966)Argélia (+213)Argentina (+54)Armênia (+374)Aruba (+297)Austrália (+61)Áustria (+43)Azerbaijão (+994)Bahamas (+1)Bangladesh (+880)Barbados (+1)Barein (+973)Bélgica (+32)Belize (+501)Benin (+229)Bermudas (+1)Bielorrússia (+375)Bolívia (+591)Bósnia e Herzegovina (+387)Botsuana (+267)Brasil (+55) Brunei (+673)Bulgária (+359)Burquina Faso (+226)Burundi (+257)Butão (+975)Cabo Verde (+238)Camarões (+237)Camboja (+855)Canadá (+1)Catar (+974)Cazaquistão (+7)Chade (+235)Chile (+56)China (+86)Chipre (+357)Cidade do Vaticano (+39)Colômbia (+57)Comores (+269)Congo - Kinshasa (+243)Coreia do Norte (+850)Coreia do Sul (+82)Costa do Marfim (+225)Costa Rica (+506)Croácia (+385)Cuba (+53)Curaçao (+599)Dinamarca (+45)Djibuti (+253)Dominica (+1)Egito (+20)El Salvador (+503)Emirados Árabes Unidos (+971)Equador (+593)Eritreia (+291)Eslováquia (+421)Eslovênia (+386)Espanha (+34)Essuatíni (+268)Estados Unidos (+1)Estônia (+372)Etiópia (+251)Fiji (+679)Filipinas (+63)Finlândia (+358)França (+33)Gabão (+241)Gâmbia (+220)Gana (+233)Geórgia (+995)Gibraltar (+350)Granada (+1)Grécia (+30)Groenlândia (+299)Guadalupe (+590)Guam (+1)Guatemala (+502)Guernsey (+44)Guiana (+592)Guiana Francesa (+594)Guiné (+224)Guiné Equatorial (+240)Guiné-Bissau (+245)Haiti (+509)Honduras (+504)Hong Kong (+852)Hungria (+36)Iêmen (+967)Ilha Christmas (+61)Ilha de Ascensão (+247)Ilha de Man (+44)Ilha Norfolk (+672)Ilhas Aland (+358)Ilhas Cayman (+1)Ilhas Cocos (Keeling) (+61)Ilhas Cook (+682)Ilhas Faroé (+298)Ilhas Malvinas (Ilhas Falkland) (+500)Ilhas Marianas do Norte (+1)Ilhas Marshall (+692)Ilhas Salomão (+677)Ilhas Turcas e Caicos (+1)Ilhas Virgens Americanas (+1)Ilhas Virgens Britânicas (+1)Índia (+91)Indonésia (+62)Irã (+98)Iraque (+964)Irlanda (+353)Islândia (+354)Israel (+972)Itália (+39)Jamaica (+1)Japão (+81)Jersey (+44)Jordânia (+962)Kosovo (+383)Kuwait (+965)Laos (+856)Lesoto (+266)Letônia (+371)Líbano (+961)Libéria (+231)Líbia (+218)Liechtenstein (+423)Lituânia (+370)Luxemburgo (+352)Macau (+853)Macedônia do Norte (+389)Madagascar (+261)Malásia (+60)Malaui (+265)Maldivas (+960)Mali (+223)Malta (+356)Marrocos (+212)Martinica (+596)Maurício (+230)Mauritânia (+222)Mayotte (+262)México (+52)Mianmar (Birmânia) (+95)Micronésia (+691)Moçambique (+258)Moldávia (+373)Mônaco (+37"
+      },
+      "newly_discovered_at": "2026-12-19T08:07:01-03:00"
+    },
+    {
       "id": "038baa5ec4a44171806a",
       "source_ids": [
         "hasta"
@@ -13347,8 +13502,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.23,
-      "finished_at": "2026-12-18T08:01:13-03:00"
+      "duration_seconds": 0.2,
+      "finished_at": "2026-12-19T08:01:09-03:00"
     },
     {
       "source_id": "caixa",
@@ -13368,8 +13523,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.75,
-      "finished_at": "2026-12-18T08:01:16-03:00"
+      "duration_seconds": 2.67,
+      "finished_at": "2026-12-19T08:01:12-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -13389,9 +13544,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 28.13,
-      "finished_at": "2026-12-18T08:01:44-03:00",
-      "last_success_at": "2026-12-18T08:01:44-03:00"
+      "duration_seconds": 24.37,
+      "finished_at": "2026-12-19T08:01:37-03:00",
+      "last_success_at": "2026-12-19T08:01:37-03:00"
     },
     {
       "source_id": "superbid",
@@ -13411,8 +13566,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.31,
-      "finished_at": "2026-12-18T08:01:45-03:00"
+      "duration_seconds": 0.3,
+      "finished_at": "2026-12-19T08:01:37-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -13432,8 +13587,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.25,
-      "finished_at": "2026-12-18T08:01:45-03:00"
+      "duration_seconds": 0.16,
+      "finished_at": "2026-12-19T08:01:37-03:00"
     },
     {
       "source_id": "duarte",
@@ -13453,9 +13608,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.09,
-      "finished_at": "2026-12-18T08:01:55-03:00",
-      "last_success_at": "2026-12-18T08:01:55-03:00"
+      "duration_seconds": 9.91,
+      "finished_at": "2026-12-19T08:01:47-03:00",
+      "last_success_at": "2026-12-19T08:01:47-03:00"
     },
     {
       "source_id": "zampieri",
@@ -13475,9 +13630,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.17,
-      "finished_at": "2026-12-18T08:02:00-03:00",
-      "last_success_at": "2026-12-18T08:02:00-03:00"
+      "duration_seconds": 5.13,
+      "finished_at": "2026-12-19T08:01:52-03:00",
+      "last_success_at": "2026-12-19T08:01:52-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -13497,9 +13652,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.6,
-      "finished_at": "2026-12-18T08:02:03-03:00",
-      "last_success_at": "2026-12-18T08:02:03-03:00"
+      "duration_seconds": 2.41,
+      "finished_at": "2026-12-19T08:01:55-03:00",
+      "last_success_at": "2026-12-19T08:01:55-03:00"
     },
     {
       "source_id": "freitas",
@@ -13519,9 +13674,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 2
       },
-      "duration_seconds": 9.33,
-      "finished_at": "2026-12-18T08:02:12-03:00",
-      "last_success_at": "2026-12-18T08:02:12-03:00"
+      "duration_seconds": 9.42,
+      "finished_at": "2026-12-19T08:02:04-03:00",
+      "last_success_at": "2026-12-19T08:02:04-03:00"
     },
     {
       "source_id": "comprei",
@@ -13541,8 +13696,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.29,
-      "finished_at": "2026-12-18T08:02:14-03:00"
+      "duration_seconds": 1.26,
+      "finished_at": "2026-12-19T08:02:06-03:00"
     },
     {
       "source_id": "sampaio",
@@ -13562,9 +13717,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.82,
-      "finished_at": "2026-12-18T08:02:23-03:00",
-      "last_success_at": "2026-12-18T08:02:23-03:00"
+      "duration_seconds": 6.54,
+      "finished_at": "2026-12-19T08:02:12-03:00",
+      "last_success_at": "2026-12-19T08:02:12-03:00"
     },
     {
       "source_id": "machado",
@@ -13584,18 +13739,18 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.75,
-      "finished_at": "2026-12-18T08:02:23-03:00"
+      "duration_seconds": 0.2,
+      "finished_at": "2026-12-19T08:02:12-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
       "status": "partial",
       "pages_read": 1,
-      "listings_found": 31,
+      "listings_found": 28,
       "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Itapema: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
       "listings_by_city": {
-        "Joinville": 31,
+        "Joinville": 28,
         "Balneário Camboriú": 0,
         "Itapema": 0,
         "Balneário Piçarras": 0,
@@ -13605,16 +13760,16 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 26.67,
-      "finished_at": "2026-12-18T08:02:50-03:00",
-      "last_success_at": "2026-12-18T08:02:50-03:00"
+      "duration_seconds": 27.96,
+      "finished_at": "2026-12-19T08:02:40-03:00",
+      "last_success_at": "2026-12-19T08:02:40-03:00"
     },
     {
       "source_id": "hasta_publica",
       "name": "Hasta Pública Leilões",
       "status": "success",
       "pages_read": 2,
-      "listings_found": 3,
+      "listings_found": 2,
       "error": null,
       "listings_by_city": {
         "Joinville": 0,
@@ -13622,20 +13777,20 @@
         "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
-        "Penha": 1,
+        "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 37.78,
-      "finished_at": "2026-12-18T08:03:28-03:00",
-      "last_success_at": "2026-12-18T08:03:28-03:00"
+      "duration_seconds": 45.14,
+      "finished_at": "2026-12-19T08:03:26-03:00",
+      "last_success_at": "2026-12-19T08:03:26-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
       "name": "Leiloeiro Público",
       "status": "success",
-      "pages_read": 65,
+      "pages_read": 64,
       "listings_found": 5,
       "error": null,
       "listings_by_city": {
@@ -13649,31 +13804,31 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 91.84,
-      "finished_at": "2026-12-18T08:05:00-03:00",
-      "last_success_at": "2026-12-18T08:05:00-03:00"
+      "duration_seconds": 89.42,
+      "finished_at": "2026-12-19T08:04:55-03:00",
+      "last_success_at": "2026-12-19T08:04:55-03:00"
     },
     {
       "source_id": "donizette",
       "name": "Donizette Leilões",
       "status": "success",
-      "pages_read": 2,
-      "listings_found": 5,
+      "pages_read": 1,
+      "listings_found": 4,
       "error": null,
       "listings_by_city": {
         "Joinville": 1,
         "Balneário Camboriú": 3,
         "Itapema": 0,
         "Balneário Piçarras": 0,
-        "Barra Velha": 1,
+        "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 18.94,
-      "finished_at": "2026-12-18T08:05:19-03:00",
-      "last_success_at": "2026-12-18T08:05:19-03:00"
+      "duration_seconds": 15.61,
+      "finished_at": "2026-12-19T08:05:11-03:00",
+      "last_success_at": "2026-12-19T08:05:11-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -13693,19 +13848,19 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.19,
-      "finished_at": "2026-12-18T08:05:19-03:00"
+      "duration_seconds": 0.18,
+      "finished_at": "2026-12-19T08:05:11-03:00"
     },
     {
       "source_id": "central_sul",
       "name": "Central Sul de Leilões",
       "status": "success",
       "pages_read": 1,
-      "listings_found": 3,
+      "listings_found": 4,
       "error": null,
       "listings_by_city": {
         "Joinville": 2,
-        "Balneário Camboriú": 1,
+        "Balneário Camboriú": 2,
         "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
@@ -13714,9 +13869,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 13.04,
-      "finished_at": "2026-12-18T08:05:32-03:00",
-      "last_success_at": "2026-12-18T08:05:32-03:00"
+      "duration_seconds": 12.94,
+      "finished_at": "2026-12-19T08:05:24-03:00",
+      "last_success_at": "2026-12-19T08:05:24-03:00"
     },
     {
       "source_id": "daux",
@@ -13736,9 +13891,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 18.41,
-      "finished_at": "2026-12-18T08:05:51-03:00",
-      "last_success_at": "2026-12-18T08:05:51-03:00"
+      "duration_seconds": 19.65,
+      "finished_at": "2026-12-19T08:05:44-03:00",
+      "last_success_at": "2026-12-19T08:05:44-03:00"
     },
     {
       "source_id": "baldissera",
@@ -13758,9 +13913,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.5,
-      "finished_at": "2026-12-18T08:06:06-03:00",
-      "last_success_at": "2026-12-18T08:06:06-03:00"
+      "duration_seconds": 15.49,
+      "finished_at": "2026-12-19T08:05:59-03:00",
+      "last_success_at": "2026-12-19T08:05:59-03:00"
     },
     {
       "source_id": "junkes",
@@ -13780,8 +13935,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.24,
-      "finished_at": "2026-12-18T08:06:06-03:00"
+      "duration_seconds": 0.39,
+      "finished_at": "2026-12-19T08:06:00-03:00"
     },
     {
       "source_id": "damiani",
@@ -13801,9 +13956,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.48,
-      "finished_at": "2026-12-18T08:06:22-03:00",
-      "last_success_at": "2026-12-18T08:06:22-03:00"
+      "duration_seconds": 15.58,
+      "finished_at": "2026-12-19T08:06:15-03:00",
+      "last_success_at": "2026-12-19T08:06:15-03:00"
     },
     {
       "source_id": "delucca",
@@ -13823,8 +13978,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.68,
-      "finished_at": "2026-12-18T08:06:24-03:00"
+      "duration_seconds": 1.49,
+      "finished_at": "2026-12-19T08:06:17-03:00"
     },
     {
       "source_id": "je",
@@ -13844,9 +13999,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 38.5,
-      "finished_at": "2026-12-18T08:07:02-03:00",
-      "last_success_at": "2026-12-18T08:07:02-03:00"
+      "duration_seconds": 34.34,
+      "finished_at": "2026-12-19T08:06:51-03:00",
+      "last_success_at": "2026-12-19T08:06:51-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -13866,8 +14021,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.25,
-      "finished_at": "2026-12-18T08:07:03-03:00"
+      "duration_seconds": 0.2,
+      "finished_at": "2026-12-19T08:06:51-03:00"
     },
     {
       "source_id": "capta",
@@ -13887,9 +14042,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 12.32,
-      "finished_at": "2026-12-18T08:07:15-03:00",
-      "last_success_at": "2026-12-18T08:07:15-03:00"
+      "duration_seconds": 9.08,
+      "finished_at": "2026-12-19T08:07:01-03:00",
+      "last_success_at": "2026-12-19T08:07:01-03:00"
     }
   ]
 }
