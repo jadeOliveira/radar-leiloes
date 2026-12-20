@@ -2495,6 +2495,336 @@
         }
       ],
       "detected_at": "2026-12-19T08:07:01-03:00"
+    },
+    {
+      "property_id": "81c03fef72b8f01f2dbf",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "ff53a3bd48ef585b5c8f",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "9a55bb4f2234cf9ce010",
+      "city": "Balneário Camboriú",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "f29602ebbf02657caacf",
+      "city": "Balneário Camboriú",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "70688bbc7046f8a2ac30",
+      "city": "Itapema",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "362809e246b45dee6ea7",
+      "city": "Itapema",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "e02aab944d97c024728e",
+      "city": "Itapema",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "884ea69e71a93de9abe7",
+      "city": "Itapema",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "b1ef19016c73996afb73",
+      "city": "Itapema",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "0eccb2658998cce7d84b",
+      "city": "Itapema",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "44ef69e46bf8c74dbc6f",
+      "city": "Itapema",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "a48738daf12fe96227f6",
+      "city": "Itapema",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "a06f692d49fda3ab4638",
+      "city": "Barra Velha",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "43f18600455ea1b8f3c5",
+      "city": "Penha",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "03e3f301befe4f7f127f",
+      "city": "Navegantes",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "74d794e7dd1bce95d2ab",
+      "city": "Rio do Sul",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "82cc5138809806733096",
+      "city": "Rio do Sul",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "6c9dbb9b6d15b1d575cd",
+      "city": "Rio do Sul",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "9bba00059cf9909dfb34",
+      "city": "Rio do Sul",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "9a60572af684a4aa1a18",
+      "city": "São Francisco do Sul",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "4996532ee13b651c4317",
+      "city": "São Francisco do Sul",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "property_id": "d41bd2c53c5cba465c1c",
+      "city": "São Francisco do Sul",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-20T08:11:26-03:00"
     }
   ]
 }

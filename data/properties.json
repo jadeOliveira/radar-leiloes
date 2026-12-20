@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:07:44-03:00",
+  "updated_at": "2026-12-20T08:11:55-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -1549,6 +1549,89 @@
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
     {
+      "id": "9a55bb4f2234cf9ce010",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3587534-apartamento-balneario-camboriu-sc-138-751"
+      ],
+      "city": "Balneário Camboriú",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 2180700.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3587534-apartamento-balneario-camboriu-sc-138-751",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3587534/0.jpg?w=800",
+        "https://hasta.com.br/foto/3587534/0.jpg",
+        "https://hasta.com.br/foto/3587534/1.jpg",
+        "https://hasta.com.br/foto/3587534/2.jpg",
+        "https://hasta.com.br/foto/3587534/3.jpg",
+        "https://hasta.com.br/foto/3587534/4.jpg",
+        "https://hasta.com.br/foto/3587534/5.jpg",
+        "https://hasta.com.br/foto/3587534/6.jpg",
+        "https://hasta.com.br/foto/3587534/7.jpg",
+        "https://hasta.com.br/foto/3587534/8.jpg",
+        "https://hasta.com.br/foto/3587534/9.jpg",
+        "https://hasta.com.br/foto/3587534/10.jpg"
+      ],
+      "first_seen_at": "2026-12-20T08:03:28-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3587534-apartamento-balneario-camboriu-sc-138-751",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento balneário camboriú sc 138.751 📍 Balneário Camboriú, SC R$ 2.180.700,00"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
       "id": "a54a4afec57dd58e92a7",
       "source_ids": [
         "hasta"
@@ -2225,6 +2308,79 @@
         "raw_text": "Terreno Terreno - balneário camboriú | santa catarina 📍 Balneário Camboriú, SC R$ 3.430.000,00"
       },
       "newly_discovered_at": "2026-12-12T09:37:46-03:00"
+    },
+    {
+      "id": "f29602ebbf02657caacf",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3541079-spencer-leiloes-fracao-ideal-de-69-96-m2-sendo-um-sobrado-de-balneario-camboriu"
+      ],
+      "city": "Balneário Camboriú",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 374741.55,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3541079-spencer-leiloes-fracao-ideal-de-69-96-m2-sendo-um-sobrado-de-balneario-camboriu",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3541079/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-20T08:03:56-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3541079-spencer-leiloes-fracao-ideal-de-69-96-m2-sendo-um-sobrado-de-balneario-camboriu",
+        "is_aggregator": true,
+        "raw_text": "Casa Spencer Leilões - Fração Ideal de 69,96 m2 sendo um sobrado de nº 05 📍 Balneário Camboriú, SC R$ 374.741,55"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
     },
     {
       "id": "f7f523862b7cbec7e7c8",
@@ -3405,6 +3561,83 @@
       "newly_discovered_at": "2026-11-29T08:18:34-03:00"
     },
     {
+      "id": "a06f692d49fda3ab4638",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [
+        "148"
+      ],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3164393-apartamento-designado-pelo-numero-102-unidade-integrante-do-condominio"
+      ],
+      "city": "Barra Velha",
+      "state": "SC",
+      "neighborhood": "Tabuleiro",
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 680000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3164393-apartamento-designado-pelo-numero-102-unidade-integrante-do-condominio",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3164393/0.jpg?w=800",
+        "https://hasta.com.br/foto/3164393/0.jpg",
+        "https://hasta.com.br/foto/3164393/1.jpg",
+        "https://hasta.com.br/foto/3164393/2.jpg"
+      ],
+      "first_seen_at": "2026-12-20T08:05:26-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3164393-apartamento-designado-pelo-numero-102-unidade-integrante-do-condominio",
+        "is_aggregator": true,
+        "raw_text": "Apartamento APARTAMENTO designado pelo numero 102, unidade integrante do CONDOMÍNIO RESIDENCIAL SOMAR, situado na Rua Maria de Souza dos Santos, n° 148, Bairro Tabuleiro, nesta cidade e Comarca de Barra Velha 📍 Barra Velha, SC R$ 680.000,00"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
       "id": "c4876aaaa214c2c88f15",
       "source_ids": [
         "hasta"
@@ -3579,6 +3812,82 @@
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
     {
+      "id": "0eccb2658998cce7d84b",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3305901-terreno-morretes-itapema-sc"
+      ],
+      "city": "Itapema",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 590000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3305901-terreno-morretes-itapema-sc",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3305901/0.jpg?w=800",
+        "https://hasta.com.br/foto/3305901/0.jpg",
+        "https://hasta.com.br/foto/3305901/1.jpg",
+        "https://hasta.com.br/foto/3305901/2.jpg",
+        "https://hasta.com.br/foto/3305901/3.jpg",
+        "https://hasta.com.br/foto/3305901/4.jpg"
+      ],
+      "first_seen_at": "2026-12-20T08:05:01-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3305901-terreno-morretes-itapema-sc",
+        "is_aggregator": true,
+        "raw_text": "Terreno Terreno - Morretes - Itapema/SC 📍 Itapema, SC R$ 590.000,00"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
       "id": "10d0c6f8cb9e95f549d3",
       "source_ids": [
         "damiani"
@@ -3666,6 +3975,224 @@
         "raw_text": "Apartamento e Vaga de Garagem em Itapema ITAPEMA - SC R$ 2.854.143,62 10/12/2026 ABERTO VENDA DIRETA home arrow_back Damiani Leilões Rogério Damiani Leiloeiro Oficial Matr. AARC 042 search account_circle more_vert ABERTO Oferta Data Valor Licitante Lote: ( 02 ) visibility VISITAS: 1147 APARTAMENTO E VAGA DE GARAGEM EM ITAPEMA Valor: R$ 2.854.143,62 Escolha sua oferta: R$ 2.854.143,62 R$ 2.864.143,62 R$ 2.879.143,62 keyboard_arrow_up keyboard_arrow_down CONFIRMA Programar oferta: R$ 2.869.143,62 keyboard_arrow_up keyboard_arrow_down PROGRAMAR Vai para lote no pregão first_page keyboard_arrow_left keyboard_arrow_right last_page 2/3 02 Aberto Apartamento e Vaga de Garagem em Itapema Início: 27/11 10:00 Encerra a partir: 10/12 10:00 Valor avaliação: R$ 2.854.143,62 attach_file Edital Descrição do bem Favoritos star 02) 01 (um) apartamento, matriculado sob o n.º 57.700, no Cartório do 1º Ofício do Registro de Imóveis da Comarca de Itapema /SC, correspondente à unidade n.º 601, sexto pavimento do Edifício Green Beach Residence, situado na rua 129-A-1, n.º 86, centro, em Itapema /SC, com a área privativa de 185,15 m², área de uso comum de 42,84 m², perfazendo a área total construída de 227,99 m², mais a vaga de garagem, matriculada sob o n.º 57.773, no Cartório do 1º Ofício do Registro de Imóveis da Comarca de Itapema /SC, corresponde a vaga dupla n.º 58/58ª, localizada no terceiro pavimento do mesmo edifício, com área privativa de 28,80 m², 36,60 m² de área de uso comum, perfazendo uma área total construída de 65,40 m². Lance mínimo: R$ 2.854.143,62 (dois milhões, oitocentos e cinquenta e quatro mil, cento e quarenta e três reais e sessenta e dois centavos). Pagamento Pagamento no prazo de 48 horas após a aceitação da proposta, diretamente ao comitente. Dados do leilão Disponibilidade: Aberto Venda direta: 10/12/2026 10:00 Local: Site Damiani Leilões Datas dos Leilões placeLocal do leilao placeLocal do bem Dados do Vendedor Nome/Razão Social: Unicred União Depositário: Unicred União Contato: Não se Aplica Cidade/UF: Itapema/SC Endereço: rua 129-A-1, n.º 86, centro, em Itapema /SC/ Visitação: Somente externamente Retirada: Não se aplica signal_wifi_statusbar_4_barON mailAvisos de leilões attributionInstitucional arrow_upward"
       },
       "newly_discovered_at": "2026-12-07T15:27:57-03:00"
+    },
+    {
+      "id": "362809e246b45dee6ea7",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3529402-apartamento-itapema-sc-meia-praia-rua-292-398"
+      ],
+      "city": "Itapema",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 675972.5,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3529402-apartamento-itapema-sc-meia-praia-rua-292-398",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3529402/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-20T08:04:49-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3529402-apartamento-itapema-sc-meia-praia-rua-292-398",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento - Itapema / SC - Meia Praia Rua 292, 398 📍 Itapema, SC R$ 675.972,50"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "id": "44ef69e46bf8c74dbc6f",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3221534-leilao-de-apartamento-meia-praia-itapema-sc-cod-240963-zuk"
+      ],
+      "city": "Itapema",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 7000000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3221534-leilao-de-apartamento-meia-praia-itapema-sc-cod-240963-zuk",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3221534/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-20T08:05:04-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3221534-leilao-de-apartamento-meia-praia-itapema-sc-cod-240963-zuk",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento - Itapema / SC - Meia Praia Rua 264, 52 📍 Itapema, SC R$ 7.000.000,00"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "id": "70688bbc7046f8a2ac30",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [
+        "407"
+      ],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3007539-407-lote-407-santa-catarina-cidade-itapema-casa-matricula-26967-oficio-1"
+      ],
+      "city": "Itapema",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": "26967",
+      "registry_office": null,
+      "auction_lot": "407",
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 14185000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3007539-407-lote-407-santa-catarina-cidade-itapema-casa-matricula-26967-oficio-1",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3007539/0.jpg?w=800",
+        "https://hasta.com.br/foto/3007539/0.jpg",
+        "https://hasta.com.br/foto/3007539/1.jpg"
+      ],
+      "first_seen_at": "2026-12-20T08:05:15-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "declared",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3007539-407-lote-407-santa-catarina-cidade-itapema-casa-matricula-26967-oficio-1",
+        "is_aggregator": true,
+        "raw_text": "Casa 407 - Lote 407 - SANTA CATARINA - CIDADE: ITAPEMA - Casa. Matrícula: 26967. Ofício: 1 📍 Itapema, SC R$ 14.185.000,00"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
     },
     {
       "id": "754b9e093ca52a6f5b22",
@@ -3764,6 +4291,307 @@
         "raw_text": "Lote 001 Imóvel Cidade: Itapema/SC Descrição: 01 (um) terreno, correspondente ao lote n. 13, da quadra A, do Loteamento Jardim Henrique, situado a Rua 800 C, n. 301, bairro Casa Branca, em Itapema/SC, com área de 252,00m², medindo 14,00m de frente, a oeste, com a Rua “B”, com igual metragem nos fundos, a leste, com o lote n. 5; estrema ao norte com o lote n. 12 e ao sul, com o lote n. 14, medindo em cada lateral 18,00m, matriculado sob o n. 714 no 2º Ofício de Registro de Imóveis de Balneário Camboriú/SC. Obs.: sobre parte do referido terre... Lance Inicial 2° Leilão: R$391.000,00 Processo: 5005636-65.2019.8.24.0125 Exequente: Brajamir Seibel e Silva & Silva Advogados Associados. Executado: Natalino Faro Pereira. ABERTO PARA LANCES Lance Inicial R$782.000,00 Detalhes do Lote LOTE 001 Voltar a Lista LOTE 001 Imóvel Favorito As fotos são meramente ilustrativas Aberto para Lances LANCE INICIAL R$782.000,00 + Comissão: 5% Incremento Mínimo: R$5.000,00 visualizações: 2525 encerra em: Dê seu Lance LEILOEIRO OFICIAL DANIEL ELIAS GARCIA AARC306 Leilão Online da 1ª Vara Cível de Itapema/SC. LEILÃO JUDICIAL Online (Ao Vivo) Data 1º Leilão: 25/01/2027 15:15 Lance Inicial: R$782.000,00 Data 2º Leilão: 01/02/2027 15:15 Lance Inicial: R$391.000,00 Últimos Lances O que é isso? () Documentos Edital Matrícula Mais Informações Detalhes do Lote Compartilhar: Comitente: Tribunal de Justiça de Santa Catarina Cidade: Itapema/SC Endereço: Descrição: 01 (um) terreno, correspondente ao lote n. 13, da quadra A, do Loteamento Jardim Henrique, situado a Rua 800 C, n. 301, bairro Casa Branca, em Itapema/SC, com área de 252,00m², medindo 14,00m de frente, a oeste, com a Rua “B”, com igual metragem nos fundos, a leste, com o lote n. 5; estrema ao norte com o lote n. 12 e ao sul, com o lote n. 14, medindo em cada lateral 18,00m, matriculado sob o n. 714 no 2º Ofício de Registro de Imóveis de Balneário Camboriú/SC. Obs.: sobre parte do referido terreno há uma casa de n. 301, todavia, a casa n. 301 encontra-se parcialmente edificada sobre o terreno objeto da matrícula n. 714 e parcialmente sobre outro terreno contíguo, situado aos fundos, com frente para outra via pública. O presente leilão abrange exclusivamente o imóvel matriculado sob o n. 714, cabendo ao arrematante, por sua conta e responsabilidade, promover eventual regularização da situação da edificação. Ônus: registro de ação de execução n. 0014777-88.2007.8.24.0005, que tramita na 3ª Vara Cível de Balneário Camboriú/SC (processo arquivado). Avaliado R$ 750.000,00, em 07/01/26, corrigido R$ 782.000,00 (setecentos e oitenta e dois mil reais), em 31/10/26. Processo: 5005636-65.2019.8.24.0125 Exequente: Brajamir Seibel e Silva & Silva Advogados Associados. Executado: Natalino Faro Pereira. Localização do Imóvel Endereço: Cidade: Itapema / SC Nós utilizamos cookies e outras tecnologias semelhantes para melhorar sua experiência de navegação e obter dados estatísticos sobre uso de nosso website. Ao continuar navegando, você ac"
       },
       "newly_discovered_at": "2026-12-07T15:27:57-03:00"
+    },
+    {
+      "id": "884ea69e71a93de9abe7",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3577128-apartamento-meia-praia-itapema-sc"
+      ],
+      "city": "Itapema",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 1360000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3577128-apartamento-meia-praia-itapema-sc",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3577128/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-20T08:04:55-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3577128-apartamento-meia-praia-itapema-sc",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento 📍 Itapema, SC R$ 1.360.000,00"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "id": "a48738daf12fe96227f6",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3190729-apartamento-a-venda-na-rua-242-404-itapema-sc-codigo-02-27975"
+      ],
+      "city": "Itapema",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 1256000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3190729-apartamento-a-venda-na-rua-242-404-itapema-sc-codigo-02-27975",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3190729/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-20T08:05:14-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3190729-apartamento-a-venda-na-rua-242-404-itapema-sc-codigo-02-27975",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento - Itapema / SC - Meia Praia Rua 242, 404 📍 Itapema, SC R$ 1.256.000,00"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "id": "b1ef19016c73996afb73",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3353321-itapema-sc-terreno-com-construcao-de-350m2-casa-branca"
+      ],
+      "city": "Itapema",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": 350.0,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 1523037.73,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3353321-itapema-sc-terreno-com-construcao-de-350m2-casa-branca",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3353321/0.jpg?w=800",
+        "https://hasta.com.br/foto/3353321/0.jpg",
+        "https://hasta.com.br/foto/3353321/1.jpg"
+      ],
+      "first_seen_at": "2026-12-20T08:04:58-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "area_privative_m2": "unknown",
+        "area_built_m2": "declared"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3353321-itapema-sc-terreno-com-construcao-de-350m2-casa-branca",
+        "is_aggregator": true,
+        "raw_text": "Casa Itapema (SC) | Terreno com Construção de 350m² | Casa Branca 📍 Itapema, SC R$ 1.523.037,73"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "id": "e02aab944d97c024728e",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [
+        "001"
+      ],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/2390689-lote-001-imovel-urbano"
+      ],
+      "city": "Itapema",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": "001",
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 300000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/2390689-lote-001-imovel-urbano",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/2390689/0.jpg?w=800",
+        "https://hasta.com.br/foto/2390689/0.jpg",
+        "https://hasta.com.br/foto/2390689/1.jpg",
+        "https://hasta.com.br/foto/2390689/2.jpg",
+        "https://hasta.com.br/foto/2390689/3.jpg",
+        "https://hasta.com.br/foto/2390689/4.jpg",
+        "https://hasta.com.br/foto/2390689/5.jpg",
+        "https://hasta.com.br/foto/2390689/6.jpg",
+        "https://hasta.com.br/foto/2390689/7.jpg",
+        "https://hasta.com.br/foto/2390689/8.jpg",
+        "https://hasta.com.br/foto/2390689/9.jpg",
+        "https://hasta.com.br/foto/2390689/10.jpg"
+      ],
+      "first_seen_at": "2026-12-20T08:04:51-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/2390689-lote-001-imovel-urbano",
+        "is_aggregator": true,
+        "raw_text": "Terreno Lote 001 - imóvel urbano 📍 Itapema, SC R$ 300.000,00"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
     },
     {
       "id": "03692fe334d21e3f3fee",
@@ -7432,6 +8260,87 @@
       },
       "newly_discovered_at": "2026-11-29T08:18:34-03:00",
       "image_source_url": "https://www.leiloeiropublico.com.br/DetalheLote.aspx?Leilao=22.190&Lote=3784&Sublote=1"
+    },
+    {
+      "id": "81c03fef72b8f01f2dbf",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3412201-apto-100m2-c-1-vaga-de-garagem-desocupado-joinville-sc-portal-da-independencia"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 328000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": "desocupado",
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3412201-apto-100m2-c-1-vaga-de-garagem-desocupado-joinville-sc-portal-da-independencia",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3412201/0.jpg?w=800",
+        "https://hasta.com.br/foto/3412201/0.jpg",
+        "https://hasta.com.br/foto/3412201/1.jpg",
+        "https://hasta.com.br/foto/3412201/2.jpg",
+        "https://hasta.com.br/foto/3412201/3.jpg",
+        "https://hasta.com.br/foto/3412201/4.jpg",
+        "https://hasta.com.br/foto/3412201/5.jpg",
+        "https://hasta.com.br/foto/3412201/6.jpg",
+        "https://hasta.com.br/foto/3412201/7.jpg",
+        "https://hasta.com.br/foto/3412201/8.jpg"
+      ],
+      "first_seen_at": "2026-12-20T08:01:35-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "declared",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3412201-apto-100m2-c-1-vaga-de-garagem-desocupado-joinville-sc-portal-da-independencia",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apto. 100m² c/ 1 vaga de garagem | DESOCUPADO | Joinville-SC | Portal da Independência | Anita Garibaldi, Próx. ao Shopping Estação e UniSociesc 📍 Joinville, SC R$ 328.000,00"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
     },
     {
       "id": "8736b026502922e5aade",
@@ -11304,6 +12213,157 @@
       "newly_discovered_at": "2026-11-30T08:08:41-03:00"
     },
     {
+      "id": "ff53a3bd48ef585b5c8f",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3380011-terreno-avenida-santos-dumont-sem-edificacoes-joinville-sc-area-de-33-220m2"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": 33220.0,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 5855191.1,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3380011-terreno-avenida-santos-dumont-sem-edificacoes-joinville-sc-area-de-33-220m2",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3380011/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-20T08:01:43-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "area_privative_m2": "unknown",
+        "area_total_m2": "declared"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3380011-terreno-avenida-santos-dumont-sem-edificacoes-joinville-sc-area-de-33-220m2",
+        "is_aggregator": true,
+        "raw_text": "Terreno TERRENO - Avenida Santos Dumont, sem edificações, Joinville/SC, Área de 33.220m² 📍 Joinville, SC R$ 5.855.191,10"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "id": "03e3f301befe4f7f127f",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [
+        "346"
+      ],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3466983-lote-346-sc-navegantes-sao-domingos-apartamento-50-9m2"
+      ],
+      "city": "Navegantes",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": "346",
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 541690.88,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3466983-lote-346-sc-navegantes-sao-domingos-apartamento-50-9m2",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3466983/0.jpg?w=800",
+        "https://hasta.com.br/foto/3466983/0.jpg",
+        "https://hasta.com.br/foto/3466983/1.jpg",
+        "https://hasta.com.br/foto/3466983/2.jpg",
+        "https://hasta.com.br/foto/3466983/3.jpg"
+      ],
+      "first_seen_at": "2026-12-20T08:05:54-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3466983-lote-346-sc-navegantes-sao-domingos-apartamento-50-9m2",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Lote 346 - sc - navegantes - são domingos | apartamento - 50,9m² 📍 Navegantes, SC R$ 541.690,88 38% OFF"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
       "id": "1e983c6ae7ecf0c4b1fa",
       "source_ids": [
         "je"
@@ -11957,6 +13017,82 @@
       "newly_discovered_at": "2026-12-05T09:33:29-03:00"
     },
     {
+      "id": "43f18600455ea1b8f3c5",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3342091-terreno-1-603-5m2-av-elizabeth-k-reis-armacao-penha-sc-88385-000"
+      ],
+      "city": "Penha",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": 1603.5,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 3960000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3342091-terreno-1-603-5m2-av-elizabeth-k-reis-armacao-penha-sc-88385-000",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3342091/0.jpg?w=800",
+        "https://hasta.com.br/foto/3342091/0.jpg",
+        "https://hasta.com.br/foto/3342091/1.jpg",
+        "https://hasta.com.br/foto/3342091/2.jpg"
+      ],
+      "first_seen_at": "2026-12-20T08:05:46-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "area_privative_m2": "unknown",
+        "area_total_m2": "declared"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3342091-terreno-1-603-5m2-av-elizabeth-k-reis-armacao-penha-sc-88385-000",
+        "is_aggregator": true,
+        "raw_text": "Terreno Terreno 1.603,5m², Av. Elizabeth K. Reis - Armação, Penha - SC, 88385-000 📍 Penha, SC R$ 3.960.000,00"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
       "id": "5db4271081c22acaff5e",
       "source_ids": [
         "hasta"
@@ -12330,6 +13466,236 @@
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
     {
+      "id": "6c9dbb9b6d15b1d575cd",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3588686-terreno-em-rio-do-sul-santa-catarina"
+      ],
+      "city": "Rio do Sul",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 396072.27,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3588686-terreno-em-rio-do-sul-santa-catarina",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3588686/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-20T08:06:18-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3588686-terreno-em-rio-do-sul-santa-catarina",
+        "is_aggregator": true,
+        "raw_text": "Terreno Terreno em rio do sul/santa catarina 📍 Rio do Sul, SC R$ 396.072,27"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "id": "74d794e7dd1bce95d2ab",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/585747-terreno-324-00m2-casa-2-pavimentos-area169-29m2"
+      ],
+      "city": "Rio do Sul",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": 169.29,
+      "area_total_m2": 324.0,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 490000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/585747-terreno-324-00m2-casa-2-pavimentos-area169-29m2",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/585747/0.jpg?w=800",
+        "https://hasta.com.br/foto/585747/0.jpg",
+        "https://hasta.com.br/foto/585747/1.jpg",
+        "https://hasta.com.br/foto/585747/2.jpg",
+        "https://hasta.com.br/foto/585747/3.jpg",
+        "https://hasta.com.br/foto/585747/4.jpg",
+        "https://hasta.com.br/foto/585747/5.jpg"
+      ],
+      "first_seen_at": "2026-12-20T08:06:05-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown",
+        "area_total_m2": "declared",
+        "area_built_m2": "declared"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/585747-terreno-324-00m2-casa-2-pavimentos-area169-29m2",
+        "is_aggregator": true,
+        "raw_text": "Casa TERRENO 324,00m², CASA 2 PAVIMENTOS ÁREA169,29m² 📍 Rio do Sul, SC R$ 490.000,00 30% OFF"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
+      "id": "82cc5138809806733096",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3336423-terreno-de-frente-para-a-br-470-rio-do-sul"
+      ],
+      "city": "Rio do Sul",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 399500.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3336423-terreno-de-frente-para-a-br-470-rio-do-sul",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3336423/0.jpg?w=800",
+        "https://hasta.com.br/foto/3336423/0.jpg",
+        "https://hasta.com.br/foto/3336423/1.jpg",
+        "https://hasta.com.br/foto/3336423/2.jpg",
+        "https://hasta.com.br/foto/3336423/3.jpg",
+        "https://hasta.com.br/foto/3336423/4.jpg"
+      ],
+      "first_seen_at": "2026-12-20T08:06:14-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3336423-terreno-de-frente-para-a-br-470-rio-do-sul",
+        "is_aggregator": true,
+        "raw_text": "Terreno TERRENO DE FRENTE PARA A BR 470 📍 Rio do Sul, SC R$ 399.500,00"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
       "id": "87ea33643cf6790bc7d4",
       "source_ids": [
         "hasta"
@@ -12503,6 +13869,89 @@
         "raw_text": "Casa Casa - Rio do Sul / SC - Sumaré Rua Ruy Barbosa, 1370 📍 Rio do Sul, SC R$ 477.928,95"
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
+    },
+    {
+      "id": "9bba00059cf9909dfb34",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3587864-rio-do-sul-sc-rua-pedro-moretto-846-edicula-73-621"
+      ],
+      "city": "Rio do Sul",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 228000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3587864-rio-do-sul-sc-rua-pedro-moretto-846-edicula-73-621",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3587864/0.jpg?w=800",
+        "https://hasta.com.br/foto/3587864/0.jpg",
+        "https://hasta.com.br/foto/3587864/1.jpg",
+        "https://hasta.com.br/foto/3587864/2.jpg",
+        "https://hasta.com.br/foto/3587864/3.jpg",
+        "https://hasta.com.br/foto/3587864/4.jpg",
+        "https://hasta.com.br/foto/3587864/5.jpg",
+        "https://hasta.com.br/foto/3587864/6.jpg",
+        "https://hasta.com.br/foto/3587864/7.jpg",
+        "https://hasta.com.br/foto/3587864/8.jpg",
+        "https://hasta.com.br/foto/3587864/9.jpg",
+        "https://hasta.com.br/foto/3587864/10.jpg"
+      ],
+      "first_seen_at": "2026-12-20T08:06:24-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3587864-rio-do-sul-sc-rua-pedro-moretto-846-edicula-73-621",
+        "is_aggregator": true,
+        "raw_text": "Casa Rio do sul sc rua pedro moretto 846 edícula 73.621 📍 Rio do Sul, SC R$ 228.000,00"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
     },
     {
       "id": "c5f28997d60a0d8c4e7d",
@@ -13212,6 +14661,78 @@
       "image_source_url": "https://www.leiloeiropublico.com.br/DetalheLote.aspx?Leilao=22.190&Lote=3336&Sublote=1"
     },
     {
+      "id": "4996532ee13b651c4317",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3581737-casa-com-280-00-m2-ubatuba-sao-francisco-do-sul"
+      ],
+      "city": "São Francisco do Sul",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 679000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3581737-casa-com-280-00-m2-ubatuba-sao-francisco-do-sul",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3581737/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-20T08:06:58-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "area_privative_m2": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3581737-casa-com-280-00-m2-ubatuba-sao-francisco-do-sul",
+        "is_aggregator": true,
+        "raw_text": "Casa Casa com 280,00 m² - Ubatuba 📍 São Francisco do Sul, SC R$ 679.000,00"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
       "id": "5c7e005846084b15a3ce",
       "source_ids": [
         "hasta"
@@ -13392,6 +14913,77 @@
       "newly_discovered_at": "2026-12-18T08:07:15-03:00"
     },
     {
+      "id": "9a60572af684a4aa1a18",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/254660-casa-iperoba-sao-francisco-do-sul-sc"
+      ],
+      "city": "São Francisco do Sul",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 926336.33,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/254660-casa-iperoba-sao-francisco-do-sul-sc",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/254660/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-20T08:06:38-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/254660-casa-iperoba-sao-francisco-do-sul-sc",
+        "is_aggregator": true,
+        "raw_text": "Casa RES VILLAS DO PORTO 📍 São Francisco do Sul, SC R$ 926.336,33 39% OFF"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
+    },
+    {
       "id": "d3ef38de204f422d0be4",
       "source_ids": [
         "freitas"
@@ -13481,6 +15073,81 @@
         "raw_text": "124 15/01/2027 10:00 São Francisco do Sul-SC. Rua Colômbia, lote 01, quadra 097, Loteamento Cidade Ba... R$ 25.600,00 Lance Inicial SAO FRANCISCO DO SUL/SC ABERTO PARA LANCES Início Agenda Organização Cadastre-se Contato Serviços Login 215 IMÓVEIS DISPONÍVEIS. Terreno/Lote | São Francisco do Sul/SC Favoritar Ver Favoritos Previous Next Lote 124 Data do Leilão 15/01/2027 Horário 10:00 Anterior Lotes Próximo Navegar Visitas 17 Curtidas 0 ABERTO Condições de venda Edital / Anúncio Catálogo do leilão Como participar Endereço: Rua Colômbia, lote 01, quadra 097, , Loteamento Cidade Balneária Luzemar. - São Francisco do Sul/SC Descrição completa: São Francisco do Sul-SC. Rua Colômbia, lote 01, quadra 097, Loteamento Cidade Balneária Luzemar. Terreno c/ 360,00m². Matr. 34.393 do 1º RI local. Obs.: O Vendedor providenciará, sem prazo determinado, a baixa das Indisponibilidades constantes nas Avs. 07 e 08 da citada matrícula. Ocupado. Informações importantes: Fotos Meramente Ilustrativas; 5% referente à comissão do leiloeiro acrescido ao valor da arrematação; Abertura p/ lances: 16/12/2026 15:00 Leiloeiro: Sérgio Villa Nova de Freitas Modalidade: SOMENTE ONLINE Local do leilão: INTERNET (São Paulo/SP) Arquivos: Matrícula Edital Leia atentamente as condições antes de participar do leilão: R$ 25.600,00 Lance Inicial R$ 0,00 Incremento Mínimo Maior lance: Aguardando lances Encerramento prev.: 15/01/2027 14:08:00 Restando: 28 dia(s) e 06h 05m 51s ABERTO PARA LANCES Área de lances Efetuar Login Praça da Liberdade, 130 - 15º andar - Liberdade - São Paulo/SP - CEP: 01503-010 - Fone: (11) 3117-1000 Atendimento presencial de segunda a sexta das 09:00 às 16:30. Atendimento Cadastro Telefone: (11) 3117-1000 - Ramais: 132, 133 e 134 online@freitasleiloeiro.com.br Pagamento e Emissão de Nota de Venda de Veículos Telefone / WhatsApp: (11) 3117-1006 pagamento@freitasleiloeiro.com.br Documentos de Veículos Telefone: (11) 3117-1005 documentacao@freitasleiloeiro.com.br Atendimento Imóveis Telefone: (11) 3117-1001 sac@freitasleiloeiro.com.br Esclarecimentos de dúvidas Veículos: contato@freitasleiloeiro.com.br Imóveis: sac@freitasleiloeiro.com.br Serviços Consultar documentos de Veículos Emissão de nota de venda Informações Como funciona Dúvidas Newsletter Comunicado Detran nº 07/2014 Privacidade Política de Privacidade Política de Cookies Aplicativo App Store Play Store Redes Sociais Facebook Instagram TikTok Twitter LinkedIn Youtube ©2026 Freitas Leiloeiro - Todos os direitos reservados - www.freitasleiloeiro.com.br Política de Privacidade - Política de Cookies Controle sua privacidade AdOpt Nosso site usa cookies para melhorar a navegação. Política de Privacidade - Termos de uso - Opt-out Customizar Rejeitar Aceitar"
       },
       "newly_discovered_at": "2026-12-18T08:07:15-03:00"
+    },
+    {
+      "id": "d41bd2c53c5cba465c1c",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3394769-sao-francisco-do-sul-sc-rua-barra-velha-sn-lote-06-da-quadra-14-2-014"
+      ],
+      "city": "São Francisco do Sul",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": "06",
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 239032.81,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3394769-sao-francisco-do-sul-sc-rua-barra-velha-sn-lote-06-da-quadra-14-2-014",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3394769/0.jpg?w=800",
+        "https://hasta.com.br/foto/3394769/0.jpg",
+        "https://hasta.com.br/foto/3394769/1.jpg",
+        "https://hasta.com.br/foto/3394769/2.jpg",
+        "https://hasta.com.br/foto/3394769/3.jpg"
+      ],
+      "first_seen_at": "2026-12-20T08:06:51-03:00",
+      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3394769-sao-francisco-do-sul-sc-rua-barra-velha-sn-lote-06-da-quadra-14-2-014",
+        "is_aggregator": true,
+        "raw_text": "Terreno São francisco do sul sc rua barra velha sn (lote 06 da quadra 14) 2.014 📍 São Francisco do Sul, SC R$ 239.032,81"
+      },
+      "newly_discovered_at": "2026-12-20T08:11:26-03:00"
     }
   ],
   "sources": [
@@ -13502,8 +15169,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.2,
-      "finished_at": "2026-12-19T08:01:09-03:00"
+      "duration_seconds": 0.19,
+      "finished_at": "2026-12-20T07:57:13-03:00"
     },
     {
       "source_id": "caixa",
@@ -13523,8 +15190,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.67,
-      "finished_at": "2026-12-19T08:01:12-03:00"
+      "duration_seconds": 2.68,
+      "finished_at": "2026-12-20T07:57:15-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -13544,9 +15211,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 24.37,
-      "finished_at": "2026-12-19T08:01:37-03:00",
-      "last_success_at": "2026-12-19T08:01:37-03:00"
+      "duration_seconds": 23.99,
+      "finished_at": "2026-12-20T07:57:40-03:00",
+      "last_success_at": "2026-12-20T07:57:40-03:00"
     },
     {
       "source_id": "superbid",
@@ -13566,8 +15233,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.3,
-      "finished_at": "2026-12-19T08:01:37-03:00"
+      "duration_seconds": 0.12,
+      "finished_at": "2026-12-20T07:57:40-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -13587,8 +15254,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.16,
-      "finished_at": "2026-12-19T08:01:37-03:00"
+      "duration_seconds": 0.23,
+      "finished_at": "2026-12-20T07:57:40-03:00"
     },
     {
       "source_id": "duarte",
@@ -13608,9 +15275,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 9.91,
-      "finished_at": "2026-12-19T08:01:47-03:00",
-      "last_success_at": "2026-12-19T08:01:47-03:00"
+      "duration_seconds": 10.0,
+      "finished_at": "2026-12-20T07:57:50-03:00",
+      "last_success_at": "2026-12-20T07:57:50-03:00"
     },
     {
       "source_id": "zampieri",
@@ -13630,9 +15297,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.13,
-      "finished_at": "2026-12-19T08:01:52-03:00",
-      "last_success_at": "2026-12-19T08:01:52-03:00"
+      "duration_seconds": 5.05,
+      "finished_at": "2026-12-20T07:57:55-03:00",
+      "last_success_at": "2026-12-20T07:57:55-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -13652,9 +15319,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.41,
-      "finished_at": "2026-12-19T08:01:55-03:00",
-      "last_success_at": "2026-12-19T08:01:55-03:00"
+      "duration_seconds": 2.44,
+      "finished_at": "2026-12-20T07:57:58-03:00",
+      "last_success_at": "2026-12-20T07:57:58-03:00"
     },
     {
       "source_id": "freitas",
@@ -13674,9 +15341,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 2
       },
-      "duration_seconds": 9.42,
-      "finished_at": "2026-12-19T08:02:04-03:00",
-      "last_success_at": "2026-12-19T08:02:04-03:00"
+      "duration_seconds": 9.05,
+      "finished_at": "2026-12-20T07:58:07-03:00",
+      "last_success_at": "2026-12-20T07:58:07-03:00"
     },
     {
       "source_id": "comprei",
@@ -13697,7 +15364,7 @@
         "São Francisco do Sul": 0
       },
       "duration_seconds": 1.26,
-      "finished_at": "2026-12-19T08:02:06-03:00"
+      "finished_at": "2026-12-20T07:58:08-03:00"
     },
     {
       "source_id": "sampaio",
@@ -13717,9 +15384,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.54,
-      "finished_at": "2026-12-19T08:02:12-03:00",
-      "last_success_at": "2026-12-19T08:02:12-03:00"
+      "duration_seconds": 6.5,
+      "finished_at": "2026-12-20T07:58:15-03:00",
+      "last_success_at": "2026-12-20T07:58:15-03:00"
     },
     {
       "source_id": "machado",
@@ -13739,30 +15406,30 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.2,
-      "finished_at": "2026-12-19T08:02:12-03:00"
+      "duration_seconds": 0.16,
+      "finished_at": "2026-12-20T07:58:15-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
-      "status": "partial",
-      "pages_read": 1,
-      "listings_found": 28,
-      "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Itapema: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
+      "status": "success",
+      "pages_read": 13,
+      "listings_found": 131,
+      "error": null,
       "listings_by_city": {
-        "Joinville": 28,
-        "Balneário Camboriú": 0,
-        "Itapema": 0,
+        "Joinville": 69,
+        "Balneário Camboriú": 22,
+        "Itapema": 12,
         "Balneário Piçarras": 0,
-        "Barra Velha": 0,
-        "Penha": 0,
-        "Navegantes": 0,
-        "Rio do Sul": 0,
-        "São Francisco do Sul": 0
+        "Barra Velha": 4,
+        "Penha": 7,
+        "Navegantes": 1,
+        "Rio do Sul": 10,
+        "São Francisco do Sul": 6
       },
-      "duration_seconds": 27.96,
-      "finished_at": "2026-12-19T08:02:40-03:00",
-      "last_success_at": "2026-12-19T08:02:40-03:00"
+      "duration_seconds": 532.29,
+      "finished_at": "2026-12-20T08:07:07-03:00",
+      "last_success_at": "2026-12-20T08:07:07-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -13782,9 +15449,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 45.14,
-      "finished_at": "2026-12-19T08:03:26-03:00",
-      "last_success_at": "2026-12-19T08:03:26-03:00"
+      "duration_seconds": 42.91,
+      "finished_at": "2026-12-20T08:07:50-03:00",
+      "last_success_at": "2026-12-20T08:07:50-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -13804,9 +15471,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 89.42,
-      "finished_at": "2026-12-19T08:04:55-03:00",
-      "last_success_at": "2026-12-19T08:04:55-03:00"
+      "duration_seconds": 89.16,
+      "finished_at": "2026-12-20T08:09:19-03:00",
+      "last_success_at": "2026-12-20T08:09:19-03:00"
     },
     {
       "source_id": "donizette",
@@ -13826,9 +15493,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.61,
-      "finished_at": "2026-12-19T08:05:11-03:00",
-      "last_success_at": "2026-12-19T08:05:11-03:00"
+      "duration_seconds": 16.46,
+      "finished_at": "2026-12-20T08:09:36-03:00",
+      "last_success_at": "2026-12-20T08:09:36-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -13848,8 +15515,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.18,
-      "finished_at": "2026-12-19T08:05:11-03:00"
+      "duration_seconds": 0.14,
+      "finished_at": "2026-12-20T08:09:36-03:00"
     },
     {
       "source_id": "central_sul",
@@ -13869,9 +15536,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 12.94,
-      "finished_at": "2026-12-19T08:05:24-03:00",
-      "last_success_at": "2026-12-19T08:05:24-03:00"
+      "duration_seconds": 13.08,
+      "finished_at": "2026-12-20T08:09:49-03:00",
+      "last_success_at": "2026-12-20T08:09:49-03:00"
     },
     {
       "source_id": "daux",
@@ -13891,9 +15558,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.65,
-      "finished_at": "2026-12-19T08:05:44-03:00",
-      "last_success_at": "2026-12-19T08:05:44-03:00"
+      "duration_seconds": 19.02,
+      "finished_at": "2026-12-20T08:10:08-03:00",
+      "last_success_at": "2026-12-20T08:10:08-03:00"
     },
     {
       "source_id": "baldissera",
@@ -13913,9 +15580,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.49,
-      "finished_at": "2026-12-19T08:05:59-03:00",
-      "last_success_at": "2026-12-19T08:05:59-03:00"
+      "duration_seconds": 15.53,
+      "finished_at": "2026-12-20T08:10:24-03:00",
+      "last_success_at": "2026-12-20T08:10:24-03:00"
     },
     {
       "source_id": "junkes",
@@ -13935,8 +15602,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.39,
-      "finished_at": "2026-12-19T08:06:00-03:00"
+      "duration_seconds": 0.17,
+      "finished_at": "2026-12-20T08:10:24-03:00"
     },
     {
       "source_id": "damiani",
@@ -13956,9 +15623,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.58,
-      "finished_at": "2026-12-19T08:06:15-03:00",
-      "last_success_at": "2026-12-19T08:06:15-03:00"
+      "duration_seconds": 15.55,
+      "finished_at": "2026-12-20T08:10:40-03:00",
+      "last_success_at": "2026-12-20T08:10:40-03:00"
     },
     {
       "source_id": "delucca",
@@ -13978,8 +15645,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.49,
-      "finished_at": "2026-12-19T08:06:17-03:00"
+      "duration_seconds": 1.86,
+      "finished_at": "2026-12-20T08:10:42-03:00"
     },
     {
       "source_id": "je",
@@ -13999,9 +15666,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 34.34,
-      "finished_at": "2026-12-19T08:06:51-03:00",
-      "last_success_at": "2026-12-19T08:06:51-03:00"
+      "duration_seconds": 35.14,
+      "finished_at": "2026-12-20T08:11:17-03:00",
+      "last_success_at": "2026-12-20T08:11:17-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -14021,8 +15688,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.2,
-      "finished_at": "2026-12-19T08:06:51-03:00"
+      "duration_seconds": 0.16,
+      "finished_at": "2026-12-20T08:11:17-03:00"
     },
     {
       "source_id": "capta",
@@ -14042,9 +15709,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 9.08,
-      "finished_at": "2026-12-19T08:07:01-03:00",
-      "last_success_at": "2026-12-19T08:07:01-03:00"
+      "duration_seconds": 9.0,
+      "finished_at": "2026-12-20T08:11:26-03:00",
+      "last_success_at": "2026-12-20T08:11:26-03:00"
     }
   ]
 }
