@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:11:55-03:00",
+  "updated_at": "2026-12-21T08:12:53-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -12314,7 +12314,7 @@
       "first_minimum_bid_brl": null,
       "second_minimum_bid_brl": null,
       "current_minimum_bid_brl": null,
-      "source_listing_price_brl": 541690.88,
+      "source_listing_price_brl": 411032.77,
       "discount_on_appraisal_percent": null,
       "auction_events": [],
       "commission_percent": null,
@@ -12334,7 +12334,7 @@
         "https://hasta.com.br/foto/3466983/3.jpg"
       ],
       "first_seen_at": "2026-12-20T08:05:54-03:00",
-      "last_checked_at": "2026-12-20T08:11:26-03:00",
+      "last_checked_at": "2026-12-21T08:12:29-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown",
@@ -12359,7 +12359,10 @@
         "source_id": "hasta",
         "captured_from": "https://hasta.com.br/imovel/3466983-lote-346-sc-navegantes-sao-domingos-apartamento-50-9m2",
         "is_aggregator": true,
-        "raw_text": "Apartamento Lote 346 - sc - navegantes - são domingos | apartamento - 50,9m² 📍 Navegantes, SC R$ 541.690,88 38% OFF"
+        "raw_text": "Apartamento Lote 346 - sc - navegantes - são domingos | apartamento - 50,9m² 📍 Navegantes, SC R$ 411.032,77 38% OFF",
+        "source_listing_urls": [
+          "https://hasta.com.br/imovel/3466983-lote-346-sc-navegantes-sao-domingos-apartamento-50-9m2"
+        ]
       },
       "newly_discovered_at": "2026-12-20T08:11:26-03:00"
     },
@@ -15169,8 +15172,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.19,
-      "finished_at": "2026-12-20T07:57:13-03:00"
+      "duration_seconds": 0.33,
+      "finished_at": "2026-12-21T08:00:16-03:00"
     },
     {
       "source_id": "caixa",
@@ -15190,8 +15193,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.68,
-      "finished_at": "2026-12-20T07:57:15-03:00"
+      "duration_seconds": 2.84,
+      "finished_at": "2026-12-21T08:00:18-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -15211,9 +15214,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 23.99,
-      "finished_at": "2026-12-20T07:57:40-03:00",
-      "last_success_at": "2026-12-20T07:57:40-03:00"
+      "duration_seconds": 27.08,
+      "finished_at": "2026-12-21T08:00:46-03:00",
+      "last_success_at": "2026-12-21T08:00:46-03:00"
     },
     {
       "source_id": "superbid",
@@ -15233,8 +15236,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.12,
-      "finished_at": "2026-12-20T07:57:40-03:00"
+      "duration_seconds": 0.33,
+      "finished_at": "2026-12-21T08:00:46-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -15254,8 +15257,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.23,
-      "finished_at": "2026-12-20T07:57:40-03:00"
+      "duration_seconds": 0.22,
+      "finished_at": "2026-12-21T08:00:46-03:00"
     },
     {
       "source_id": "duarte",
@@ -15275,9 +15278,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.0,
-      "finished_at": "2026-12-20T07:57:50-03:00",
-      "last_success_at": "2026-12-20T07:57:50-03:00"
+      "duration_seconds": 10.19,
+      "finished_at": "2026-12-21T08:00:56-03:00",
+      "last_success_at": "2026-12-21T08:00:56-03:00"
     },
     {
       "source_id": "zampieri",
@@ -15297,9 +15300,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.05,
-      "finished_at": "2026-12-20T07:57:55-03:00",
-      "last_success_at": "2026-12-20T07:57:55-03:00"
+      "duration_seconds": 5.08,
+      "finished_at": "2026-12-21T08:01:02-03:00",
+      "last_success_at": "2026-12-21T08:01:02-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -15319,9 +15322,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.44,
-      "finished_at": "2026-12-20T07:57:58-03:00",
-      "last_success_at": "2026-12-20T07:57:58-03:00"
+      "duration_seconds": 2.78,
+      "finished_at": "2026-12-21T08:01:04-03:00",
+      "last_success_at": "2026-12-21T08:01:04-03:00"
     },
     {
       "source_id": "freitas",
@@ -15341,9 +15344,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 2
       },
-      "duration_seconds": 9.05,
-      "finished_at": "2026-12-20T07:58:07-03:00",
-      "last_success_at": "2026-12-20T07:58:07-03:00"
+      "duration_seconds": 9.07,
+      "finished_at": "2026-12-21T08:01:13-03:00",
+      "last_success_at": "2026-12-21T08:01:13-03:00"
     },
     {
       "source_id": "comprei",
@@ -15363,8 +15366,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.26,
-      "finished_at": "2026-12-20T07:58:08-03:00"
+      "duration_seconds": 1.28,
+      "finished_at": "2026-12-21T08:01:15-03:00"
     },
     {
       "source_id": "sampaio",
@@ -15384,9 +15387,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 6.5,
-      "finished_at": "2026-12-20T07:58:15-03:00",
-      "last_success_at": "2026-12-20T07:58:15-03:00"
+      "duration_seconds": 6.55,
+      "finished_at": "2026-12-21T08:01:21-03:00",
+      "last_success_at": "2026-12-21T08:01:21-03:00"
     },
     {
       "source_id": "machado",
@@ -15406,8 +15409,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.16,
-      "finished_at": "2026-12-20T07:58:15-03:00"
+      "duration_seconds": 0.31,
+      "finished_at": "2026-12-21T08:01:22-03:00"
     },
     {
       "source_id": "hasta",
@@ -15427,9 +15430,9 @@
         "Rio do Sul": 10,
         "São Francisco do Sul": 6
       },
-      "duration_seconds": 532.29,
-      "finished_at": "2026-12-20T08:07:07-03:00",
-      "last_success_at": "2026-12-20T08:07:07-03:00"
+      "duration_seconds": 400.84,
+      "finished_at": "2026-12-21T08:08:03-03:00",
+      "last_success_at": "2026-12-21T08:08:03-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -15449,9 +15452,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 42.91,
-      "finished_at": "2026-12-20T08:07:50-03:00",
-      "last_success_at": "2026-12-20T08:07:50-03:00"
+      "duration_seconds": 44.72,
+      "finished_at": "2026-12-21T08:08:47-03:00",
+      "last_success_at": "2026-12-21T08:08:47-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -15471,9 +15474,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 89.16,
-      "finished_at": "2026-12-20T08:09:19-03:00",
-      "last_success_at": "2026-12-20T08:09:19-03:00"
+      "duration_seconds": 97.99,
+      "finished_at": "2026-12-21T08:10:25-03:00",
+      "last_success_at": "2026-12-21T08:10:25-03:00"
     },
     {
       "source_id": "donizette",
@@ -15493,9 +15496,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.46,
-      "finished_at": "2026-12-20T08:09:36-03:00",
-      "last_success_at": "2026-12-20T08:09:36-03:00"
+      "duration_seconds": 15.87,
+      "finished_at": "2026-12-21T08:10:41-03:00",
+      "last_success_at": "2026-12-21T08:10:41-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -15516,7 +15519,7 @@
         "São Francisco do Sul": 0
       },
       "duration_seconds": 0.14,
-      "finished_at": "2026-12-20T08:09:36-03:00"
+      "finished_at": "2026-12-21T08:10:42-03:00"
     },
     {
       "source_id": "central_sul",
@@ -15536,9 +15539,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 13.08,
-      "finished_at": "2026-12-20T08:09:49-03:00",
-      "last_success_at": "2026-12-20T08:09:49-03:00"
+      "duration_seconds": 13.57,
+      "finished_at": "2026-12-21T08:10:55-03:00",
+      "last_success_at": "2026-12-21T08:10:55-03:00"
     },
     {
       "source_id": "daux",
@@ -15558,9 +15561,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.02,
-      "finished_at": "2026-12-20T08:10:08-03:00",
-      "last_success_at": "2026-12-20T08:10:08-03:00"
+      "duration_seconds": 18.63,
+      "finished_at": "2026-12-21T08:11:14-03:00",
+      "last_success_at": "2026-12-21T08:11:14-03:00"
     },
     {
       "source_id": "baldissera",
@@ -15580,9 +15583,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.53,
-      "finished_at": "2026-12-20T08:10:24-03:00",
-      "last_success_at": "2026-12-20T08:10:24-03:00"
+      "duration_seconds": 15.59,
+      "finished_at": "2026-12-21T08:11:30-03:00",
+      "last_success_at": "2026-12-21T08:11:30-03:00"
     },
     {
       "source_id": "junkes",
@@ -15602,8 +15605,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.17,
-      "finished_at": "2026-12-20T08:10:24-03:00"
+      "duration_seconds": 0.28,
+      "finished_at": "2026-12-21T08:11:30-03:00"
     },
     {
       "source_id": "damiani",
@@ -15623,9 +15626,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.55,
-      "finished_at": "2026-12-20T08:10:40-03:00",
-      "last_success_at": "2026-12-20T08:10:40-03:00"
+      "duration_seconds": 15.73,
+      "finished_at": "2026-12-21T08:11:46-03:00",
+      "last_success_at": "2026-12-21T08:11:46-03:00"
     },
     {
       "source_id": "delucca",
@@ -15645,15 +15648,15 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.86,
-      "finished_at": "2026-12-20T08:10:42-03:00"
+      "duration_seconds": 1.48,
+      "finished_at": "2026-12-21T08:11:47-03:00"
     },
     {
       "source_id": "je",
       "name": "JE Leilões",
       "status": "success",
       "pages_read": 9,
-      "listings_found": 1,
+      "listings_found": 0,
       "error": null,
       "listings_by_city": {
         "Joinville": 0,
@@ -15662,13 +15665,13 @@
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
-        "Navegantes": 1,
+        "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 35.14,
-      "finished_at": "2026-12-20T08:11:17-03:00",
-      "last_success_at": "2026-12-20T08:11:17-03:00"
+      "duration_seconds": 32.99,
+      "finished_at": "2026-12-21T08:12:20-03:00",
+      "last_success_at": "2026-12-21T08:12:20-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -15688,8 +15691,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.16,
-      "finished_at": "2026-12-20T08:11:17-03:00"
+      "duration_seconds": 0.22,
+      "finished_at": "2026-12-21T08:12:21-03:00"
     },
     {
       "source_id": "capta",
@@ -15709,9 +15712,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 9.0,
-      "finished_at": "2026-12-20T08:11:26-03:00",
-      "last_success_at": "2026-12-20T08:11:26-03:00"
+      "duration_seconds": 8.76,
+      "finished_at": "2026-12-21T08:12:29-03:00",
+      "last_success_at": "2026-12-21T08:12:29-03:00"
     }
   ]
 }

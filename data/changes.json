@@ -2969,6 +2969,27 @@
           "detected_at": "2026-12-20T08:11:26-03:00"
         }
       ]
+    },
+    {
+      "run_id": "6ca79dcf-9213-4c8a-8d85-4019b8a672a6",
+      "detected_at": "2026-12-21T08:12:29-03:00",
+      "changes": [
+        {
+          "property_id": "03e3f301befe4f7f127f",
+          "city": "Navegantes",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "source_listing_price_brl",
+              "before": 541690.88,
+              "after": 411032.77
+            }
+          ],
+          "detected_at": "2026-12-21T08:12:29-03:00"
+        }
+      ]
     }
   ]
 }
