@@ -2990,6 +2990,27 @@
           "detected_at": "2026-12-21T08:12:29-03:00"
         }
       ]
+    },
+    {
+      "run_id": "3061414a-bd1b-445c-be28-1083fa24e9b2",
+      "detected_at": "2026-12-22T08:14:31-03:00",
+      "changes": [
+        {
+          "property_id": "591c7bf34674378f3b62",
+          "city": "Balneário Camboriú",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-12-22T08:14:31-03:00"
+        }
+      ]
     }
   ]
 }
