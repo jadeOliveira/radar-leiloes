@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T08:15:21-03:00",
+  "updated_at": "2026-12-23T08:09:50-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -17,6 +17,91 @@
     "min_discount_percent": 30
   },
   "properties": [
+    {
+      "id": "08cb4c5d2221a9bad11d",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3695717-balneario-camboriu-sc-casa-499-62m2-02-andares-com-piscina-terreno-de-763-80-m2"
+      ],
+      "city": "Balneário Camboriú",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": 763.8,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 7000000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3695717-balneario-camboriu-sc-casa-499-62m2-02-andares-com-piscina-terreno-de-763-80-m2",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3695717/0.jpg?w=800",
+        "https://hasta.com.br/foto/3695717/0.jpg",
+        "https://hasta.com.br/foto/3695717/1.jpg",
+        "https://hasta.com.br/foto/3695717/2.jpg",
+        "https://hasta.com.br/foto/3695717/3.jpg",
+        "https://hasta.com.br/foto/3695717/4.jpg",
+        "https://hasta.com.br/foto/3695717/5.jpg",
+        "https://hasta.com.br/foto/3695717/6.jpg",
+        "https://hasta.com.br/foto/3695717/7.jpg",
+        "https://hasta.com.br/foto/3695717/8.jpg",
+        "https://hasta.com.br/foto/3695717/9.jpg",
+        "https://hasta.com.br/foto/3695717/10.jpg"
+      ],
+      "first_seen_at": "2026-12-23T08:03:05-03:00",
+      "last_checked_at": "2026-12-23T08:09:31-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown",
+        "area_total_m2": "declared"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3695717-balneario-camboriu-sc-casa-499-62m2-02-andares-com-piscina-terreno-de-763-80-m2",
+        "is_aggregator": true,
+        "raw_text": "Casa Balneário Camboriú/SC: Casa 499,62m2, 02 Andares com Piscina, Terreno de 763,80 m² 📍 Balneário Camboriú, SC R$ 7.000.000,00"
+      },
+      "newly_discovered_at": "2026-12-23T08:09:31-03:00"
+    },
     {
       "id": "1925cc0591785f571795",
       "source_ids": [
@@ -9740,7 +9825,7 @@
       "first_minimum_bid_brl": null,
       "second_minimum_bid_brl": null,
       "current_minimum_bid_brl": null,
-      "source_listing_price_brl": 190000.0,
+      "source_listing_price_brl": 95000.0,
       "discount_on_appraisal_percent": null,
       "auction_events": [],
       "commission_percent": null,
@@ -9760,7 +9845,7 @@
         "https://hasta.com.br/foto/2678009/3.jpg"
       ],
       "first_seen_at": "2026-12-04T08:13:48-03:00",
-      "last_checked_at": "2026-12-04T08:22:54-03:00",
+      "last_checked_at": "2026-12-23T08:09:31-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown",
@@ -9797,7 +9882,10 @@
         "source_id": "hasta",
         "captured_from": "https://hasta.com.br/imovel/2678009-apartamento-no-bairro-jardim-paraiso-em-joinville-sc-lote-001-id-8697",
         "is_aggregator": true,
-        "raw_text": "Apartamento APARTAMENTO NO BAIRRO JARDIM PARAÍSO EM JOINVILLE/SC - Lote 001 (ID 8697) 📍 Joinville, SC R$ 190.000,00"
+        "raw_text": "Apartamento APARTAMENTO NO BAIRRO JARDIM PARAÍSO EM JOINVILLE/SC - Lote 001 (ID 8697) 📍 Joinville, SC R$ 95.000,00",
+        "source_listing_urls": [
+          "https://hasta.com.br/imovel/2678009-apartamento-no-bairro-jardim-paraiso-em-joinville-sc-lote-001-id-8697"
+        ]
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
@@ -12291,6 +12379,87 @@
       "newly_discovered_at": "2026-11-30T08:08:41-03:00"
     },
     {
+      "id": "ff33b08936fa39787016",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3709065-casa-a-venda-na-rua-alfredo-max-frederico-volmann-212-joinville-sc-codigo-02"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 585000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3709065-casa-a-venda-na-rua-alfredo-max-frederico-volmann-212-joinville-sc-codigo-02",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3709065/0.jpg?w=800",
+        "https://hasta.com.br/foto/3709065/0.jpg",
+        "https://hasta.com.br/foto/3709065/1.jpg",
+        "https://hasta.com.br/foto/3709065/2.jpg",
+        "https://hasta.com.br/foto/3709065/3.jpg",
+        "https://hasta.com.br/foto/3709065/4.jpg",
+        "https://hasta.com.br/foto/3709065/5.jpg",
+        "https://hasta.com.br/foto/3709065/6.jpg",
+        "https://hasta.com.br/foto/3709065/7.jpg",
+        "https://hasta.com.br/foto/3709065/8.jpg"
+      ],
+      "first_seen_at": "2026-12-23T07:59:47-03:00",
+      "last_checked_at": "2026-12-23T08:09:31-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3709065-casa-a-venda-na-rua-alfredo-max-frederico-volmann-212-joinville-sc-codigo-02",
+        "is_aggregator": true,
+        "raw_text": "Casa Casa à venda na RUA ALFREDO MAX FREDERICO VOLMANN, 212 - Joinville/SC Código: 02.26822 📍 Joinville, SC R$ 585.000,00"
+      },
+      "newly_discovered_at": "2026-12-23T08:09:31-03:00"
+    },
+    {
       "id": "ff53a3bd48ef585b5c8f",
       "source_ids": [
         "hasta"
@@ -14200,6 +14369,80 @@
       "newly_discovered_at": "2026-12-05T09:33:29-03:00"
     },
     {
+      "id": "ddd0b421bc3c09973774",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3709215-apartamento-a-venda-na-rua-raulino-dolzan-140-rio-do-sul-sc-codigo-02-27348"
+      ],
+      "city": "Rio do Sul",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 472000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3709215-apartamento-a-venda-na-rua-raulino-dolzan-140-rio-do-sul-sc-codigo-02-27348",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3709215/0.jpg?w=800",
+        "https://hasta.com.br/foto/3709215/0.jpg",
+        "https://hasta.com.br/foto/3709215/1.jpg"
+      ],
+      "first_seen_at": "2026-12-23T08:05:43-03:00",
+      "last_checked_at": "2026-12-23T08:09:31-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3709215-apartamento-a-venda-na-rua-raulino-dolzan-140-rio-do-sul-sc-codigo-02-27348",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento à venda na Rua Raulino Dolzan, 140 - Rio do Sul/SC Código: 02.27348 📍 Rio do Sul, SC R$ 472.000,00"
+      },
+      "newly_discovered_at": "2026-12-23T08:09:31-03:00"
+    },
+    {
       "id": "de371896c419558a0b13",
       "source_ids": [
         "central_sul"
@@ -15250,8 +15493,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.23,
-      "finished_at": "2026-12-22T08:02:23-03:00"
+      "duration_seconds": 0.11,
+      "finished_at": "2026-12-23T07:56:26-03:00"
     },
     {
       "source_id": "caixa",
@@ -15271,8 +15514,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.67,
-      "finished_at": "2026-12-22T08:02:25-03:00"
+      "duration_seconds": 2.85,
+      "finished_at": "2026-12-23T07:56:29-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -15292,9 +15535,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 26.07,
-      "finished_at": "2026-12-22T08:02:51-03:00",
-      "last_success_at": "2026-12-22T08:02:51-03:00"
+      "duration_seconds": 25.62,
+      "finished_at": "2026-12-23T07:56:54-03:00",
+      "last_success_at": "2026-12-23T07:56:54-03:00"
     },
     {
       "source_id": "superbid",
@@ -15314,8 +15557,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.32,
-      "finished_at": "2026-12-22T08:02:52-03:00"
+      "duration_seconds": 0.12,
+      "finished_at": "2026-12-23T07:56:55-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -15335,8 +15578,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.17,
-      "finished_at": "2026-12-22T08:02:52-03:00"
+      "duration_seconds": 0.16,
+      "finished_at": "2026-12-23T07:56:55-03:00"
     },
     {
       "source_id": "duarte",
@@ -15356,9 +15599,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.26,
-      "finished_at": "2026-12-22T08:03:02-03:00",
-      "last_success_at": "2026-12-22T08:03:02-03:00"
+      "duration_seconds": 12.13,
+      "finished_at": "2026-12-23T07:57:07-03:00",
+      "last_success_at": "2026-12-23T07:57:07-03:00"
     },
     {
       "source_id": "zampieri",
@@ -15378,9 +15621,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.17,
-      "finished_at": "2026-12-22T08:03:07-03:00",
-      "last_success_at": "2026-12-22T08:03:07-03:00"
+      "duration_seconds": 5.1,
+      "finished_at": "2026-12-23T07:57:12-03:00",
+      "last_success_at": "2026-12-23T07:57:12-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -15400,9 +15643,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.48,
-      "finished_at": "2026-12-22T08:03:10-03:00",
-      "last_success_at": "2026-12-22T08:03:10-03:00"
+      "duration_seconds": 2.67,
+      "finished_at": "2026-12-23T07:57:15-03:00",
+      "last_success_at": "2026-12-23T07:57:15-03:00"
     },
     {
       "source_id": "freitas",
@@ -15422,9 +15665,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 2
       },
-      "duration_seconds": 9.31,
-      "finished_at": "2026-12-22T08:03:19-03:00",
-      "last_success_at": "2026-12-22T08:03:19-03:00"
+      "duration_seconds": 9.57,
+      "finished_at": "2026-12-23T07:57:24-03:00",
+      "last_success_at": "2026-12-23T07:57:24-03:00"
     },
     {
       "source_id": "comprei",
@@ -15444,8 +15687,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.28,
-      "finished_at": "2026-12-22T08:03:21-03:00"
+      "duration_seconds": 1.1,
+      "finished_at": "2026-12-23T07:57:26-03:00"
     },
     {
       "source_id": "sampaio",
@@ -15465,9 +15708,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.27,
-      "finished_at": "2026-12-22T08:03:26-03:00",
-      "last_success_at": "2026-12-22T08:03:26-03:00"
+      "duration_seconds": 5.37,
+      "finished_at": "2026-12-23T07:57:31-03:00",
+      "last_success_at": "2026-12-23T07:57:31-03:00"
     },
     {
       "source_id": "machado",
@@ -15487,30 +15730,30 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.18,
-      "finished_at": "2026-12-22T08:03:26-03:00"
+      "duration_seconds": 0.22,
+      "finished_at": "2026-12-23T07:57:31-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
       "status": "success",
       "pages_read": 13,
-      "listings_found": 128,
+      "listings_found": 138,
       "error": null,
       "listings_by_city": {
-        "Joinville": 68,
-        "Balneário Camboriú": 23,
-        "Itapema": 11,
+        "Joinville": 71,
+        "Balneário Camboriú": 25,
+        "Itapema": 12,
         "Balneário Piçarras": 0,
         "Barra Velha": 4,
-        "Penha": 6,
-        "Navegantes": 1,
-        "Rio do Sul": 9,
+        "Penha": 7,
+        "Navegantes": 2,
+        "Rio do Sul": 11,
         "São Francisco do Sul": 6
       },
-      "duration_seconds": 418.76,
-      "finished_at": "2026-12-22T08:10:25-03:00",
-      "last_success_at": "2026-12-22T08:10:25-03:00"
+      "duration_seconds": 538.7,
+      "finished_at": "2026-12-23T08:06:30-03:00",
+      "last_success_at": "2026-12-23T08:06:30-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -15530,15 +15773,15 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 49.18,
-      "finished_at": "2026-12-22T08:11:14-03:00",
-      "last_success_at": "2026-12-22T08:11:14-03:00"
+      "duration_seconds": 35.7,
+      "finished_at": "2026-12-23T08:07:06-03:00",
+      "last_success_at": "2026-12-23T08:07:06-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
       "name": "Leiloeiro Público",
       "status": "success",
-      "pages_read": 54,
+      "pages_read": 7,
       "listings_found": 5,
       "error": null,
       "listings_by_city": {
@@ -15552,9 +15795,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 78.11,
-      "finished_at": "2026-12-22T08:12:32-03:00",
-      "last_success_at": "2026-12-22T08:12:32-03:00"
+      "duration_seconds": 17.99,
+      "finished_at": "2026-12-23T08:07:24-03:00",
+      "last_success_at": "2026-12-23T08:07:24-03:00"
     },
     {
       "source_id": "donizette",
@@ -15574,9 +15817,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.76,
-      "finished_at": "2026-12-22T08:12:48-03:00",
-      "last_success_at": "2026-12-22T08:12:48-03:00"
+      "duration_seconds": 22.68,
+      "finished_at": "2026-12-23T08:07:47-03:00",
+      "last_success_at": "2026-12-23T08:07:47-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -15596,8 +15839,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.15,
-      "finished_at": "2026-12-22T08:12:49-03:00"
+      "duration_seconds": 0.14,
+      "finished_at": "2026-12-23T08:07:47-03:00"
     },
     {
       "source_id": "central_sul",
@@ -15617,9 +15860,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 13.03,
-      "finished_at": "2026-12-22T08:13:02-03:00",
-      "last_success_at": "2026-12-22T08:13:02-03:00"
+      "duration_seconds": 13.32,
+      "finished_at": "2026-12-23T08:08:00-03:00",
+      "last_success_at": "2026-12-23T08:08:00-03:00"
     },
     {
       "source_id": "daux",
@@ -15639,9 +15882,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 18.28,
-      "finished_at": "2026-12-22T08:13:20-03:00",
-      "last_success_at": "2026-12-22T08:13:20-03:00"
+      "duration_seconds": 16.27,
+      "finished_at": "2026-12-23T08:08:16-03:00",
+      "last_success_at": "2026-12-23T08:08:16-03:00"
     },
     {
       "source_id": "baldissera",
@@ -15661,9 +15904,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.55,
-      "finished_at": "2026-12-22T08:13:36-03:00",
-      "last_success_at": "2026-12-22T08:13:36-03:00"
+      "duration_seconds": 15.74,
+      "finished_at": "2026-12-23T08:08:32-03:00",
+      "last_success_at": "2026-12-23T08:08:32-03:00"
     },
     {
       "source_id": "junkes",
@@ -15684,7 +15927,7 @@
         "São Francisco do Sul": 0
       },
       "duration_seconds": 0.19,
-      "finished_at": "2026-12-22T08:13:36-03:00"
+      "finished_at": "2026-12-23T08:08:32-03:00"
     },
     {
       "source_id": "damiani",
@@ -15704,9 +15947,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.47,
-      "finished_at": "2026-12-22T08:13:47-03:00",
-      "last_success_at": "2026-12-22T08:13:47-03:00"
+      "duration_seconds": 12.12,
+      "finished_at": "2026-12-23T08:08:45-03:00",
+      "last_success_at": "2026-12-23T08:08:45-03:00"
     },
     {
       "source_id": "delucca",
@@ -15726,8 +15969,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.57,
-      "finished_at": "2026-12-22T08:13:49-03:00"
+      "duration_seconds": 2.16,
+      "finished_at": "2026-12-23T08:08:47-03:00"
     },
     {
       "source_id": "je",
@@ -15747,9 +15990,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 32.43,
-      "finished_at": "2026-12-22T08:14:21-03:00",
-      "last_success_at": "2026-12-22T08:14:21-03:00"
+      "duration_seconds": 33.33,
+      "finished_at": "2026-12-23T08:09:20-03:00",
+      "last_success_at": "2026-12-23T08:09:20-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -15769,8 +16012,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.18,
-      "finished_at": "2026-12-22T08:14:22-03:00"
+      "duration_seconds": 0.15,
+      "finished_at": "2026-12-23T08:09:20-03:00"
     },
     {
       "source_id": "capta",
@@ -15790,9 +16033,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 9.14,
-      "finished_at": "2026-12-22T08:14:31-03:00",
-      "last_success_at": "2026-12-22T08:14:31-03:00"
+      "duration_seconds": 10.2,
+      "finished_at": "2026-12-23T08:09:31-03:00",
+      "last_success_at": "2026-12-23T08:09:31-03:00"
     }
   ]
 }

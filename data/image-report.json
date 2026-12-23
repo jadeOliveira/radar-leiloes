@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-22T08:15:21-03:00",
-  "total_listings": 178,
-  "listings_with_images": 172,
+  "checked_at": "2026-12-23T08:09:50-03:00",
+  "total_listings": 181,
+  "listings_with_images": 175,
   "recovered_ids": [],
   "missing_image_ids": [
     "258ad2955eb080d86d9b",
@@ -12,12 +12,11 @@
     "f4e1c13a5ed19c4f3fc5"
   ],
   "errors": [],
-  "raw_recovery_observations": {
-    "recovered_ids": [
-      "c12b2778236e958bfd40",
-      "ec0762dfdbebfdbed9b6",
-      "5d221589d1966d793db1"
-    ],
-    "reason": "Recuperações sem confirmação adicional da identidade da galeria não publicadas; fotos anteriores preservadas."
-  }
+  "collection_total_listings": 232,
+  "recovery_candidates": [
+    "c12b2778236e958bfd40",
+    "ec0762dfdbebfdbed9b6",
+    "5d221589d1966d793db1"
+  ],
+  "validation_note": "Recuperações sem confirmação adicional de identidade isoladas; fotos anteriores preservadas. Contagens recalculadas sobre a base final validada."
 }

@@ -3011,6 +3011,72 @@
           "detected_at": "2026-12-22T08:14:31-03:00"
         }
       ]
+    },
+    {
+      "run_id": "565ab26d-e059-442d-9e9f-09b050d9e40a",
+      "detected_at": "2026-12-23T08:09:31-03:00",
+      "changes": [
+        {
+          "property_id": "ff33b08936fa39787016",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-12-23T08:09:31-03:00"
+        },
+        {
+          "property_id": "08cb4c5d2221a9bad11d",
+          "city": "Balneário Camboriú",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-12-23T08:09:31-03:00"
+        },
+        {
+          "property_id": "ddd0b421bc3c09973774",
+          "city": "Rio do Sul",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "record",
+              "before": null,
+              "after": "new"
+            }
+          ],
+          "detected_at": "2026-12-23T08:09:31-03:00"
+        },
+        {
+          "property_id": "ae88d556675b92f27a24",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "source_listing_price_brl",
+              "before": 190000.0,
+              "after": 95000.0
+            }
+          ],
+          "detected_at": "2026-12-23T08:09:31-03:00"
+        }
+      ]
     }
   ]
 }
