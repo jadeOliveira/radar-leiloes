@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T08:09:50-03:00",
+  "checked_at": "2026-12-24T08:36:29-03:00",
   "total_listings": 181,
   "listings_with_images": 175,
   "recovered_ids": [],
@@ -18,5 +18,5 @@
     "ec0762dfdbebfdbed9b6",
     "5d221589d1966d793db1"
   ],
-  "validation_note": "Recuperações sem confirmação adicional de identidade isoladas; fotos anteriores preservadas. Contagens recalculadas sobre a base final validada."
+  "validation_note": "Recuperações e galerias divergentes sem confirmação adicional de identidade isoladas; fotos anteriores preservadas. Contagens da base final validada."
 }

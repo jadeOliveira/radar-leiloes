@@ -3077,6 +3077,42 @@
           "detected_at": "2026-12-23T08:09:31-03:00"
         }
       ]
+    },
+    {
+      "run_id": "ae09444d-0de0-4ce7-86a0-d0db3b7f9f44",
+      "detected_at": "2026-12-24T08:35:59-03:00",
+      "changes": [
+        {
+          "property_id": "b8149b3671ff40a4e9af",
+          "city": "Balneário Camboriú",
+          "source_ids": [
+            "mega_leiloes"
+          ],
+          "changes": [
+            {
+              "field": "status",
+              "before": "scheduled_unverified",
+              "after": "active"
+            }
+          ],
+          "detected_at": "2026-12-24T08:35:59-03:00"
+        },
+        {
+          "property_id": "c5f28997d60a0d8c4e7d",
+          "city": "Rio do Sul",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "occupancy",
+              "before": null,
+              "after": "desocupado"
+            }
+          ],
+          "detected_at": "2026-12-24T08:35:59-03:00"
+        }
+      ]
     }
   ]
 }
