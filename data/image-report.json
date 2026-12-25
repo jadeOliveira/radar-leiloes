@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-24T08:36:29-03:00",
-  "total_listings": 181,
-  "listings_with_images": 175,
+  "checked_at": "2026-12-25T09:43:41-03:00",
+  "total_listings": 185,
+  "listings_with_images": 179,
   "recovered_ids": [],
   "missing_image_ids": [
     "258ad2955eb080d86d9b",
@@ -12,7 +12,7 @@
     "f4e1c13a5ed19c4f3fc5"
   ],
   "errors": [],
-  "collection_total_listings": 232,
+  "collection_total_listings": 238,
   "recovery_candidates": [
     "c12b2778236e958bfd40",
     "ec0762dfdbebfdbed9b6",

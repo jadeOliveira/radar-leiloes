@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:35:59-03:00",
+  "updated_at": "2026-12-25T09:43:28-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -1865,6 +1865,98 @@
         "raw_text": "Apartamento Edifício santa marta 📍 Balneário Camboriú, SC R$ 2.090.000,00"
       },
       "newly_discovered_at": "2026-12-12T09:37:46-03:00"
+    },
+    {
+      "id": "aa5af34bd131fce37bdd",
+      "source_ids": [
+        "mega_leiloes"
+      ],
+      "source_listing_ids": [
+        "X132887"
+      ],
+      "source_listing_urls": [
+        "https://www.megaleiloes.com.br/imoveis/outros/sc/balneario-camboriu/apartamento-padrao-1-vagas-de-garagem-x132887?utm_source=megaleiloes&utm_medium=link&utm_campaign=apartamento-padrao-1-vagas-de-garagem-x132887&utm_term=X132887&utm_content=link"
+      ],
+      "city": "Balneário Camboriú",
+      "state": "SC",
+      "neighborhood": null,
+      "address": "RUA VATICANO, 57, APARTAMENTO 101- EDIFÍCIO BELA VISTA, NAÇÕES, Balneário Camboriú, SC",
+      "property_type": "Apartamento",
+      "area_privative_m2": 95.97,
+      "area_built_m2": 95.97,
+      "area_total_m2": null,
+      "registry_number": "128.010",
+      "registry_office": null,
+      "auction_lot": "105",
+      "auctioneer": "Fernando José Cerello G. Pereira",
+      "seller": "BANCO SANTANDER S.A.",
+      "modality": "extrajudicial",
+      "appraisal_value_brl": 910000.0,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": 638900.0,
+      "source_listing_price_brl": 638900.0,
+      "discount_on_appraisal_percent": 29.79,
+      "auction_events": [
+        {
+          "date": "2027-01-12",
+          "time": "11:44",
+          "minimum_bid_brl": null,
+          "stage": null
+        }
+      ],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": "ocupado",
+      "status": "active",
+      "official_url": "https://www.megaleiloes.com.br/imoveis/outros/sc/balneario-camboriu/apartamento-padrao-1-vagas-de-garagem-x132887?utm_source=megaleiloes&utm_medium=link&utm_campaign=apartamento-padrao-1-vagas-de-garagem-x132887&utm_term=X132887&utm_content=link",
+      "source_listing_url": "https://www.megaleiloes.com.br/imoveis/outros/sc/balneario-camboriu/apartamento-padrao-1-vagas-de-garagem-x132887?utm_source=megaleiloes&utm_medium=link&utm_campaign=apartamento-padrao-1-vagas-de-garagem-x132887&utm_term=X132887&utm_content=link",
+      "validation_status": "verified",
+      "edital_url": "https://cdn1.megaleiloes.com.br/auctions/35453/megaleiloes_edital__261224-010312.pdf",
+      "document_urls": [
+        "https://cdn1.megaleiloes.com.br/auctions/35453/megaleiloes_edital__261224-010312.pdf",
+        "https://cdn1.megaleiloes.com.br/batches/132887/megaleiloes_matricula_X132887.pdf"
+      ],
+      "image_urls": [
+        "https://cdn1.megaleiloes.com.br/batches/132887/4a07a64495f972e2a3bf36073e1dca65_670x380.jpg",
+        "https://cdn1.megaleiloes.com.br/batches/132887/6557b422945b20567ec398372ef22b07_670x380.jpg",
+        "https://cdn1.megaleiloes.com.br/batches/132887/8eb56778a9e5eaccfc0572cd0328e7be_670x380.jpg",
+        "https://cdn1.megaleiloes.com.br/batches/132887/b35c7d1525dd8483a0806071a403a985_670x380.jpg"
+      ],
+      "first_seen_at": "2026-12-25T08:35:56-03:00",
+      "last_checked_at": "2026-12-25T09:43:28-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupied"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "declared",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "declared",
+        "occupancy": "declared",
+        "registry_number": "declared",
+        "auction_events": "declared",
+        "source_listing_price_brl": "declared",
+        "official_url": "verified",
+        "edital_url": "verified",
+        "registry_office": "unknown",
+        "area_built_m2": "declared",
+        "area_privative_m2": "declared",
+        "payment_conditions": "unknown",
+        "modality": "declared",
+        "seller": "declared",
+        "auctioneer": "declared"
+      },
+      "provenance": {
+        "source_id": "mega_leiloes",
+        "captured_from": "https://www.megaleiloes.com.br/imoveis/outros/sc/balneario-camboriu/apartamento-padrao-1-vagas-de-garagem-x132887?utm_source=megaleiloes&utm_medium=link&utm_campaign=apartamento-padrao-1-vagas-de-garagem-x132887&utm_term=X132887&utm_content=link",
+        "is_aggregator": false,
+        "raw_text": "R$ 638.900,00 684 0 Apartamento, Padrão, 1 Vaga(S) de Garagem. X132887 Balneário Camboriú, SC ABERTO PARA LANCES Data: 12/01/2027 às 11:44 R$ 638.900,00 IR Explore por Categorias Pesquisa Avançada FAQ Entrar ou Criar conta Valor inicial R$ 638.900,00 Extrajudicial Leilão ML35453 Código Lote X132887 Número Lote LOTE 105 Visitas 713 Habilitados 0 Lances 0 Mega Leilões Imóveis Outros Santa Catarina Balneário Camboriú Apartamento, Padrão, 1 Vaga(S) de Garagem. Navegue pelos lotes: Lote 1 Lote 2 Lote 3 Lote 4 Lote 5 Lote 6 Lote 7 Lote 8 Lote 9 Lote 10 Lote 11 Lote 12 Lote 13 Lote 14 Lote 15 Lote 16 Lote 17 Lote 18 Lote 19 Lote 20 Lote 21 Lote 22 Lote 23 Lote 24 Lote 25 Lote 26 Lote 27 Lote 28 Lote 29 Lote 30 Lote 31 Lote 32 Lote 33 Lote 34 Lote 35 Lote 36 Lote 37 Lote 38 Lote 39 Lote 40 Lote 41 Lote 42 Lote 43 Lote 44 Lote 45 Lote 46 Lote 47 Lote 48 Lote 49 Lote 50 Lote 51 Lote 52 Lote 53 Lote 54 Lote 55 Lote 56 Lote 57 Lote 58 Lote 59 Lote 60 Lote 61 Lote 62 Lote 63 Lote 64 Lote 65 Lote 66 Lote 67 Lote 68 Lote 69 Lote 70 Lote 71 Lote 72 Lote 73 Lote 74 Lote 75 Lote 76 Lote 77 Lote 78 Lote 79 Lote 80 Lote 81 Lote 82 Lote 83 Lote 84 Lote 85 Lote 86 Lote 87 Lote 88 Lote 89 Lote 90 Lote 91 Lote 92 Lote 93 Lote 94 Lote 95 Lote 96 Lote 97 Lote 98 Lote 99 Lote 100 Lote 101 Lote 102 Lote 103 Lote 104 Lote 105 Lote 106 Lote 107 Lote 108 Lote 109 Lote 110 Lote 111 Lote 112 Lote 113 Lote 114 Lote 115 Lote 116 Lote 117 Lote 118 Lote 119 Lote 120 Lote 121 Lote 122 Lote 123 Lote 124 Lote 125 Lote 126 Lote 127 Lote 128 Lote 129 Lote 130 Lote 131 Lote 132 Lote 133 Lote 134 Lote 135 Lote 136 Lote 137 Lote 138 Lote 139 Lote 140 Lote 141 Lote 142 Lote 143 Lote 144 Lote 145 Lote 146 Lote 147 Lote 148 Lote 149 Lote 150 Lote 151 Lote 152 Lote 153 Lote 154 Lote 155 Lote 156 Lote 157 Lote 158 Lote 159 Lote 160 Lote 161 Lote 162 Lote 163 Lote 164 Lote 165 Lote 166 Lote 167 Lote 168 Lote 169 Lote 170 Lote 171 Lote 172 Lote 173 Lote 174 Lote 175 Lote 176 Lote 177 Lote 178 Lote 179 Lote 180 Lote 181 Lote 182 Lote 183 Lote 184 Lote 185 Lote 186 Lote 187 Lote 188 Lote 189 Lote 190 Lote 191 Lote 192 Vagas 1 Localização RUA VATICANO, 57, APARTAMENTO 101- EDIFÍCIO BELA VISTA, NAÇÕES, Balneário Camboriú, SC Comitente BANCO SANTANDER S.A. Leiloeiro Fernando José Cerello G. Pereira JUCESP Nº 844 - Leiloeiro oficial do Estado de São Paulo JUCEMG Nº 1192 - Leiloeiro oficial do Estado de Minas Gerais JUCEMAT Nº 73 - Leiloeiro oficial do Estado de Mato Grosso Valor de Avaliação R$ 910.000,00 ( Novecentos e dez mil reais) . A descrição dos lotes é uma cópia fiel das informações fornecidas pelos cartórios, comitente ou outro órgão responsável pelo bem. O bem será vendido no estado em que se encontra conforme edital publicado. Reservamo-nos o direito de corrigir possíveis erros de digitação. Cumpre informar, que nos leilões Judiciais e de Falência, o procedimento do pós-arrematação, deve ser realizado pelo arrematante junto ao seu procurador/advogado, diretamente nos autos do processo, uma ve"
+      },
+      "newly_discovered_at": "2026-12-25T09:43:28-03:00"
     },
     {
       "id": "b1f1e0aee20d64f59b19",
@@ -5783,6 +5875,80 @@
         "raw_text": "Apartamento Apartamento - Cond. Res. Spazio Jovita 📍 Joinville, SC R$ 250.000,00"
       },
       "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+    },
+    {
+      "id": "34ebe0dccd56203aa856",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3767641-apartamento-do-condominio-edificio-ibiraquera-joinville"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 390000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3767641-apartamento-do-condominio-edificio-ibiraquera-joinville",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3767641/0.jpg?w=800",
+        "https://hasta.com.br/foto/3767641/0.jpg",
+        "https://hasta.com.br/foto/3767641/1.jpg"
+      ],
+      "first_seen_at": "2026-12-25T09:19:23-03:00",
+      "last_checked_at": "2026-12-25T09:43:28-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3767641-apartamento-do-condominio-edificio-ibiraquera-joinville",
+        "is_aggregator": true,
+        "raw_text": "Apartamento Apartamento do condomínio edifício ibiraquera 📍 Joinville, SC R$ 390.000,00"
+      },
+      "newly_discovered_at": "2026-12-25T09:43:28-03:00"
     },
     {
       "id": "3627993738ce47fa0723",
@@ -13526,6 +13692,82 @@
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
     {
+      "id": "540f31b0c0f5c2f61ff7",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3768403-casa-rio-do-sul-sc-35-635"
+      ],
+      "city": "Rio do Sul",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 423097.81,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3768403-casa-rio-do-sul-sc-35-635",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3768403/0.jpg?w=800",
+        "https://hasta.com.br/foto/3768403/0.jpg",
+        "https://hasta.com.br/foto/3768403/1.jpg",
+        "https://hasta.com.br/foto/3768403/2.jpg",
+        "https://hasta.com.br/foto/3768403/3.jpg"
+      ],
+      "first_seen_at": "2026-12-25T09:39:42-03:00",
+      "last_checked_at": "2026-12-25T09:43:28-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3768403-casa-rio-do-sul-sc-35-635",
+        "is_aggregator": true,
+        "raw_text": "Casa Casa rio do sul sc 35.635 📍 Rio do Sul, SC R$ 423.097,81"
+      },
+      "newly_discovered_at": "2026-12-25T09:43:28-03:00"
+    },
+    {
       "id": "634946a661cc12762b48",
       "source_ids": [
         "hasta"
@@ -15151,6 +15393,81 @@
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
     {
+      "id": "7d24bf6e300b93682b7b",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3746993-terreno-em-sao-francisco-do-sul-sc-praia-do-ervino"
+      ],
+      "city": "São Francisco do Sul",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 32000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3746993-terreno-em-sao-francisco-do-sul-sc-praia-do-ervino",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3746993/0.jpg?w=800",
+        "https://hasta.com.br/foto/3746993/0.jpg",
+        "https://hasta.com.br/foto/3746993/1.jpg",
+        "https://hasta.com.br/foto/3746993/2.jpg"
+      ],
+      "first_seen_at": "2026-12-25T09:40:24-03:00",
+      "last_checked_at": "2026-12-25T09:43:28-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3746993-terreno-em-sao-francisco-do-sul-sc-praia-do-ervino",
+        "is_aggregator": true,
+        "raw_text": "Terreno Terreno em São Francisco do Sul/SC — Praia do Ervino 📍 São Francisco do Sul, SC R$ 32.000,00"
+      },
+      "newly_discovered_at": "2026-12-25T09:43:28-03:00"
+    },
+    {
       "id": "9848d823a5a6ea92c4a5",
       "source_ids": [
         "freitas"
@@ -15499,8 +15816,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.2,
-      "finished_at": "2026-12-24T08:09:20-03:00"
+      "duration_seconds": 0.19,
+      "finished_at": "2026-12-25T08:17:48-03:00"
     },
     {
       "source_id": "caixa",
@@ -15520,19 +15837,19 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.2,
-      "finished_at": "2026-12-24T08:09:47-03:00"
+      "duration_seconds": 3.37,
+      "finished_at": "2026-12-25T08:17:52-03:00"
     },
     {
       "source_id": "mega_leiloes",
       "name": "Mega Leilões",
       "status": "partial",
       "pages_read": 2,
-      "listings_found": 1,
+      "listings_found": 4,
       "error": "A paginação repetiu a mesma página; a fonte não avançou para novos resultados.",
       "listings_by_city": {
-        "Joinville": 0,
-        "Balneário Camboriú": 1,
+        "Joinville": 2,
+        "Balneário Camboriú": 2,
         "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
@@ -15541,9 +15858,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 29.79,
-      "finished_at": "2026-12-24T08:24:20-03:00",
-      "last_success_at": "2026-12-24T08:24:20-03:00"
+      "duration_seconds": 39.4,
+      "finished_at": "2026-12-25T08:36:30-03:00",
+      "last_success_at": "2026-12-25T08:36:30-03:00"
     },
     {
       "source_id": "superbid",
@@ -15563,8 +15880,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.65,
-      "finished_at": "2026-12-24T08:24:20-03:00"
+      "duration_seconds": 1.56,
+      "finished_at": "2026-12-25T08:51:57-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -15584,8 +15901,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.24,
-      "finished_at": "2026-12-24T08:24:21-03:00"
+      "duration_seconds": 0.18,
+      "finished_at": "2026-12-25T08:51:58-03:00"
     },
     {
       "source_id": "duarte",
@@ -15605,9 +15922,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 18.16,
-      "finished_at": "2026-12-24T08:24:39-03:00",
-      "last_success_at": "2026-12-24T08:24:39-03:00"
+      "duration_seconds": 16.52,
+      "finished_at": "2026-12-25T08:53:04-03:00",
+      "last_success_at": "2026-12-25T08:53:04-03:00"
     },
     {
       "source_id": "zampieri",
@@ -15627,9 +15944,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.84,
-      "finished_at": "2026-12-24T08:24:45-03:00",
-      "last_success_at": "2026-12-24T08:24:45-03:00"
+      "duration_seconds": 5.48,
+      "finished_at": "2026-12-25T08:53:10-03:00",
+      "last_success_at": "2026-12-25T08:53:10-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -15649,9 +15966,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.51,
-      "finished_at": "2026-12-24T08:24:48-03:00",
-      "last_success_at": "2026-12-24T08:24:48-03:00"
+      "duration_seconds": 4.34,
+      "finished_at": "2026-12-25T08:53:14-03:00",
+      "last_success_at": "2026-12-25T08:53:14-03:00"
     },
     {
       "source_id": "freitas",
@@ -15671,9 +15988,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 2
       },
-      "duration_seconds": 15.83,
-      "finished_at": "2026-12-24T08:25:04-03:00",
-      "last_success_at": "2026-12-24T08:25:04-03:00"
+      "duration_seconds": 10.19,
+      "finished_at": "2026-12-25T09:09:14-03:00",
+      "last_success_at": "2026-12-25T09:09:14-03:00"
     },
     {
       "source_id": "comprei",
@@ -15693,8 +16010,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.25,
-      "finished_at": "2026-12-24T08:25:05-03:00"
+      "duration_seconds": 2.62,
+      "finished_at": "2026-12-25T09:09:17-03:00"
     },
     {
       "source_id": "sampaio",
@@ -15714,9 +16031,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.53,
-      "finished_at": "2026-12-24T08:25:11-03:00",
-      "last_success_at": "2026-12-24T08:25:11-03:00"
+      "duration_seconds": 5.39,
+      "finished_at": "2026-12-25T09:09:47-03:00",
+      "last_success_at": "2026-12-25T09:09:47-03:00"
     },
     {
       "source_id": "machado",
@@ -15736,30 +16053,30 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.19,
-      "finished_at": "2026-12-24T08:25:11-03:00"
+      "duration_seconds": 0.18,
+      "finished_at": "2026-12-25T09:09:48-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
       "status": "success",
       "pages_read": 13,
-      "listings_found": 134,
+      "listings_found": 136,
       "error": null,
       "listings_by_city": {
-        "Joinville": 71,
+        "Joinville": 72,
         "Balneário Camboriú": 25,
         "Itapema": 11,
         "Balneário Piçarras": 0,
         "Barra Velha": 4,
-        "Penha": 7,
+        "Penha": 6,
         "Navegantes": 1,
-        "Rio do Sul": 10,
-        "São Francisco do Sul": 5
+        "Rio do Sul": 11,
+        "São Francisco do Sul": 6
       },
-      "duration_seconds": 474.78,
-      "finished_at": "2026-12-24T08:33:06-03:00",
-      "last_success_at": "2026-12-24T08:33:06-03:00"
+      "duration_seconds": 482.87,
+      "finished_at": "2026-12-25T09:40:33-03:00",
+      "last_success_at": "2026-12-25T09:40:33-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -15779,9 +16096,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 34.67,
-      "finished_at": "2026-12-24T08:33:41-03:00",
-      "last_success_at": "2026-12-24T08:33:41-03:00"
+      "duration_seconds": 35.02,
+      "finished_at": "2026-12-25T09:41:09-03:00",
+      "last_success_at": "2026-12-25T09:41:09-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -15801,9 +16118,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.75,
-      "finished_at": "2026-12-24T08:33:58-03:00",
-      "last_success_at": "2026-12-24T08:33:58-03:00"
+      "duration_seconds": 16.42,
+      "finished_at": "2026-12-25T09:41:25-03:00",
+      "last_success_at": "2026-12-25T09:41:25-03:00"
     },
     {
       "source_id": "donizette",
@@ -15823,9 +16140,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 18.18,
-      "finished_at": "2026-12-24T08:34:16-03:00",
-      "last_success_at": "2026-12-24T08:34:16-03:00"
+      "duration_seconds": 18.64,
+      "finished_at": "2026-12-25T09:41:44-03:00",
+      "last_success_at": "2026-12-25T09:41:44-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -15846,7 +16163,7 @@
         "São Francisco do Sul": 0
       },
       "duration_seconds": 0.11,
-      "finished_at": "2026-12-24T08:34:16-03:00"
+      "finished_at": "2026-12-25T09:41:44-03:00"
     },
     {
       "source_id": "central_sul",
@@ -15866,9 +16183,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 13.69,
-      "finished_at": "2026-12-24T08:34:30-03:00",
-      "last_success_at": "2026-12-24T08:34:30-03:00"
+      "duration_seconds": 13.7,
+      "finished_at": "2026-12-25T09:41:58-03:00",
+      "last_success_at": "2026-12-25T09:41:58-03:00"
     },
     {
       "source_id": "daux",
@@ -15888,9 +16205,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.9,
-      "finished_at": "2026-12-24T08:34:46-03:00",
-      "last_success_at": "2026-12-24T08:34:46-03:00"
+      "duration_seconds": 15.76,
+      "finished_at": "2026-12-25T09:42:14-03:00",
+      "last_success_at": "2026-12-25T09:42:14-03:00"
     },
     {
       "source_id": "baldissera",
@@ -15911,8 +16228,8 @@
         "São Francisco do Sul": 0
       },
       "duration_seconds": 15.81,
-      "finished_at": "2026-12-24T08:35:02-03:00",
-      "last_success_at": "2026-12-24T08:35:02-03:00"
+      "finished_at": "2026-12-25T09:42:29-03:00",
+      "last_success_at": "2026-12-25T09:42:29-03:00"
     },
     {
       "source_id": "junkes",
@@ -15932,8 +16249,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.2,
-      "finished_at": "2026-12-24T08:35:02-03:00"
+      "duration_seconds": 0.17,
+      "finished_at": "2026-12-25T09:42:30-03:00"
     },
     {
       "source_id": "damiani",
@@ -15953,9 +16270,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.71,
-      "finished_at": "2026-12-24T08:35:14-03:00",
-      "last_success_at": "2026-12-24T08:35:14-03:00"
+      "duration_seconds": 11.7,
+      "finished_at": "2026-12-25T09:42:41-03:00",
+      "last_success_at": "2026-12-25T09:42:41-03:00"
     },
     {
       "source_id": "delucca",
@@ -15975,8 +16292,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.5,
-      "finished_at": "2026-12-24T08:35:15-03:00"
+      "duration_seconds": 2.01,
+      "finished_at": "2026-12-25T09:42:44-03:00"
     },
     {
       "source_id": "je",
@@ -15996,9 +16313,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 32.71,
-      "finished_at": "2026-12-24T08:35:48-03:00",
-      "last_success_at": "2026-12-24T08:35:48-03:00"
+      "duration_seconds": 33.24,
+      "finished_at": "2026-12-25T09:43:17-03:00",
+      "last_success_at": "2026-12-25T09:43:17-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -16018,8 +16335,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.17,
-      "finished_at": "2026-12-24T08:35:48-03:00"
+      "duration_seconds": 0.18,
+      "finished_at": "2026-12-25T09:43:17-03:00"
     },
     {
       "source_id": "capta",
@@ -16039,9 +16356,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.32,
-      "finished_at": "2026-12-24T08:35:59-03:00",
-      "last_success_at": "2026-12-24T08:35:59-03:00"
+      "duration_seconds": 10.39,
+      "finished_at": "2026-12-25T09:43:28-03:00",
+      "last_success_at": "2026-12-25T09:43:28-03:00"
     }
   ]
 }
