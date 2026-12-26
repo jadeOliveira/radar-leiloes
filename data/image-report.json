@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T09:43:41-03:00",
+  "checked_at": "2026-12-26T08:09:55-03:00",
   "total_listings": 185,
   "listings_with_images": 179,
   "recovered_ids": [],
@@ -12,7 +12,7 @@
     "f4e1c13a5ed19c4f3fc5"
   ],
   "errors": [],
-  "collection_total_listings": 238,
+  "collection_total_listings": 242,
   "recovery_candidates": [
     "c12b2778236e958bfd40",
     "ec0762dfdbebfdbed9b6",

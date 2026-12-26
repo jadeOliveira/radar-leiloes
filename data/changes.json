@@ -3179,6 +3179,71 @@
           "detected_at": "2026-12-25T09:43:28-03:00"
         }
       ]
+    },
+    {
+      "run_id": "562ba883-b64a-452f-a094-f8f83d34d281",
+      "detected_at": "2026-12-26T08:09:43-03:00",
+      "changes": [
+        {
+          "property_id": "7b9b4f1b6377091ae39b",
+          "city": "Joinville",
+          "source_ids": [
+            "damiani"
+          ],
+          "changes": [
+            {
+              "field": "auction_events",
+              "before": [
+                {
+                  "date": "2027-02-01",
+                  "time": null,
+                  "stage": "direct_sale",
+                  "minimum_bid_brl": 507500.0
+                }
+              ],
+              "after": [
+                {
+                  "date": "2027-02-01",
+                  "time": "14:00",
+                  "stage": "direct_sale",
+                  "minimum_bid_brl": 507500.0
+                }
+              ]
+            }
+          ],
+          "detected_at": "2026-12-26T08:09:43-03:00"
+        },
+        {
+          "property_id": "d153be82143030ce53d4",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "area_privative_m2",
+              "before": null,
+              "after": 44.15
+            }
+          ],
+          "detected_at": "2026-12-26T08:09:43-03:00"
+        },
+        {
+          "property_id": "dff52e1a5cffa71ca249",
+          "city": "Joinville",
+          "source_ids": [
+            "hasta"
+          ],
+          "changes": [
+            {
+              "field": "registry_number",
+              "before": null,
+              "after": "99.666"
+            }
+          ],
+          "detected_at": "2026-12-26T08:09:43-03:00"
+        }
+      ]
     }
   ]
 }

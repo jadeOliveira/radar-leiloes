@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:43:28-03:00",
+  "updated_at": "2026-12-26T08:09:43-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -8390,7 +8390,7 @@
       "auction_events": [
         {
           "date": "2027-02-01",
-          "time": null,
+          "time": "14:00",
           "stage": "direct_sale",
           "minimum_bid_brl": 507500.0
         }
@@ -8408,7 +8408,7 @@
         "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/damiani/69a8138795428a53e8c1253e/69a81410dbc5be229ce83584/casa_r_cerro_azul_jose_edison_da_silva-1772623200000.png"
       ],
       "first_seen_at": "2026-12-07T13:34:53-03:00",
-      "last_checked_at": "2026-12-07T13:34:53-03:00",
+      "last_checked_at": "2026-12-26T08:09:43-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown"
@@ -8422,7 +8422,7 @@
         "current_minimum_bid_brl": "unknown",
         "occupancy": "unknown",
         "registry_number": "unknown",
-        "auction_events": "unknown",
+        "auction_events": "declared",
         "source_listing_price_brl": "declared",
         "official_url": "verified",
         "address": "unknown",
@@ -8439,7 +8439,10 @@
         "source_id": "damiani",
         "captured_from": "https://www.damianileiloes.com.br/pregao/6af768fca6234255ead9c530/6af768fca6234255ead9c535",
         "is_aggregator": false,
-        "raw_text": "Casa de Alvenaria em Joinville- R. Cerro Azul JOINVILLE - SC R$ 507.500,00 01/02/2027 ABERTO VENDA DIRETA home arrow_back Damiani Leilões Rogério Damiani Leiloeiro Oficial Matr. AARC 042 search account_circle more_vert ABERTO Oferta Data Valor Licitante Lote: ( 01 ) visibility VISITAS: 6028 CASA DE ALVENARIA EM JOINVILLE- R. CERRO AZUL Valor: R$ 507.500,00 Escolha sua oferta: R$ 507.500,00 R$ 517.500,00 R$ 532.500,00 keyboard_arrow_up keyboard_arrow_down CONFIRMA Programar oferta: R$ 522.500,00 keyboard_arrow_up keyboard_arrow_down PROGRAMAR Vai para lote no pregão first_page keyboard_arrow_left keyboard_arrow_right last_page 1/1 01 Aberto Casa de Alvenaria em Joinville- R. Cerro Azul Início: 27/05 14:00 Encerra a partir: 01/02 14:00 Valor avaliação: R$ 580.000,00 attach_file Edital attach_file attach_file attach_file attach_file attach_file Descrição do bem Favoritos star 01.1) 01 (um) terreno urbano, matriculado sob o n.º 8.175 no Cartório do 2º Ofício do Registro de Imóveis da Comarca de Joinville /SC, situado na rua Cerro Azul, n.º 389, bairro Nova Brasília, em Joinville /SC, com área de 486 m² (quatrocentos e oitenta e seis metros quadrados), apresentado as seguintes medidas e confrontações: fazendo frente, com 12 metros, para a rua Cerro Azul, tendo de fundos em cada lado 40,50 metros, confrontando-se de um lado com terras de Heinz Paulo e de outro lado com as terras de Norival Luiz Betinelli, fazendo o travessão dos fundos, com 12 metros, com terras de Heinz Paulo. Sobre o referido imóvel está edificada uma casa de alvenaria de n.º 389, com aproximadamente 250 m², possuindo uma edícula/garagem nos fundos, casa térrea acrescida de laje e em ótimo estado de conservação. Ônus: penhora gravada nos autos n.º 0902539-97.2013.8.24.0038, do 1º Juízo da Vara de Execução Fiscal Estadual /SC e penhora gravada nos autos n.º 5013382-92.2016.4.04.7201 e 5013382-92.2016.4.04.7201, da 5ª Vara Federal de Joinville /SC. Usufrutuários: José Maria da Silva Moraes e Maria Cely Borges de Moraes. Coproprietários: Maria Bernadete Pereira Moraes e Morgana Aparecida de Moraes. Avaliação: R$ 580.000,00 (quinhentos e oitenta mil reais), em 06/06/2025. Parcelamento: na forma do art. 895 do CPC, conforme determina o Parecer PGF/DICON 04/2009, ressaltando que o indexador de correção monetária das parcelas deverá ser a taxa SELIC, considerando-se como data inicial de cada parcela aquela da arrematação (evento 53). Observação: em atenção à norma contida no art. 843, §2º, do CPC, o lance mínimo em segundo leilão será de R$ 507.500,00 (quinhentos e sete mil reais e quinhentos reais). Pagamento O Pagamento deverá ser realizado pelo arrematante no prazo de 48 horas para o caso de arrematação pelo meio eletrônico (conforme artigo 892 do novo Código de Processo Civil), cabendo ao arrematante, ainda, o pagamento da comissão do Leiloeiro (à vista) e demais despesas de arrematação. Dados do leilão Disponibilidade: Aberto Venda direta: 01/02/2027 14:00 Local: Datas dos Leilões 1º L"
+        "raw_text": "Casa de Alvenaria em Joinville- R. Cerro Azul JOINVILLE - SC R$ 507.500,00 01/02/2027 ABERTO VENDA DIRETA home arrow_back Damiani Leilões Rogério Damiani Leiloeiro Oficial Matr. AARC 042 search account_circle more_vert ABERTO Oferta Data Valor Licitante Lote: ( 01 ) visibility VISITAS: 8349 CASA DE ALVENARIA EM JOINVILLE- R. CERRO AZUL Valor: R$ 507.500,00 Escolha sua oferta: R$ 507.500,00 R$ 517.500,00 R$ 532.500,00 keyboard_arrow_up keyboard_arrow_down CONFIRMA Programar oferta: R$ 522.500,00 keyboard_arrow_up keyboard_arrow_down PROGRAMAR Vai para lote no pregão first_page keyboard_arrow_left keyboard_arrow_right last_page 1/1 01 Aberto Casa de Alvenaria em Joinville- R. Cerro Azul Início: 27/05 14:00 Encerra a partir: 01/02 14:00 Valor avaliação: R$ 580.000,00 attach_file Edital attach_file attach_file attach_file attach_file attach_file Descrição do bem Favoritos star 01.1) 01 (um) terreno urbano, matriculado sob o n.º 8.175 no Cartório do 2º Ofício do Registro de Imóveis da Comarca de Joinville /SC, situado na rua Cerro Azul, n.º 389, bairro Nova Brasília, em Joinville /SC, com área de 486 m² (quatrocentos e oitenta e seis metros quadrados), apresentado as seguintes medidas e confrontações: fazendo frente, com 12 metros, para a rua Cerro Azul, tendo de fundos em cada lado 40,50 metros, confrontando-se de um lado com terras de Heinz Paulo e de outro lado com as terras de Norival Luiz Betinelli, fazendo o travessão dos fundos, com 12 metros, com terras de Heinz Paulo. Sobre o referido imóvel está edificada uma casa de alvenaria de n.º 389, com aproximadamente 250 m², possuindo uma edícula/garagem nos fundos, casa térrea acrescida de laje e em ótimo estado de conservação. Ônus: penhora gravada nos autos n.º 0902539-97.2013.8.24.0038, do 1º Juízo da Vara de Execução Fiscal Estadual /SC e penhora gravada nos autos n.º 5013382-92.2016.4.04.7201 e 5013382-92.2016.4.04.7201, da 5ª Vara Federal de Joinville /SC. Usufrutuários: José Maria da Silva Moraes e Maria Cely Borges de Moraes. Coproprietários: Maria Bernadete Pereira Moraes e Morgana Aparecida de Moraes. Avaliação: R$ 580.000,00 (quinhentos e oitenta mil reais), em 06/06/2025. Parcelamento: na forma do art. 895 do CPC, conforme determina o Parecer PGF/DICON 04/2009, ressaltando que o indexador de correção monetária das parcelas deverá ser a taxa SELIC, considerando-se como data inicial de cada parcela aquela da arrematação (evento 53). Observação: em atenção à norma contida no art. 843, §2º, do CPC, o lance mínimo em segundo leilão será de R$ 507.500,00 (quinhentos e sete mil reais e quinhentos reais). Pagamento O Pagamento deverá ser realizado pelo arrematante no prazo de 48 horas para o caso de arrematação pelo meio eletrônico (conforme artigo 892 do novo Código de Processo Civil), cabendo ao arrematante, ainda, o pagamento da comissão do Leiloeiro (à vista) e demais despesas de arrematação. Dados do leilão Disponibilidade: Aberto Venda direta: 01/02/2027 14:00 Local: Datas dos Leilões 1º L",
+        "source_listing_urls": [
+          "https://www.damianileiloes.com.br/pregao/6af768fca6234255ead9c530/6af768fca6234255ead9c535"
+        ]
       },
       "newly_discovered_at": "2026-12-07T13:36:44-03:00"
     },
@@ -10930,7 +10933,7 @@
       "neighborhood": null,
       "address": null,
       "property_type": "Apartamento",
-      "area_privative_m2": null,
+      "area_privative_m2": 44.15,
       "area_built_m2": null,
       "area_total_m2": null,
       "registry_number": null,
@@ -10962,7 +10965,7 @@
         "https://hasta.com.br/foto/3060567/2.jpg"
       ],
       "first_seen_at": "2026-12-04T08:13:07-03:00",
-      "last_checked_at": "2026-12-04T08:22:54-03:00",
+      "last_checked_at": "2026-12-26T08:09:43-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown",
@@ -10985,7 +10988,7 @@
         "seller": "unknown",
         "modality": "unknown",
         "payment_conditions": "unknown",
-        "area_privative_m2": "unknown",
+        "area_privative_m2": "declared",
         "area_built_m2": "unknown",
         "area_total_m2": "unknown",
         "discount_on_appraisal_percent": "unknown",
@@ -10999,7 +11002,10 @@
         "source_id": "hasta",
         "captured_from": "https://hasta.com.br/imovel/3060567-apartamento-residencial-com-area-privativa-de-44-15-m2-e-area-total-construida",
         "is_aggregator": true,
-        "raw_text": "Apartamento APARTAMENTO RESIDENCIAL, COM ÁREA PRIVATIVA DE 44,15 M² E ÁREA TOTAL CONSTRUÍDA DE 49,75 M², LOCALIZADO EM JOINVILLE – SC 📍 Joinville, SC R$ 100.000,00"
+        "raw_text": "Apartamento APARTAMENTO RESIDENCIAL, COM ÁREA PRIVATIVA DE 44,15 M² E ÁREA TOTAL CONSTRUÍDA DE 49,75 M², LOCALIZADO EM JOINVILLE – SC 📍 Joinville, SC R$ 100.000,00",
+        "source_listing_urls": [
+          "https://hasta.com.br/imovel/3060567-apartamento-residencial-com-area-privativa-de-44-15-m2-e-area-total-construida"
+        ]
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
@@ -11592,7 +11598,7 @@
       "area_privative_m2": null,
       "area_built_m2": null,
       "area_total_m2": null,
-      "registry_number": null,
+      "registry_number": "99.666",
       "registry_office": null,
       "auction_lot": null,
       "auctioneer": null,
@@ -11616,7 +11622,7 @@
       "document_urls": [],
       "image_urls": [],
       "first_seen_at": "2026-12-04T08:12:12-03:00",
-      "last_checked_at": "2026-12-04T08:22:54-03:00",
+      "last_checked_at": "2026-12-26T08:09:43-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown",
@@ -11630,7 +11636,7 @@
         "second_minimum_bid_brl": "unknown",
         "current_minimum_bid_brl": "unknown",
         "occupancy": "unknown",
-        "registry_number": "unknown",
+        "registry_number": "declared",
         "auction_events": "unknown",
         "source_listing_price_brl": "declared",
         "official_url": "unknown",
@@ -11653,7 +11659,10 @@
         "source_id": "hasta",
         "captured_from": "https://hasta.com.br/imovel/2459224-terreno-joinville-joinville-sc",
         "is_aggregator": true,
-        "raw_text": "🏠 Terreno 2ª Vara Federal de Joinville - Lote 001 (ID 3061) 📍 Joinville, SC R$ 1.416.492,00"
+        "raw_text": "🏠 Terreno 1) matrícula 99.666: um terreno urbano, situado nesta cidade, fundos da Rua Dona Francisca; fazendo frente com 16,00m para a Rua 01; tendo de fundos de um lado 📍 Joinville, SC R$ 1.416.492,00",
+        "source_listing_urls": [
+          "https://hasta.com.br/imovel/2459224-terreno-joinville-joinville-sc"
+        ]
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
     },
@@ -15817,7 +15826,7 @@
         "São Francisco do Sul": 0
       },
       "duration_seconds": 0.19,
-      "finished_at": "2026-12-25T08:17:48-03:00"
+      "finished_at": "2026-12-26T07:57:13-03:00"
     },
     {
       "source_id": "caixa",
@@ -15837,8 +15846,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.37,
-      "finished_at": "2026-12-25T08:17:52-03:00"
+      "duration_seconds": 2.59,
+      "finished_at": "2026-12-26T07:57:15-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -15858,9 +15867,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 39.4,
-      "finished_at": "2026-12-25T08:36:30-03:00",
-      "last_success_at": "2026-12-25T08:36:30-03:00"
+      "duration_seconds": 32.93,
+      "finished_at": "2026-12-26T07:57:48-03:00",
+      "last_success_at": "2026-12-26T07:57:48-03:00"
     },
     {
       "source_id": "superbid",
@@ -15880,8 +15889,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.56,
-      "finished_at": "2026-12-25T08:51:57-03:00"
+      "duration_seconds": 0.15,
+      "finished_at": "2026-12-26T07:57:48-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -15902,7 +15911,7 @@
         "São Francisco do Sul": 0
       },
       "duration_seconds": 0.18,
-      "finished_at": "2026-12-25T08:51:58-03:00"
+      "finished_at": "2026-12-26T07:57:49-03:00"
     },
     {
       "source_id": "duarte",
@@ -15922,9 +15931,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.52,
-      "finished_at": "2026-12-25T08:53:04-03:00",
-      "last_success_at": "2026-12-25T08:53:04-03:00"
+      "duration_seconds": 10.29,
+      "finished_at": "2026-12-26T07:57:59-03:00",
+      "last_success_at": "2026-12-26T07:57:59-03:00"
     },
     {
       "source_id": "zampieri",
@@ -15945,8 +15954,8 @@
         "São Francisco do Sul": 0
       },
       "duration_seconds": 5.48,
-      "finished_at": "2026-12-25T08:53:10-03:00",
-      "last_success_at": "2026-12-25T08:53:10-03:00"
+      "finished_at": "2026-12-26T07:58:04-03:00",
+      "last_success_at": "2026-12-26T07:58:04-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -15966,9 +15975,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 4.34,
-      "finished_at": "2026-12-25T08:53:14-03:00",
-      "last_success_at": "2026-12-25T08:53:14-03:00"
+      "duration_seconds": 2.45,
+      "finished_at": "2026-12-26T07:58:07-03:00",
+      "last_success_at": "2026-12-26T07:58:07-03:00"
     },
     {
       "source_id": "freitas",
@@ -15988,9 +15997,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 2
       },
-      "duration_seconds": 10.19,
-      "finished_at": "2026-12-25T09:09:14-03:00",
-      "last_success_at": "2026-12-25T09:09:14-03:00"
+      "duration_seconds": 9.18,
+      "finished_at": "2026-12-26T07:58:16-03:00",
+      "last_success_at": "2026-12-26T07:58:16-03:00"
     },
     {
       "source_id": "comprei",
@@ -16010,8 +16019,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.62,
-      "finished_at": "2026-12-25T09:09:17-03:00"
+      "duration_seconds": 1.33,
+      "finished_at": "2026-12-26T07:58:18-03:00"
     },
     {
       "source_id": "sampaio",
@@ -16031,9 +16040,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.39,
-      "finished_at": "2026-12-25T09:09:47-03:00",
-      "last_success_at": "2026-12-25T09:09:47-03:00"
+      "duration_seconds": 5.27,
+      "finished_at": "2026-12-26T07:58:23-03:00",
+      "last_success_at": "2026-12-26T07:58:23-03:00"
     },
     {
       "source_id": "machado",
@@ -16053,30 +16062,30 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.18,
-      "finished_at": "2026-12-25T09:09:48-03:00"
+      "duration_seconds": 0.17,
+      "finished_at": "2026-12-26T07:58:23-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
       "status": "success",
       "pages_read": 13,
-      "listings_found": 136,
+      "listings_found": 139,
       "error": null,
       "listings_by_city": {
-        "Joinville": 72,
-        "Balneário Camboriú": 25,
-        "Itapema": 11,
+        "Joinville": 75,
+        "Balneário Camboriú": 26,
+        "Itapema": 10,
         "Balneário Piçarras": 0,
-        "Barra Velha": 4,
+        "Barra Velha": 5,
         "Penha": 6,
         "Navegantes": 1,
         "Rio do Sul": 11,
-        "São Francisco do Sul": 6
+        "São Francisco do Sul": 5
       },
-      "duration_seconds": 482.87,
-      "finished_at": "2026-12-25T09:40:33-03:00",
-      "last_success_at": "2026-12-25T09:40:33-03:00"
+      "duration_seconds": 509.95,
+      "finished_at": "2026-12-26T08:06:53-03:00",
+      "last_success_at": "2026-12-26T08:06:53-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -16096,9 +16105,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 35.02,
-      "finished_at": "2026-12-25T09:41:09-03:00",
-      "last_success_at": "2026-12-25T09:41:09-03:00"
+      "duration_seconds": 37.43,
+      "finished_at": "2026-12-26T08:07:31-03:00",
+      "last_success_at": "2026-12-26T08:07:31-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -16118,9 +16127,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.42,
-      "finished_at": "2026-12-25T09:41:25-03:00",
-      "last_success_at": "2026-12-25T09:41:25-03:00"
+      "duration_seconds": 15.06,
+      "finished_at": "2026-12-26T08:07:46-03:00",
+      "last_success_at": "2026-12-26T08:07:46-03:00"
     },
     {
       "source_id": "donizette",
@@ -16140,9 +16149,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 18.64,
-      "finished_at": "2026-12-25T09:41:44-03:00",
-      "last_success_at": "2026-12-25T09:41:44-03:00"
+      "duration_seconds": 16.26,
+      "finished_at": "2026-12-26T08:08:02-03:00",
+      "last_success_at": "2026-12-26T08:08:02-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -16163,7 +16172,7 @@
         "São Francisco do Sul": 0
       },
       "duration_seconds": 0.11,
-      "finished_at": "2026-12-25T09:41:44-03:00"
+      "finished_at": "2026-12-26T08:08:02-03:00"
     },
     {
       "source_id": "central_sul",
@@ -16183,9 +16192,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 13.7,
-      "finished_at": "2026-12-25T09:41:58-03:00",
-      "last_success_at": "2026-12-25T09:41:58-03:00"
+      "duration_seconds": 12.92,
+      "finished_at": "2026-12-26T08:08:15-03:00",
+      "last_success_at": "2026-12-26T08:08:15-03:00"
     },
     {
       "source_id": "daux",
@@ -16205,9 +16214,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.76,
-      "finished_at": "2026-12-25T09:42:14-03:00",
-      "last_success_at": "2026-12-25T09:42:14-03:00"
+      "duration_seconds": 17.82,
+      "finished_at": "2026-12-26T08:08:33-03:00",
+      "last_success_at": "2026-12-26T08:08:33-03:00"
     },
     {
       "source_id": "baldissera",
@@ -16227,9 +16236,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.81,
-      "finished_at": "2026-12-25T09:42:29-03:00",
-      "last_success_at": "2026-12-25T09:42:29-03:00"
+      "duration_seconds": 15.52,
+      "finished_at": "2026-12-26T08:08:49-03:00",
+      "last_success_at": "2026-12-26T08:08:49-03:00"
     },
     {
       "source_id": "junkes",
@@ -16249,8 +16258,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.17,
-      "finished_at": "2026-12-25T09:42:30-03:00"
+      "duration_seconds": 0.19,
+      "finished_at": "2026-12-26T08:08:49-03:00"
     },
     {
       "source_id": "damiani",
@@ -16270,9 +16279,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.7,
-      "finished_at": "2026-12-25T09:42:41-03:00",
-      "last_success_at": "2026-12-25T09:42:41-03:00"
+      "duration_seconds": 11.45,
+      "finished_at": "2026-12-26T08:09:00-03:00",
+      "last_success_at": "2026-12-26T08:09:00-03:00"
     },
     {
       "source_id": "delucca",
@@ -16292,8 +16301,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.01,
-      "finished_at": "2026-12-25T09:42:44-03:00"
+      "duration_seconds": 1.62,
+      "finished_at": "2026-12-26T08:09:02-03:00"
     },
     {
       "source_id": "je",
@@ -16313,9 +16322,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 33.24,
-      "finished_at": "2026-12-25T09:43:17-03:00",
-      "last_success_at": "2026-12-25T09:43:17-03:00"
+      "duration_seconds": 32.03,
+      "finished_at": "2026-12-26T08:09:34-03:00",
+      "last_success_at": "2026-12-26T08:09:34-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -16335,8 +16344,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.18,
-      "finished_at": "2026-12-25T09:43:17-03:00"
+      "duration_seconds": 0.17,
+      "finished_at": "2026-12-26T08:09:34-03:00"
     },
     {
       "source_id": "capta",
@@ -16356,9 +16365,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.39,
-      "finished_at": "2026-12-25T09:43:28-03:00",
-      "last_success_at": "2026-12-25T09:43:28-03:00"
+      "duration_seconds": 8.53,
+      "finished_at": "2026-12-26T08:09:43-03:00",
+      "last_success_at": "2026-12-26T08:09:43-03:00"
     }
   ]
 }
