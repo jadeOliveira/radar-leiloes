@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T08:09:55-03:00",
+  "checked_at": "2026-12-27T08:04:51-03:00",
   "total_listings": 185,
   "listings_with_images": 179,
   "recovered_ids": [],
@@ -11,11 +11,30 @@
     "ec0762dfdbebfdbed9b6",
     "f4e1c13a5ed19c4f3fc5"
   ],
-  "errors": [],
-  "collection_total_listings": 242,
+  "errors": [
+    {
+      "id": "c12b2778236e958bfd40",
+      "source_url": "https://hasta.com.br/imovel/2027070-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
+      "error": "Fonte limitada (HTTP 429); acesso não contornado."
+    },
+    {
+      "id": "dff52e1a5cffa71ca249",
+      "source_url": "https://hasta.com.br/imovel/2459224-terreno-joinville-joinville-sc",
+      "error": "Fonte bloqueada nesta execução; sem novas tentativas."
+    },
+    {
+      "id": "ec0762dfdbebfdbed9b6",
+      "source_url": "https://hasta.com.br/imovel/2027072-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
+      "error": "Fonte bloqueada nesta execução; sem novas tentativas."
+    },
+    {
+      "id": "f4e1c13a5ed19c4f3fc5",
+      "source_url": "https://hasta.com.br/imovel/1109607-terreno-joinville-sc",
+      "error": "Fonte bloqueada nesta execução; sem novas tentativas."
+    }
+  ],
+  "collection_total_listings": 194,
   "recovery_candidates": [
-    "c12b2778236e958bfd40",
-    "ec0762dfdbebfdbed9b6",
     "5d221589d1966d793db1"
   ],
   "validation_note": "Recuperações e galerias divergentes sem confirmação adicional de identidade isoladas; fotos anteriores preservadas. Contagens da base final validada."

@@ -3064,6 +3064,195 @@
         }
       ],
       "detected_at": "2026-12-26T08:09:43-03:00"
+    },
+    {
+      "property_id": "76872ff95863dd2e0332",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta",
+        "mega_leiloes"
+      ],
+      "changes": [
+        {
+          "field": "source_ids",
+          "before": [
+            "hasta"
+          ],
+          "after": [
+            "hasta",
+            "mega_leiloes"
+          ]
+        },
+        {
+          "field": "source_listing_ids",
+          "before": [
+            "3274251"
+          ],
+          "after": [
+            "3274251",
+            "X132856"
+          ]
+        },
+        {
+          "field": "source_listing_urls",
+          "before": [
+            "https://hasta.com.br/imovel/3274251-joinville-sc-rua-leopoldo-fischer-266-apartamento-no-203-do-bloco-a-matricula"
+          ],
+          "after": [
+            "https://hasta.com.br/imovel/3274251-joinville-sc-rua-leopoldo-fischer-266-apartamento-no-203-do-bloco-a-matricula",
+            "https://www.megaleiloes.com.br/imoveis/outros/sc/joinville/apartamento-padrao-1-vagas-de-garagem-x132856?utm_source=megaleiloes&utm_medium=link&utm_campaign=apartamento-padrao-1-vagas-de-garagem-x132856&utm_term=X132856&utm_content=link"
+          ]
+        },
+        {
+          "field": "official_url",
+          "before": null,
+          "after": "https://www.megaleiloes.com.br/imoveis/outros/sc/joinville/apartamento-padrao-1-vagas-de-garagem-x132856?utm_source=megaleiloes&utm_medium=link&utm_campaign=apartamento-padrao-1-vagas-de-garagem-x132856&utm_term=X132856&utm_content=link"
+        },
+        {
+          "field": "source_listing_url",
+          "before": "https://hasta.com.br/imovel/3274251-joinville-sc-rua-leopoldo-fischer-266-apartamento-no-203-do-bloco-a-matricula",
+          "after": "https://www.megaleiloes.com.br/imoveis/outros/sc/joinville/apartamento-padrao-1-vagas-de-garagem-x132856?utm_source=megaleiloes&utm_medium=link&utm_campaign=apartamento-padrao-1-vagas-de-garagem-x132856&utm_term=X132856&utm_content=link"
+        },
+        {
+          "field": "validation_status",
+          "before": "nao_verificado",
+          "after": "verified"
+        },
+        {
+          "field": "address",
+          "before": null,
+          "after": "RUA LEOPOLDO FISCHER, 266, Apartamento nº 203 do Bloco A, Vaga de Garagem nº 05 - Edifício Jardim Luxemburgo, ATIRADORES, Joinville, SC"
+        },
+        {
+          "field": "neighborhood",
+          "before": null,
+          "after": "ATIRADORES"
+        },
+        {
+          "field": "registry_number",
+          "before": null,
+          "after": "16.150 / 16.151"
+        },
+        {
+          "field": "registry_office",
+          "before": null,
+          "after": "2º CRI DE JOINVILLE"
+        },
+        {
+          "field": "auction_lot",
+          "before": null,
+          "after": "76"
+        },
+        {
+          "field": "auctioneer",
+          "before": null,
+          "after": "Fernando José Cerello G. Pereira"
+        },
+        {
+          "field": "seller",
+          "before": null,
+          "after": "BANCO SANTANDER S.A."
+        },
+        {
+          "field": "modality",
+          "before": null,
+          "after": "extrajudicial"
+        },
+        {
+          "field": "area_privative_m2",
+          "before": null,
+          "after": 133.65
+        },
+        {
+          "field": "area_built_m2",
+          "before": null,
+          "after": 133.65
+        },
+        {
+          "field": "appraisal_value_brl",
+          "before": null,
+          "after": 890000.0
+        },
+        {
+          "field": "current_minimum_bid_brl",
+          "before": null,
+          "after": 720900.0
+        },
+        {
+          "field": "discount_on_appraisal_percent",
+          "before": null,
+          "after": 19.0
+        },
+        {
+          "field": "occupancy",
+          "before": null,
+          "after": "desocupado"
+        },
+        {
+          "field": "status",
+          "before": "unknown",
+          "after": "active"
+        },
+        {
+          "field": "auction_events",
+          "before": [],
+          "after": [
+            {
+              "date": "2027-01-12",
+              "time": "11:15",
+              "stage": "unknown",
+              "minimum_bid_brl": 720900.0
+            }
+          ]
+        },
+        {
+          "field": "edital_url",
+          "before": null,
+          "after": "https://cdn1.megaleiloes.com.br/auctions/35453/megaleiloes_edital__261224-010312.pdf"
+        },
+        {
+          "field": "document_urls",
+          "before": [],
+          "after": [
+            "https://cdn1.megaleiloes.com.br/auctions/35453/megaleiloes_edital__261224-010312.pdf",
+            "https://cdn1.megaleiloes.com.br/batches/132856/megaleiloes_matricula_X132856.pdf"
+          ]
+        },
+        {
+          "field": "risk_flags",
+          "before": [
+            "occupancy_unknown",
+            "aggregator_listing_unverified"
+          ],
+          "after": []
+        },
+        {
+          "field": "payment_conditions",
+          "before": null,
+          "after": "VENDA CONDICIONAL (valor de venda sob aprovação do vendedor)."
+        }
+      ],
+      "detected_at": "2026-12-27T08:06:08-03:00"
+    },
+    {
+      "property_id": "d3344a31675898a6feaf",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "area_total_m2",
+          "before": null,
+          "after": 1101.67
+        },
+        {
+          "field": "area_built_m2",
+          "before": null,
+          "after": 701.0
+        }
+      ],
+      "detected_at": "2026-12-27T08:04:07-03:00"
     }
   ]
 }

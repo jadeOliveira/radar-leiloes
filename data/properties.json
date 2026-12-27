@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:09:43-03:00",
+  "updated_at": "2026-12-27T08:06:08-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -7944,73 +7944,106 @@
     {
       "id": "76872ff95863dd2e0332",
       "source_ids": [
-        "hasta"
+        "hasta",
+        "mega_leiloes"
       ],
       "source_listing_ids": [
-        "3274251"
+        "3274251",
+        "X132856"
       ],
       "source_listing_urls": [
-        "https://hasta.com.br/imovel/3274251-joinville-sc-rua-leopoldo-fischer-266-apartamento-no-203-do-bloco-a-matricula"
+        "https://hasta.com.br/imovel/3274251-joinville-sc-rua-leopoldo-fischer-266-apartamento-no-203-do-bloco-a-matricula",
+        "https://www.megaleiloes.com.br/imoveis/outros/sc/joinville/apartamento-padrao-1-vagas-de-garagem-x132856?utm_source=megaleiloes&utm_medium=link&utm_campaign=apartamento-padrao-1-vagas-de-garagem-x132856&utm_term=X132856&utm_content=link"
       ],
       "city": "Joinville",
       "state": "SC",
-      "neighborhood": null,
-      "address": null,
+      "neighborhood": "ATIRADORES",
+      "address": "RUA LEOPOLDO FISCHER, 266, Apartamento nº 203 do Bloco A, Vaga de Garagem nº 05 - Edifício Jardim Luxemburgo, ATIRADORES, Joinville, SC",
       "property_type": "Apartamento",
-      "area_privative_m2": null,
-      "area_built_m2": null,
+      "area_privative_m2": 133.65,
+      "area_built_m2": 133.65,
       "area_total_m2": null,
-      "registry_number": null,
-      "registry_office": null,
-      "auction_lot": null,
-      "auctioneer": null,
-      "seller": null,
-      "modality": null,
-      "appraisal_value_brl": null,
+      "registry_number": "16.150 / 16.151",
+      "registry_office": "2º CRI DE JOINVILLE",
+      "auction_lot": "76",
+      "auctioneer": "Fernando José Cerello G. Pereira",
+      "seller": "BANCO SANTANDER S.A.",
+      "modality": "extrajudicial",
+      "appraisal_value_brl": 890000.0,
       "first_minimum_bid_brl": null,
       "second_minimum_bid_brl": null,
-      "current_minimum_bid_brl": null,
+      "current_minimum_bid_brl": 720900.0,
       "source_listing_price_brl": 720900.0,
-      "discount_on_appraisal_percent": null,
-      "auction_events": [],
+      "discount_on_appraisal_percent": 19.0,
+      "auction_events": [
+        {
+          "date": "2027-01-12",
+          "time": "11:15",
+          "stage": "unknown",
+          "minimum_bid_brl": 720900.0
+        }
+      ],
       "commission_percent": null,
-      "payment_conditions": null,
-      "occupancy": null,
-      "status": "unknown",
-      "official_url": null,
-      "source_listing_url": "https://hasta.com.br/imovel/3274251-joinville-sc-rua-leopoldo-fischer-266-apartamento-no-203-do-bloco-a-matricula",
-      "validation_status": "nao_verificado",
-      "edital_url": null,
-      "document_urls": [],
+      "payment_conditions": "VENDA CONDICIONAL (valor de venda sob aprovação do vendedor).",
+      "occupancy": "desocupado",
+      "status": "active",
+      "official_url": "https://www.megaleiloes.com.br/imoveis/outros/sc/joinville/apartamento-padrao-1-vagas-de-garagem-x132856?utm_source=megaleiloes&utm_medium=link&utm_campaign=apartamento-padrao-1-vagas-de-garagem-x132856&utm_term=X132856&utm_content=link",
+      "source_listing_url": "https://www.megaleiloes.com.br/imoveis/outros/sc/joinville/apartamento-padrao-1-vagas-de-garagem-x132856?utm_source=megaleiloes&utm_medium=link&utm_campaign=apartamento-padrao-1-vagas-de-garagem-x132856&utm_term=X132856&utm_content=link",
+      "validation_status": "verified",
+      "edital_url": "https://cdn1.megaleiloes.com.br/auctions/35453/megaleiloes_edital__261224-010312.pdf",
+      "document_urls": [
+        "https://cdn1.megaleiloes.com.br/auctions/35453/megaleiloes_edital__261224-010312.pdf",
+        "https://cdn1.megaleiloes.com.br/batches/132856/megaleiloes_matricula_X132856.pdf"
+      ],
       "image_urls": [
         "https://ged.pestanaleiloes.com.br/ged/21524199.jpg"
       ],
       "first_seen_at": "2026-12-07T08:05:16-03:00",
-      "last_checked_at": "2026-12-07T08:05:16-03:00",
+      "last_checked_at": "2026-12-27T08:06:08-03:00",
       "classification": "B",
-      "risk_flags": [
-        "occupancy_unknown",
-        "aggregator_listing_unverified"
-      ],
+      "risk_flags": [],
       "field_verification": {
         "city": "declared",
         "property_type": "declared",
-        "appraisal_value_brl": "unknown",
+        "appraisal_value_brl": "declared",
         "first_minimum_bid_brl": "unknown",
         "second_minimum_bid_brl": "unknown",
-        "current_minimum_bid_brl": "unknown",
-        "occupancy": "unknown",
-        "registry_number": "unknown",
-        "auction_events": "unknown",
+        "current_minimum_bid_brl": "declared",
+        "occupancy": "declared",
+        "registry_number": "declared",
+        "auction_events": "declared",
         "source_listing_price_brl": "declared",
-        "official_url": "unverified",
-        "auctioneer": "unverified"
+        "official_url": "verified",
+        "auctioneer": "declared",
+        "source_ids": "declared",
+        "source_listing_ids": "declared",
+        "source_listing_urls": "declared",
+        "source_listing_url": "declared",
+        "validation_status": "declared",
+        "address": "declared",
+        "neighborhood": "declared",
+        "registry_office": "declared",
+        "auction_lot": "declared",
+        "seller": "declared",
+        "modality": "declared",
+        "area_privative_m2": "declared",
+        "area_built_m2": "declared",
+        "discount_on_appraisal_percent": "declared",
+        "status": "declared",
+        "edital_url": "verified",
+        "document_urls": "declared",
+        "risk_flags": "declared",
+        "payment_conditions": "declared"
       },
       "provenance": {
-        "source_id": "hasta",
-        "captured_from": "https://hasta.com.br/imovel/3274251-joinville-sc-rua-leopoldo-fischer-266-apartamento-no-203-do-bloco-a-matricula",
-        "is_aggregator": true,
-        "raw_text": "Apartamento Joinville sc rua leopoldo fischer 266 apartamento nº 203 do bloco a, matrícula:16.150 / 16.151 📍 Joinville, SC R$ 720.900,00"
+        "source_id": "mega_leiloes",
+        "captured_from": "https://www.megaleiloes.com.br/imoveis/outros/sc/joinville/apartamento-padrao-1-vagas-de-garagem-x132856?utm_source=megaleiloes&utm_medium=link&utm_campaign=apartamento-padrao-1-vagas-de-garagem-x132856&utm_term=X132856&utm_content=link",
+        "is_aggregator": false,
+        "raw_text": "IR\nExplore por\nCategorias \nPesquisa\nAvançada \n FAQ\nEntrar\nou Criar conta\nValor inicial\nR$ 720.900,00\nExtrajudicial\nLeilão\nML35453\nCódigo Lote\nX132856\nNúmero Lote\nLOTE 76\nVisitas\n1.338\nHabilitados\n9\nLances\n0\nMega Leilões Imóveis Outros Santa Catarina Joinville\nApartamento, Padrão, 1 Vaga(S) de Garagem.\nNavegue pelos lotes: \nLote 1\nLote 2\nLote 3\nLote 4\nLote 5\nLote 6\nLote 7\nLote 8\nLote 9\nLote 10\nLote 11\nLote 12\nLote 13\nLote 14\nLote 15\nLote 16\nLote 17\nLote 18\nLote 19\nLote 20\nLote 21\nLote 22\nLote 23\nLote 24\nLote 25\nLote 26\nLote 27\nLote 28\nLote 29\nLote 30\nLote 31\nLote 32\nLote 33\nLote 34\nLote 35\nLote 36\nLote 37\nLote 38\nLote 39\nLote 40\nLote 41\nLote 42\nLote 43\nLote 44\nLote 45\nLote 46\nLote 47\nLote 48\nLote 49\nLote 50\nLote 51\nLote 52\nLote 53\nLote 54\nLote 55\nLote 56\nLote 57\nLote 58\nLote 59\nLote 60\nLote 61\nLote 62\nLote 63\nLote 64\nLote 65\nLote 66\nLote 67\nLote 68\nLote 69\nLote 70\nLote 71\nLote 72\nLote 73\nLote 74\nLote 75\nLote 76\nLote 77\nLote 78\nLote 79\nLote 80\nLote 81\nLote 82\nLote 83\nLote 84\nLote 85\nLote 86\nLote 87\nLote 88\nLote 89\nLote 90\nLote 91\nLote 92\nLote 93\nLote 94\nLote 95\nLote 96\nLote 97\nLote 98\nLote 99\nLote 100\nLote 101\nLote 102\nLote 103\nLote 104\nLote 105\nLote 106\nLote 107\nLote 108\nLote 109\nLote 110\nLote 111\nLote 112\nLote 113\nLote 114\nLote 115\nLote 116\nLote 117\nLote 118\nLote 119\nLote 120\nLote 121\nLote 122\nLote 123\nLote 124\nLote 125\nLote 126\nLote 127\nLote 128\nLote 129\nLote 130\nLote 131\nLote 132\nLote 133\nLote 134\nLote 135\nLote 136\nLote 137\nLote 138\nLote 139\nLote 140\nLote 141\nLote 142\nLote 143\nLote 144\nLote 145\nLote 146\nLote 147\nLote 148\nLote 149\nLote 150\nLote 151\nLote 152\nLote 153\nLote 154\nLote 155\nLote 156\nLote 157\nLote 158\nLote 159\nLote 160\nLote 161\nLote 162\nLote 163\nLote 164\nLote 165\nLote 166\nLote 167\nLote 168\nLote 169\nLote 170\nLote 171\nLote 172\nLote 173\nLote 174\nLote 175\nLote 176\nLote 177\nLote 178\nLote 179\nLote 180\nLote 181\nLote 182\nLote 183\nLote 184\nLote 185\nLote 186\nLote 187\nLote 188\nLote 189\nLote 190\nLote 191\nLote 192\nVagas\n1\nLocalização\nRUA LEOPOLDO FISCHER, 266, Apartamento nº 203 do Bloco A, Vaga de Garagem nº 05 - Edifício Jardim Luxemburgo, ATIRADORES, Joinville, SC\nComitente\nBANCO SANTANDER S.A.\nLeiloeiro\nFernando José Cerello G. Pereira\nJUCESP Nº 844 - Leiloeiro oficial do Estado de São Paulo\nJUCEMG Nº 1192 - Leiloeiro oficial do Estado de Minas Gerais\nJUCEMAT Nº 73 - Leiloeiro oficial do Estado de Mato Grosso\n\nValor de Avaliação\nR$ 890.000,00 ( Oitocentos e noventa mil reais) .\nA descrição dos lotes é uma cópia fiel das informações fornecidas pelos cartórios, comitente ou outro órgão responsável pelo bem. O bem será vendido no estado em que se encontra conforme edital publicado. Reservamo-nos o direito de corrigir possíveis erros de digitação.\nCumpre informar, que nos leilões Judiciais e de Falência, o procedimento do pós-arrematação, deve ser realizado pelo arrematante junto ao seu procurador/advogado, diretamente nos autos do processo, uma vez que o Leiloeiro é auxiliar da justiça e está impedido de atuar nessa esfera devido ao conflito de interesses a ser gerado.\nAquele que tentar fraudar a arrematação, além da reparação do dano na esfera cível - arts. 186 e 927 do Código Civil - ficará sujeito as penalidades do artigo 358 do Código Penal: Art. 358 - Impedir, perturbar ou fraudar arrematação judicial; afastar ou procurar afastar concorrente ou licitante, por meio de violência, grave ameaça, fraude ou oferecimento de vantagem: Pena - detenção, de 2 (dois) meses a 1 (um) ano, ou multa, além da pena correspondente à violência.\nDescrição\nCondições de pagamento\nContrato de compra e venda\nLances\nAPARTAMENTO, Padrão, DESOCUPADO. Área(s): 133,65 m² de área construída, 133,65 m² de área privativa, 51,62 m² de área comum. Matrícula(s): 16.150 / 16.151. Cartório: 2º CRI DE JOINVILLE. Inscrição da Prefeitura: 13.20.12.87.2037.0007/ 13.20.12.87.2037.0145/Contribuinte: 90.400.888/0001-42.\n\nValor alvo: R$ 801.000,00\nDossie: 02.26418\na. DESOCUPADO\nb. AÇÃO JUDICIAL - INDENIZATÓRIA - PROC. Nº 5038149-80.2024.8.24.0038 EM TRÂMITE NA VARA CÍVEL DE JOINVILLE/SC;\nc. O VENDEDOR RESPONDERÁ PELA EVICÇÃO DE DIREITOS CONFORME CLAUSULAS 4.8 A 4.10 DO EDITAL;\nd. OS DÉBITOS DE IPTU E CONDOMÍNIO SERÃO QUITADOS PELO VENDEDOR ATÉ A DATA DO LEILÃO.\n\nValor do condomínio: R$ 1.635,29\nValor do IPTU: R$ 1.349,11\nVENDA CONDICIONAL (valor de venda sob aprovação do vendedor).\nObservação: As imagens divulgadas possuem carater meramente ilustrativo.\n\nPara imóveis DESOCUPADOS, as visitas deverão ser previamente agendadas com a Mega Leilões - Tel.: (11) 3149-4600.\nÚltimo Lance\nFaça sua oferta!\nIncremento\nR$ 30.000,00\nAberto para lances\nInício: 23/12/2026 às 10:00\nData: 12/01/2027 às 11:15\nR$ 720.900,00\n\nLEILÃO TERMINA EM\n\n16\nDias\n3\nHoras\n9\nMinutos\n43\nSegundos\nSIMULAR FINANCIAMENTO\nCompartilhe esta oferta:\nParticipar do Leilão\nEdital\nMatricula\n",
+        "source_listing_urls": [
+          "https://hasta.com.br/imovel/3274251-joinville-sc-rua-leopoldo-fischer-266-apartamento-no-203-do-bloco-a-matricula",
+          "https://www.megaleiloes.com.br/imoveis/outros/sc/joinville/apartamento-padrao-1-vagas-de-garagem-x132856?utm_source=megaleiloes&utm_medium=link&utm_campaign=apartamento-padrao-1-vagas-de-garagem-x132856&utm_term=X132856&utm_content=link"
+        ]
       },
       "newly_discovered_at": "2026-12-07T08:09:28-03:00"
     },
@@ -11024,8 +11057,8 @@
       "address": null,
       "property_type": "Casa",
       "area_privative_m2": null,
-      "area_built_m2": null,
-      "area_total_m2": null,
+      "area_built_m2": 701.0,
+      "area_total_m2": 1101.67,
       "registry_number": null,
       "registry_office": null,
       "auction_lot": null,
@@ -11052,7 +11085,7 @@
         "https://pub-d77864bff5244aab92c5063744af6f4b.r2.dev/super_scraper/fotos/57/57e626b943fcb5ac7eb4cd58113ebb5896bdd5cbf1d7eae1685724e53eef9f0f.webp"
       ],
       "first_seen_at": "2026-11-30T08:05:44-03:00",
-      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "last_checked_at": "2026-12-27T08:04:07-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown",
@@ -11072,13 +11105,18 @@
         "official_url": "unknown",
         "auctioneer": "unverified",
         "registry_office": "unknown",
-        "area_privative_m2": "unknown"
+        "area_privative_m2": "unknown",
+        "area_total_m2": "declared",
+        "area_built_m2": "declared"
       },
       "provenance": {
         "source_id": "hasta",
         "captured_from": "https://hasta.com.br/imovel/1514940-terreno-central-em-joinville-com-area-de-1-101-67-m2-e-area-construida-de-701m2",
         "is_aggregator": true,
-        "raw_text": "Casa Terreno central em joinville, com area de 1.101,67 m2 e area construida de 701m2, à rua: visconde de taunay, 555, bairro: atiradores. joinville 📍 Joinville, SC R$ 6.120.000,00"
+        "raw_text": "Casa Terreno central em joinville, com area de 1.101,67 m2 e area construida de 701m2, à rua: visconde de taunay, 555, bairro: atiradores. joinville 📍 Joinville, SC R$ 6.120.000,00",
+        "source_listing_urls": [
+          "https://hasta.com.br/imovel/1514940-terreno-central-em-joinville-com-area-de-1-101-67-m2-e-area-construida-de-701m2"
+        ]
       },
       "newly_discovered_at": "2026-11-30T08:08:41-03:00"
     },
@@ -15825,8 +15863,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.19,
-      "finished_at": "2026-12-26T07:57:13-03:00"
+      "duration_seconds": 0.18,
+      "finished_at": "2026-12-27T07:59:54-03:00"
     },
     {
       "source_id": "caixa",
@@ -15846,8 +15884,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.59,
-      "finished_at": "2026-12-26T07:57:15-03:00"
+      "duration_seconds": 2.57,
+      "finished_at": "2026-12-27T07:59:56-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -15867,9 +15905,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 32.93,
-      "finished_at": "2026-12-26T07:57:48-03:00",
-      "last_success_at": "2026-12-26T07:57:48-03:00"
+      "duration_seconds": 30.14,
+      "finished_at": "2026-12-27T08:00:27-03:00",
+      "last_success_at": "2026-12-27T08:00:27-03:00"
     },
     {
       "source_id": "superbid",
@@ -15889,8 +15927,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.15,
-      "finished_at": "2026-12-26T07:57:48-03:00"
+      "duration_seconds": 0.12,
+      "finished_at": "2026-12-27T08:00:27-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -15910,8 +15948,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.18,
-      "finished_at": "2026-12-26T07:57:49-03:00"
+      "duration_seconds": 0.19,
+      "finished_at": "2026-12-27T08:00:27-03:00"
     },
     {
       "source_id": "duarte",
@@ -15931,9 +15969,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.29,
-      "finished_at": "2026-12-26T07:57:59-03:00",
-      "last_success_at": "2026-12-26T07:57:59-03:00"
+      "duration_seconds": 10.27,
+      "finished_at": "2026-12-27T08:00:37-03:00",
+      "last_success_at": "2026-12-27T08:00:37-03:00"
     },
     {
       "source_id": "zampieri",
@@ -15953,9 +15991,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.48,
-      "finished_at": "2026-12-26T07:58:04-03:00",
-      "last_success_at": "2026-12-26T07:58:04-03:00"
+      "duration_seconds": 5.15,
+      "finished_at": "2026-12-27T08:00:43-03:00",
+      "last_success_at": "2026-12-27T08:00:43-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -15975,9 +16013,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.45,
-      "finished_at": "2026-12-26T07:58:07-03:00",
-      "last_success_at": "2026-12-26T07:58:07-03:00"
+      "duration_seconds": 2.5,
+      "finished_at": "2026-12-27T08:00:45-03:00",
+      "last_success_at": "2026-12-27T08:00:45-03:00"
     },
     {
       "source_id": "freitas",
@@ -15997,9 +16035,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 2
       },
-      "duration_seconds": 9.18,
-      "finished_at": "2026-12-26T07:58:16-03:00",
-      "last_success_at": "2026-12-26T07:58:16-03:00"
+      "duration_seconds": 10.32,
+      "finished_at": "2026-12-27T08:00:55-03:00",
+      "last_success_at": "2026-12-27T08:00:55-03:00"
     },
     {
       "source_id": "comprei",
@@ -16019,8 +16057,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.33,
-      "finished_at": "2026-12-26T07:58:18-03:00"
+      "duration_seconds": 1.27,
+      "finished_at": "2026-12-27T08:00:57-03:00"
     },
     {
       "source_id": "sampaio",
@@ -16040,9 +16078,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.27,
-      "finished_at": "2026-12-26T07:58:23-03:00",
-      "last_success_at": "2026-12-26T07:58:23-03:00"
+      "duration_seconds": 5.28,
+      "finished_at": "2026-12-27T08:01:02-03:00",
+      "last_success_at": "2026-12-27T08:01:02-03:00"
     },
     {
       "source_id": "machado",
@@ -16062,30 +16100,30 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.17,
-      "finished_at": "2026-12-26T07:58:23-03:00"
+      "duration_seconds": 0.23,
+      "finished_at": "2026-12-27T08:01:02-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
-      "status": "success",
-      "pages_read": 13,
-      "listings_found": 139,
-      "error": null,
+      "status": "partial",
+      "pages_read": 1,
+      "listings_found": 30,
+      "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Itapema: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
       "listings_by_city": {
-        "Joinville": 75,
-        "Balneário Camboriú": 26,
-        "Itapema": 10,
+        "Joinville": 30,
+        "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
-        "Barra Velha": 5,
-        "Penha": 6,
-        "Navegantes": 1,
-        "Rio do Sul": 11,
-        "São Francisco do Sul": 5
+        "Barra Velha": 0,
+        "Penha": 0,
+        "Navegantes": 0,
+        "Rio do Sul": 0,
+        "São Francisco do Sul": 0
       },
-      "duration_seconds": 509.95,
-      "finished_at": "2026-12-26T08:06:53-03:00",
-      "last_success_at": "2026-12-26T08:06:53-03:00"
+      "duration_seconds": 17.54,
+      "finished_at": "2026-12-27T08:01:20-03:00",
+      "last_success_at": "2026-12-27T08:01:20-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -16105,9 +16143,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 37.43,
-      "finished_at": "2026-12-26T08:07:31-03:00",
-      "last_success_at": "2026-12-26T08:07:31-03:00"
+      "duration_seconds": 31.97,
+      "finished_at": "2026-12-27T08:01:52-03:00",
+      "last_success_at": "2026-12-27T08:01:52-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -16127,9 +16165,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.06,
-      "finished_at": "2026-12-26T08:07:46-03:00",
-      "last_success_at": "2026-12-26T08:07:46-03:00"
+      "duration_seconds": 13.73,
+      "finished_at": "2026-12-27T08:02:06-03:00",
+      "last_success_at": "2026-12-27T08:02:06-03:00"
     },
     {
       "source_id": "donizette",
@@ -16149,9 +16187,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.26,
-      "finished_at": "2026-12-26T08:08:02-03:00",
-      "last_success_at": "2026-12-26T08:08:02-03:00"
+      "duration_seconds": 16.17,
+      "finished_at": "2026-12-27T08:02:22-03:00",
+      "last_success_at": "2026-12-27T08:02:22-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -16171,8 +16209,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.11,
-      "finished_at": "2026-12-26T08:08:02-03:00"
+      "duration_seconds": 0.18,
+      "finished_at": "2026-12-27T08:02:22-03:00"
     },
     {
       "source_id": "central_sul",
@@ -16192,9 +16230,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 12.92,
-      "finished_at": "2026-12-26T08:08:15-03:00",
-      "last_success_at": "2026-12-26T08:08:15-03:00"
+      "duration_seconds": 12.99,
+      "finished_at": "2026-12-27T08:02:35-03:00",
+      "last_success_at": "2026-12-27T08:02:35-03:00"
     },
     {
       "source_id": "daux",
@@ -16214,9 +16252,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 17.82,
-      "finished_at": "2026-12-26T08:08:33-03:00",
-      "last_success_at": "2026-12-26T08:08:33-03:00"
+      "duration_seconds": 19.65,
+      "finished_at": "2026-12-27T08:02:55-03:00",
+      "last_success_at": "2026-12-27T08:02:55-03:00"
     },
     {
       "source_id": "baldissera",
@@ -16236,9 +16274,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.52,
-      "finished_at": "2026-12-26T08:08:49-03:00",
-      "last_success_at": "2026-12-26T08:08:49-03:00"
+      "duration_seconds": 15.48,
+      "finished_at": "2026-12-27T08:03:11-03:00",
+      "last_success_at": "2026-12-27T08:03:11-03:00"
     },
     {
       "source_id": "junkes",
@@ -16258,8 +16296,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.19,
-      "finished_at": "2026-12-26T08:08:49-03:00"
+      "duration_seconds": 0.2,
+      "finished_at": "2026-12-27T08:03:11-03:00"
     },
     {
       "source_id": "damiani",
@@ -16279,9 +16317,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.45,
-      "finished_at": "2026-12-26T08:09:00-03:00",
-      "last_success_at": "2026-12-26T08:09:00-03:00"
+      "duration_seconds": 11.56,
+      "finished_at": "2026-12-27T08:03:22-03:00",
+      "last_success_at": "2026-12-27T08:03:22-03:00"
     },
     {
       "source_id": "delucca",
@@ -16301,8 +16339,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.62,
-      "finished_at": "2026-12-26T08:09:02-03:00"
+      "duration_seconds": 1.61,
+      "finished_at": "2026-12-27T08:03:24-03:00"
     },
     {
       "source_id": "je",
@@ -16322,9 +16360,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 32.03,
-      "finished_at": "2026-12-26T08:09:34-03:00",
-      "last_success_at": "2026-12-26T08:09:34-03:00"
+      "duration_seconds": 32.1,
+      "finished_at": "2026-12-27T08:03:56-03:00",
+      "last_success_at": "2026-12-27T08:03:56-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -16344,8 +16382,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.17,
-      "finished_at": "2026-12-26T08:09:34-03:00"
+      "duration_seconds": 0.15,
+      "finished_at": "2026-12-27T08:03:56-03:00"
     },
     {
       "source_id": "capta",
@@ -16365,9 +16403,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 8.53,
-      "finished_at": "2026-12-26T08:09:43-03:00",
-      "last_success_at": "2026-12-26T08:09:43-03:00"
+      "duration_seconds": 10.08,
+      "finished_at": "2026-12-27T08:04:07-03:00",
+      "last_success_at": "2026-12-27T08:04:07-03:00"
     }
   ]
 }
