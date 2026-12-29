@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T08:04:42-03:00",
+  "checked_at": "2026-12-29T08:03:41-03:00",
   "total_listings": 185,
   "listings_with_images": 179,
   "recovered_ids": [],
@@ -33,7 +33,7 @@
       "error": "Fonte bloqueada nesta execução; sem novas tentativas."
     }
   ],
-  "collection_total_listings": 193,
+  "collection_total_listings": 190,
   "recovery_candidates": [
     "5d221589d1966d793db1"
   ],
