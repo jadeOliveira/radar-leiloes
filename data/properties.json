@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:06:08-03:00",
+  "updated_at": "2026-12-30T15:50:46-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -3461,6 +3461,84 @@
       "newly_discovered_at": "2026-12-11T08:13:05-03:00"
     },
     {
+      "id": "84c15500779723692d9c",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3844039-casa-barra-velha-sc-quinta-dos-acorianos-rua-dos-borgonhas-436"
+      ],
+      "city": "Barra Velha",
+      "state": "SC",
+      "neighborhood": "Quinta dos Açorianos",
+      "address": "Rua dos Borgonhas, 436, Quinta dos Açorianos, Barra Velha/SC",
+      "property_type": "Casa",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 172380.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3844039-casa-barra-velha-sc-quinta-dos-acorianos-rua-dos-borgonhas-436",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3844039/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-30T15:44:21-03:00",
+      "last_checked_at": "2026-12-30T15:49:30-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "address": "declared",
+        "neighborhood": "declared"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3844039-casa-barra-velha-sc-quinta-dos-acorianos-rua-dos-borgonhas-436",
+        "is_aggregator": true,
+        "raw_text": "Casa Casa - Barra Velha / SC - Quinta dos Açorianos Rua dos Borgonhas, 436 📍 Barra Velha, SC R$ 172.380,00",
+        "detail_review": {
+          "url": "https://hasta.com.br/imovel/3844039-casa-barra-velha-sc-quinta-dos-acorianos-rua-dos-borgonhas-436",
+          "evidence": "hasta\nImóveis\nModalidades\nEstados\nFerramentas\nConteúdo\nAnalisar imóvel\nHasta\n›\nLeilões\n›\nBarra Velha\n› Casa - Barra Velha / SC - Quinta dos Açorianos Rua dos Borgonhas, 436\nCasa\n#3844039\nAnalisar com IA →\nCasa - Barra Velha / SC - Quinta dos Açorianos Rua dos Borgonhas, 436\n📍 Quinta dos Açorianos, Barra Velha, SC, 88390000\nLance mínimo\nR$ 172.380,00\nVer no site e dar lance →\n🧮 Calcular o lance máximo\n← Voltar à lista de imóveis\n\nA Hasta não realiza leilões nem recebe lances: o leilão e o pagamento acontecem no site do leiloeiro oficial. Confira sempre o edital antes de dar lance. Termos de uso\n\n1º leilão\n12/01/2027\nModalidade\nExtrajudicial\nLeiloeiro\nPortal Zuk\n🔔\nMe lembrar no WhatsApp\nVisão geral\nCustos\nLocalização\nDocumentos\nPerguntas\nSemelhantes\nAnálise Hasta\nm² típico em Barra Velha\nR$ 10.596/m² · base de 14 anúncios\nAnunciado na Hasta\n29/12/2026 (há 1 dia)\nScore de oportunidade\n38/100\nDescrição\nMatrícula do imóvel: 40.717 do 1º CRI - Barra Velha/SC - Nº Contribuinte: 01.03.254.0401.0001\n\nAnálise de risco gratuita deste imóvel: hasta.com.br/imovel/3844039 · Ref. Hasta H3844039\n\nLocalização\n📍 Quinta dos Açorianos, Barra Velha, SC\n\nVer mapa ampliado ↗\n\n"
+        }
+      },
+      "newly_discovered_at": "2026-12-30T15:49:30-03:00"
+    },
+    {
       "id": "8c976a933bd3e52a902b",
       "source_ids": [
         "hasta"
@@ -5648,6 +5726,85 @@
         "raw_text": "Apartamento Res spazio jardim de viena 📍 Joinville, SC R$ 144.000,00"
       },
       "newly_discovered_at": "2026-12-13T09:59:41-03:00"
+    },
+    {
+      "id": "305c42b8a55a377e2500",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3850118-apartamento-guanabara-joinville-sc"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": "Guanabara",
+      "address": "Rua Guanabara, 765, apartamento 101, bloco 39, térreo, Guanabara, Joinville/SC",
+      "property_type": "Apartamento",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": 56.2,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 265000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3850118-apartamento-guanabara-joinville-sc",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3850118/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-30T15:23:34-03:00",
+      "last_checked_at": "2026-12-30T15:49:30-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "address": "declared",
+        "neighborhood": "declared",
+        "area_total_m2": "declared"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3850118-apartamento-guanabara-joinville-sc",
+        "is_aggregator": true,
+        "raw_text": "Apartamento CJ HAB GUANABARA 📍 Joinville, SC R$ 265.000,00",
+        "detail_review": {
+          "url": "https://hasta.com.br/imovel/3850118-apartamento-guanabara-joinville-sc",
+          "evidence": "hasta\nImóveis\nModalidades\nEstados\nFerramentas\nConteúdo\nAnalisar imóvel\nHasta\n›\nLeilões\n›\nJoinville\n›\nGuanabara\n› CJ HAB GUANABARA\nApartamento\n#3850118\nAnalisar com IA →\nApartamento 2 quartos, 50 m² em Guanabara, Joinville/SC\nAnúncio: CJ HAB GUANABARA\n📍 RUA GUANABARA, N. 765, Apto 101, BL 39 TERREO, Guanabara, Joinville, SC, 89207299\nLance mínimo\nR$ 265.000,00\nAvaliação\nR$ 265.000,00\nPreço de mercado (m² do bairro)\nR$ 229.200,64 (confiança média)\nLance mínimo (2ª praça)\nR$ 159.000,00\nVer no site e dar lance →\n🧮 Calcular o lance máximo\n← Voltar à lista de imóveis\n\nA Hasta não realiza leilões nem recebe lances: o leilão e o pagamento acontecem no site do leiloeiro oficial. Confira sempre o edital antes de dar lance. Termos de uso\n\n1º leilão\n16/02/2027\n2º leilão\n22/02/2027\nModalidade\nExtrajudicial\nLeiloeiro\nCaixa Econômica Federal\n🔔\nMe lembrar no WhatsApp\nVisão geral\nCustos\nLocalização\nDocumentos\nPerguntas\nSemelhantes\nAnálise Hasta\nO lance está 16% acima do m² típico de Guanabara.\nLance mínimo por m²\nR$ 5.225/m²\nm² típico em Guanabara\nR$ 4.519/m² · base de 6 anúncios\nAnunciado na Hasta\n29/12/2026 (há 1 dia)\nScore de oportunidade\n22/100\nDescrição\n56,2 m² tot.\n50,72 m² útil\n2 quartos\nApartamento em Joinville, Santa Catarina.\n\nDescrição:\nImóvel localizado no bairro Guanabara, em Joinville, SC. O apartamento possui 2 quartos, banheiro, sala e cozinha. A unidade está situada na Rua Guanabara, número 765, apartamento 101, bloco 39, térreo.\n\nAnálise de risco gratuita deste imóvel: hasta.com.br/imovel/3850118 · Ref. Hasta H3850118\n\nLocalização\n📍 Guanabara, Joinville, SC\n\nVer mapa ampliado ↗\n\n"
+        }
+      },
+      "newly_discovered_at": "2026-12-30T15:49:30-03:00"
     },
     {
       "id": "30a95faa59307c10f75b",
@@ -10488,9 +10645,16 @@
       "validation_status": "nao_verificado",
       "edital_url": null,
       "document_urls": [],
-      "image_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/2027070/0.jpg?w=800",
+        "https://hasta.com.br/foto/2027070/0.jpg",
+        "https://hasta.com.br/foto/2027070/1.jpg",
+        "https://hasta.com.br/foto/2027070/2.jpg",
+        "https://hasta.com.br/foto/2027070/3.jpg",
+        "https://hasta.com.br/foto/2027070/4.jpg"
+      ],
       "first_seen_at": "2026-11-30T08:05:44-03:00",
-      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "last_checked_at": "2026-12-30T15:50:46-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown",
@@ -10518,7 +10682,8 @@
         "is_aggregator": true,
         "raw_text": "Apartamento Direitos aquisitivos em face de plaza monet incorporação spe ltda- (a) um apartamento de n°1012, 10º pavimento, do residencial plaza monet e suas respectivas vagas de garagem. 📍 Joinville, SC R$ 2.092.731,38"
       },
-      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00",
+      "image_source_url": "https://hasta.com.br/imovel/2027070-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen"
     },
     {
       "id": "c1844656eefb2e8dc9f1",
@@ -11041,6 +11206,85 @@
         ]
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
+    },
+    {
+      "id": "d1da6c10bd8d33109149",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3850119-apartamento-paranaguamirim-joinville-sc"
+      ],
+      "city": "Joinville",
+      "state": "SC",
+      "neighborhood": "Paranaguamirim",
+      "address": "Rua Monsenhor Gercino, 6315, apartamento 106, torre 5, Paranaguamirim, Joinville/SC",
+      "property_type": "Apartamento",
+      "area_privative_m2": 60.97,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 298706.81,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3850119-apartamento-paranaguamirim-joinville-sc",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3850119/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-30T15:23:37-03:00",
+      "last_checked_at": "2026-12-30T15:49:30-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "unknown",
+        "address": "declared",
+        "neighborhood": "declared",
+        "area_privative_m2": "declared"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3850119-apartamento-paranaguamirim-joinville-sc",
+        "is_aggregator": true,
+        "raw_text": "Apartamento RES PORTO BLUMEN 📍 Joinville, SC R$ 298.706,81",
+        "detail_review": {
+          "url": "https://hasta.com.br/imovel/3850119-apartamento-paranaguamirim-joinville-sc",
+          "evidence": "hasta\nImóveis\nModalidades\nEstados\nFerramentas\nConteúdo\nAnalisar imóvel\nHasta\n›\nLeilões\n›\nJoinville\n›\nParanaguamirim\n› RES PORTO BLUMEN\nApartamento\n#3850119\nAnalisar com IA →\nApartamento 60 m² em Paranaguamirim, Joinville/SC\nAnúncio: RES PORTO BLUMEN\n📍 RUA MONSENHOR GERCINO, N. 6315, Apto 106, T5, Paranaguamirim, Joinville, SC, 89231594\nLance mínimo\nR$ 298.706,81\nAvaliação\nR$ 285.000,00\nPreço de mercado (m² do bairro)\nR$ 282.494,13 (confiança média)\nLance mínimo (2ª praça)\nR$ 231.295,99\nVer no site e dar lance →\n🧮 Calcular o lance máximo\n← Voltar à lista de imóveis\n\nA Hasta não realiza leilões nem recebe lances: o leilão e o pagamento acontecem no site do leiloeiro oficial. Confira sempre o edital antes de dar lance. Termos de uso\n\n1º leilão\n16/02/2027\n2º leilão\n22/02/2027\nModalidade\nExtrajudicial\nLeiloeiro\nCaixa Econômica Federal\n🔔\nMe lembrar no WhatsApp\nVisão geral\nCustos\nLocalização\nDocumentos\nPerguntas\nSemelhantes\nAnálise Hasta\nO lance está 6% acima do m² típico de Paranaguamirim.\nLance mínimo por m²\nR$ 4.899/m²\nm² típico em Paranaguamirim\nR$ 4.633/m² · base de 8 anúncios\nAnunciado na Hasta\n29/12/2026 (há 1 dia)\nScore de oportunidade\n19/100\nDescrição\n60,97 m² útil\nApartamento, 0.00 de área total, 60.97 de área privativa, 0.00 de área do terreno.\n\nAnálise de risco gratuita deste imóvel: hasta.com.br/imovel/3850119 · Ref. Hasta H3850119\n\nLocalização\n📍 Paranaguamirim, Joinville, SC\n\nVer mapa ampliado ↗\n\n"
+        }
+      },
+      "newly_discovered_at": "2026-12-30T15:49:30-03:00"
     },
     {
       "id": "d3344a31675898a6feaf",
@@ -11930,9 +12174,16 @@
       "validation_status": "nao_verificado",
       "edital_url": null,
       "document_urls": [],
-      "image_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/2027072/0.jpg?w=800",
+        "https://hasta.com.br/foto/2027072/0.jpg",
+        "https://hasta.com.br/foto/2027072/1.jpg",
+        "https://hasta.com.br/foto/2027072/2.jpg",
+        "https://hasta.com.br/foto/2027072/3.jpg",
+        "https://hasta.com.br/foto/2027072/4.jpg"
+      ],
       "first_seen_at": "2026-11-30T08:05:43-03:00",
-      "last_checked_at": "2026-11-30T08:08:41-03:00",
+      "last_checked_at": "2026-12-30T15:50:46-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown",
@@ -11960,7 +12211,8 @@
         "is_aggregator": true,
         "raw_text": "Apartamento Direitos aquisitivos em face de plaza monet incorporação spe ltda- (a) um apartamento de n°1011, 10º pavimento, do residencial plaza monet e suas respectivas vagas de garagem. 📍 Joinville, SC R$ 2.551.660,87"
       },
-      "newly_discovered_at": "2026-11-30T08:08:41-03:00"
+      "newly_discovered_at": "2026-11-30T08:08:41-03:00",
+      "image_source_url": "https://hasta.com.br/imovel/2027072-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen"
     },
     {
       "id": "f34983a41a2e77225ad3",
@@ -13646,6 +13898,87 @@
         "raw_text": "Terreno Terreno c/ 79.910,54 m2 - Rod SC 414 - Penha SC 📍 Penha, SC R$ 8.000.000,00"
       },
       "newly_discovered_at": "2026-12-04T08:22:54-03:00"
+    },
+    {
+      "id": "041fd9a4e33f6a75a07b",
+      "source_ids": [
+        "hasta"
+      ],
+      "source_listing_ids": [],
+      "source_listing_urls": [
+        "https://hasta.com.br/imovel/3791525-terreno-em-rio-do-sul-br-470"
+      ],
+      "city": "Rio do Sul",
+      "state": "SC",
+      "neighborhood": "Canoas",
+      "address": "BR-470, bairro Canoas, Rio do Sul/SC",
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": 22561.05,
+      "registry_number": "44.695",
+      "registry_office": "Cartório de Registro de Imóveis da Comarca de Rio do Sul/SC",
+      "auction_lot": null,
+      "auctioneer": null,
+      "seller": null,
+      "modality": null,
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": null,
+      "second_minimum_bid_brl": null,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 1470000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "unknown",
+      "official_url": null,
+      "source_listing_url": "https://hasta.com.br/imovel/3791525-terreno-em-rio-do-sul-br-470",
+      "validation_status": "nao_verificado",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://hasta.com.br/foto/3791525/0.jpg?w=800"
+      ],
+      "first_seen_at": "2026-12-30T15:45:16-03:00",
+      "last_checked_at": "2026-12-30T15:49:30-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "aggregator_listing_unverified",
+        "fractional_interest_33_3333_percent"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "unknown",
+        "second_minimum_bid_brl": "unknown",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "declared",
+        "auction_events": "unknown",
+        "source_listing_price_brl": "declared",
+        "official_url": "unverified",
+        "auctioneer": "unverified",
+        "registry_office": "declared",
+        "address": "declared",
+        "neighborhood": "declared",
+        "area_total_m2": "declared"
+      },
+      "provenance": {
+        "source_id": "hasta",
+        "captured_from": "https://hasta.com.br/imovel/3791525-terreno-em-rio-do-sul-br-470",
+        "is_aggregator": true,
+        "raw_text": "Terreno — FRAÇÃO IDEAL DE 33,3333% — Terreno Terreno em Rio do Sul - Br 470 📍 Rio do Sul, SC R$ 1.470.000,00",
+        "detail_review": {
+          "url": "https://hasta.com.br/imovel/3791525-terreno-em-rio-do-sul-br-470",
+          "evidence": "hasta\nImóveis\nModalidades\nEstados\nFerramentas\nConteúdo\nAnalisar imóvel\nHasta\n›\nLeilões\n›\nRio do Sul\n›\nCanoas\n› Terreno em Rio do Sul - Br 470\nTerreno\n#3791525\nAnalisar com IA →\nTerreno em Rio do Sul - Br 470\n📍 Canoas, Rio do Sul, SC\nLance mínimo\nR$ 1.470.000,00\nAvaliação\nR$ 1.470.000,00\nLance mínimo (2ª praça)\nR$ 1.102.500,00\nVer no site e dar lance →\n🧮 Calcular o lance máximo\n← Voltar à lista de imóveis\n\nA Hasta não realiza leilões nem recebe lances: o leilão e o pagamento acontecem no site do leiloeiro oficial. Confira sempre o edital antes de dar lance. Termos de uso\n\n1º leilão\n08/03/2027\n2º leilão\n10/03/2027\nModalidade\nJudicial\nLeiloeiro\nTop Leilões\n🔔\nMe lembrar no WhatsApp\nVisão geral\nCustos\nLocalização\nDocumentos\nPerguntas\nSemelhantes\nAnálise Hasta\nLance mínimo por m²\nR$ 65/m²\nm² típico em Rio do Sul\nR$ 4.481/m² · base de 35 anúncios\nAnunciado na Hasta\n26/12/2026 (há 3 dias)\nScore de oportunidade\n33/100\nDescrição\n22.561,05 m² tot.\nBEM: Fração penhorada/indicada: 33,3333% (parte ideal pertencente ao executado Salatiel José Kohler, adquirida por herança, não comunicável ao cônjuge). Registro: Matrícula nº 44.695, do Livro 02, do Cartório de Registro de Imóveis da Comarca de Rio do Sul/SC. Descrição completa da matrícula: O terreno situado no perímetro urbano da cidade de Rio do Sul/SC, Bairro Canoas, na BR-470, contendo a área total de 22.561,05 m² (vinte e dois mil, quinhentos e sessenta e um metros quadrados e cinco decímetros quadrados), com as seguintes medidas e confrontações: Frente (Leste): 61,16 metros com a Faixa de Domínio da Rodovia BR-470; Fundos (Oeste): 50,92 metros com terras de José Avi e Antonio Avi; Lado direito (Sul): 428,75 metros com terras de Robson Telles e Rodrigo Telles; Lado esquerdo (Norte): 463,93 metros com terras de Alécio Filagrana, Elisete Terezinha Filagrana e Carlos Filagrana. Localização: Dista 170,00 metros da Estrada da Floresta, sentido Rio do Sul – Pouso Redondo. Processo: Autos nº 0006543-20.2007.8.24.0005.\n\nAnálise de risco gratuita deste imóvel: hasta.com.br/imovel/3791525 · Ref. Hasta H3791525\n\nLocalização\n📍 Canoas, Rio do Sul, SC\n\nVer mapa ampliado ↗\n\n"
+        },
+        "offered_interest": "Fração ideal de 33,3333% do terreno; área total da matrícula 22.561,05 m²."
+      },
+      "newly_discovered_at": "2026-12-30T15:49:30-03:00"
     },
     {
       "id": "53cfe3b5d5c988f75522",
@@ -15863,8 +16196,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.18,
-      "finished_at": "2026-12-27T07:59:54-03:00"
+      "duration_seconds": 0.26,
+      "finished_at": "2026-12-30T15:20:05-03:00"
     },
     {
       "source_id": "caixa",
@@ -15884,8 +16217,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.57,
-      "finished_at": "2026-12-27T07:59:56-03:00"
+      "duration_seconds": 3.53,
+      "finished_at": "2026-12-30T15:20:08-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -15905,9 +16238,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 30.14,
-      "finished_at": "2026-12-27T08:00:27-03:00",
-      "last_success_at": "2026-12-27T08:00:27-03:00"
+      "duration_seconds": 33.8,
+      "finished_at": "2026-12-30T15:20:42-03:00",
+      "last_success_at": "2026-12-30T15:20:42-03:00"
     },
     {
       "source_id": "superbid",
@@ -15927,8 +16260,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.12,
-      "finished_at": "2026-12-27T08:00:27-03:00"
+      "duration_seconds": 0.23,
+      "finished_at": "2026-12-30T15:20:42-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -15948,8 +16281,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.19,
-      "finished_at": "2026-12-27T08:00:27-03:00"
+      "duration_seconds": 0.24,
+      "finished_at": "2026-12-30T15:20:43-03:00"
     },
     {
       "source_id": "duarte",
@@ -15969,9 +16302,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.27,
-      "finished_at": "2026-12-27T08:00:37-03:00",
-      "last_success_at": "2026-12-27T08:00:37-03:00"
+      "duration_seconds": 12.43,
+      "finished_at": "2026-12-30T15:20:55-03:00",
+      "last_success_at": "2026-12-30T15:20:55-03:00"
     },
     {
       "source_id": "zampieri",
@@ -15991,9 +16324,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.15,
-      "finished_at": "2026-12-27T08:00:43-03:00",
-      "last_success_at": "2026-12-27T08:00:43-03:00"
+      "duration_seconds": 5.61,
+      "finished_at": "2026-12-30T15:21:01-03:00",
+      "last_success_at": "2026-12-30T15:21:01-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -16013,9 +16346,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.5,
-      "finished_at": "2026-12-27T08:00:45-03:00",
-      "last_success_at": "2026-12-27T08:00:45-03:00"
+      "duration_seconds": 2.76,
+      "finished_at": "2026-12-30T15:21:04-03:00",
+      "last_success_at": "2026-12-30T15:21:04-03:00"
     },
     {
       "source_id": "freitas",
@@ -16035,9 +16368,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 2
       },
-      "duration_seconds": 10.32,
-      "finished_at": "2026-12-27T08:00:55-03:00",
-      "last_success_at": "2026-12-27T08:00:55-03:00"
+      "duration_seconds": 10.75,
+      "finished_at": "2026-12-30T15:21:14-03:00",
+      "last_success_at": "2026-12-30T15:21:14-03:00"
     },
     {
       "source_id": "comprei",
@@ -16057,8 +16390,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.27,
-      "finished_at": "2026-12-27T08:00:57-03:00"
+      "duration_seconds": 1.09,
+      "finished_at": "2026-12-30T15:21:16-03:00"
     },
     {
       "source_id": "sampaio",
@@ -16078,9 +16411,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.28,
-      "finished_at": "2026-12-27T08:01:02-03:00",
-      "last_success_at": "2026-12-27T08:01:02-03:00"
+      "duration_seconds": 5.44,
+      "finished_at": "2026-12-30T15:21:21-03:00",
+      "last_success_at": "2026-12-30T15:21:21-03:00"
     },
     {
       "source_id": "machado",
@@ -16100,30 +16433,30 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.23,
-      "finished_at": "2026-12-27T08:01:02-03:00"
+      "duration_seconds": 0.33,
+      "finished_at": "2026-12-30T15:21:22-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
       "status": "partial",
-      "pages_read": 1,
-      "listings_found": 30,
-      "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Itapema: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
+      "pages_read": 12,
+      "listings_found": 129,
+      "error": "Balneário Piçarras: Página carregada, mas o formato dos resultados ainda não foi reconhecido.",
       "listings_by_city": {
-        "Joinville": 30,
-        "Balneário Camboriú": 0,
-        "Itapema": 0,
+        "Joinville": 68,
+        "Balneário Camboriú": 22,
+        "Itapema": 10,
         "Balneário Piçarras": 0,
-        "Barra Velha": 0,
-        "Penha": 0,
-        "Navegantes": 0,
-        "Rio do Sul": 0,
-        "São Francisco do Sul": 0
+        "Barra Velha": 5,
+        "Penha": 6,
+        "Navegantes": 1,
+        "Rio do Sul": 12,
+        "São Francisco do Sul": 5
       },
-      "duration_seconds": 17.54,
-      "finished_at": "2026-12-27T08:01:20-03:00",
-      "last_success_at": "2026-12-27T08:01:20-03:00"
+      "duration_seconds": 509.85,
+      "finished_at": "2026-12-30T15:46:05-03:00",
+      "last_success_at": "2026-12-30T15:46:05-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -16143,9 +16476,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 31.97,
-      "finished_at": "2026-12-27T08:01:52-03:00",
-      "last_success_at": "2026-12-27T08:01:52-03:00"
+      "duration_seconds": 33.51,
+      "finished_at": "2026-12-30T15:46:39-03:00",
+      "last_success_at": "2026-12-30T15:46:39-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
@@ -16165,9 +16498,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 13.73,
-      "finished_at": "2026-12-27T08:02:06-03:00",
-      "last_success_at": "2026-12-27T08:02:06-03:00"
+      "duration_seconds": 16.75,
+      "finished_at": "2026-12-30T15:46:55-03:00",
+      "last_success_at": "2026-12-30T15:46:55-03:00"
     },
     {
       "source_id": "donizette",
@@ -16187,9 +16520,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.17,
-      "finished_at": "2026-12-27T08:02:22-03:00",
-      "last_success_at": "2026-12-27T08:02:22-03:00"
+      "duration_seconds": 16.57,
+      "finished_at": "2026-12-30T15:47:12-03:00",
+      "last_success_at": "2026-12-30T15:47:12-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -16209,18 +16542,18 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.18,
-      "finished_at": "2026-12-27T08:02:22-03:00"
+      "duration_seconds": 0.21,
+      "finished_at": "2026-12-30T15:47:12-03:00"
     },
     {
       "source_id": "central_sul",
       "name": "Central Sul de Leilões",
       "status": "success",
       "pages_read": 1,
-      "listings_found": 4,
+      "listings_found": 2,
       "error": null,
       "listings_by_city": {
-        "Joinville": 2,
+        "Joinville": 0,
         "Balneário Camboriú": 2,
         "Itapema": 0,
         "Balneário Piçarras": 0,
@@ -16230,31 +16563,30 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 12.99,
-      "finished_at": "2026-12-27T08:02:35-03:00",
-      "last_success_at": "2026-12-27T08:02:35-03:00"
+      "duration_seconds": 10.22,
+      "finished_at": "2026-12-30T15:47:23-03:00",
+      "last_success_at": "2026-12-30T15:47:23-03:00"
     },
     {
       "source_id": "daux",
       "name": "Daux Leilões",
-      "status": "success",
-      "pages_read": 1,
-      "listings_found": 1,
-      "error": null,
+      "status": "failed",
+      "pages_read": 0,
+      "listings_found": 0,
+      "error": "Falha ao abrir a fonte: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.daux.com/agenda\", waiting until \"domcontentloaded\"\n",
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 1,
+        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.65,
-      "finished_at": "2026-12-27T08:02:55-03:00",
-      "last_success_at": "2026-12-27T08:02:55-03:00"
+      "duration_seconds": 51.01,
+      "finished_at": "2026-12-30T15:48:14-03:00"
     },
     {
       "source_id": "baldissera",
@@ -16274,9 +16606,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.48,
-      "finished_at": "2026-12-27T08:03:11-03:00",
-      "last_success_at": "2026-12-27T08:03:11-03:00"
+      "duration_seconds": 15.86,
+      "finished_at": "2026-12-30T15:48:30-03:00",
+      "last_success_at": "2026-12-30T15:48:30-03:00"
     },
     {
       "source_id": "junkes",
@@ -16296,8 +16628,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.2,
-      "finished_at": "2026-12-27T08:03:11-03:00"
+      "duration_seconds": 0.23,
+      "finished_at": "2026-12-30T15:48:30-03:00"
     },
     {
       "source_id": "damiani",
@@ -16317,9 +16649,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.56,
-      "finished_at": "2026-12-27T08:03:22-03:00",
-      "last_success_at": "2026-12-27T08:03:22-03:00"
+      "duration_seconds": 12.18,
+      "finished_at": "2026-12-30T15:48:42-03:00",
+      "last_success_at": "2026-12-30T15:48:42-03:00"
     },
     {
       "source_id": "delucca",
@@ -16339,8 +16671,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.61,
-      "finished_at": "2026-12-27T08:03:24-03:00"
+      "duration_seconds": 1.49,
+      "finished_at": "2026-12-30T15:48:44-03:00"
     },
     {
       "source_id": "je",
@@ -16360,9 +16692,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 32.1,
-      "finished_at": "2026-12-27T08:03:56-03:00",
-      "last_success_at": "2026-12-27T08:03:56-03:00"
+      "duration_seconds": 35.64,
+      "finished_at": "2026-12-30T15:49:19-03:00",
+      "last_success_at": "2026-12-30T15:49:19-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -16382,8 +16714,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.15,
-      "finished_at": "2026-12-27T08:03:56-03:00"
+      "duration_seconds": 0.23,
+      "finished_at": "2026-12-30T15:49:20-03:00"
     },
     {
       "source_id": "capta",
@@ -16403,9 +16735,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.08,
-      "finished_at": "2026-12-27T08:04:07-03:00",
-      "last_success_at": "2026-12-27T08:04:07-03:00"
+      "duration_seconds": 9.85,
+      "finished_at": "2026-12-30T15:49:30-03:00",
+      "last_success_at": "2026-12-30T15:49:30-03:00"
     }
   ]
 }

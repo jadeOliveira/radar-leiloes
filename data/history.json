@@ -3253,6 +3253,110 @@
         }
       ],
       "detected_at": "2026-12-27T08:04:07-03:00"
+    },
+    {
+      "property_id": "041fd9a4e33f6a75a07b",
+      "city": "Rio do Sul",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-30T15:49:30-03:00"
+    },
+    {
+      "property_id": "305c42b8a55a377e2500",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-30T15:49:30-03:00"
+    },
+    {
+      "property_id": "84c15500779723692d9c",
+      "city": "Barra Velha",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-30T15:49:30-03:00"
+    },
+    {
+      "property_id": "c12b2778236e958bfd40",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "image_urls",
+          "before": [],
+          "after": [
+            "https://hasta.com.br/foto/2027070/0.jpg?w=800",
+            "https://hasta.com.br/foto/2027070/0.jpg",
+            "https://hasta.com.br/foto/2027070/1.jpg",
+            "https://hasta.com.br/foto/2027070/2.jpg",
+            "https://hasta.com.br/foto/2027070/3.jpg",
+            "https://hasta.com.br/foto/2027070/4.jpg"
+          ]
+        }
+      ],
+      "detected_at": "2026-12-30T15:49:30-03:00"
+    },
+    {
+      "property_id": "d1da6c10bd8d33109149",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ],
+      "detected_at": "2026-12-30T15:49:30-03:00"
+    },
+    {
+      "property_id": "ec0762dfdbebfdbed9b6",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta"
+      ],
+      "changes": [
+        {
+          "field": "image_urls",
+          "before": [],
+          "after": [
+            "https://hasta.com.br/foto/2027072/0.jpg?w=800",
+            "https://hasta.com.br/foto/2027072/0.jpg",
+            "https://hasta.com.br/foto/2027072/1.jpg",
+            "https://hasta.com.br/foto/2027072/2.jpg",
+            "https://hasta.com.br/foto/2027072/3.jpg",
+            "https://hasta.com.br/foto/2027072/4.jpg"
+          ]
+        }
+      ],
+      "detected_at": "2026-12-30T15:49:30-03:00"
     }
   ]
 }

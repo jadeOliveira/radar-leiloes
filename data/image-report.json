@@ -1,41 +1,29 @@
 {
-  "checked_at": "2026-12-29T08:03:41-03:00",
-  "total_listings": 185,
-  "listings_with_images": 179,
-  "recovered_ids": [],
+  "checked_at": "2026-12-30T15:50:46-03:00",
+  "total_listings": 189,
+  "listings_with_images": 185,
+  "recovered_ids": [
+    "c12b2778236e958bfd40",
+    "ec0762dfdbebfdbed9b6"
+  ],
   "missing_image_ids": [
     "258ad2955eb080d86d9b",
     "cc82fdfc9650e4cfabce",
-    "c12b2778236e958bfd40",
     "dff52e1a5cffa71ca249",
-    "ec0762dfdbebfdbed9b6",
     "f4e1c13a5ed19c4f3fc5"
   ],
   "errors": [
     {
-      "id": "c12b2778236e958bfd40",
-      "source_url": "https://hasta.com.br/imovel/2027070-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
-      "error": "Fonte limitada (HTTP 429); acesso não contornado."
-    },
-    {
-      "id": "dff52e1a5cffa71ca249",
-      "source_url": "https://hasta.com.br/imovel/2459224-terreno-joinville-joinville-sc",
-      "error": "Fonte bloqueada nesta execução; sem novas tentativas."
-    },
-    {
-      "id": "ec0762dfdbebfdbed9b6",
-      "source_url": "https://hasta.com.br/imovel/2027072-direitos-aquisitivos-em-face-de-plaza-monet-incorporacao-spe-ltda-a-um-apartamen",
-      "error": "Fonte bloqueada nesta execução; sem novas tentativas."
-    },
-    {
-      "id": "f4e1c13a5ed19c4f3fc5",
-      "source_url": "https://hasta.com.br/imovel/1109607-terreno-joinville-sc",
-      "error": "Fonte bloqueada nesta execução; sem novas tentativas."
+      "id": "258ad2955eb080d86d9b",
+      "source_url": "https://www.daux.com/leilao/lote/474",
+      "error": "Falha ao abrir a fonte: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.daux.com/leilao/lote/474\", waiting until \"domcontentloaded\"\n"
     }
   ],
-  "collection_total_listings": 190,
+  "collection_total_listings": 237,
   "recovery_candidates": [
+    "c12b2778236e958bfd40",
+    "ec0762dfdbebfdbed9b6",
     "5d221589d1966d793db1"
   ],
-  "validation_note": "Recuperação de candidata Penha com identidade ainda não conciliada isolada; galerias divergentes não publicadas. Fotos anteriores preservadas; contagens da base final."
+  "validation_note": "Fotos de Plaza Monet apartamentos1011/1012 recuperadas na galeria da mesma URL, unidade conferida. Recuperação da candidata Penha não conciliada isolada. Demais galerias divergentes rejeitadas e fotos anteriores preservadas."
 }
