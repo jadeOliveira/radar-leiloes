@@ -1,11 +1,8 @@
 {
-  "checked_at": "2026-12-30T15:50:46-03:00",
+  "checked_at": "2026-12-31T18:25:31-03:00",
   "total_listings": 189,
   "listings_with_images": 185,
-  "recovered_ids": [
-    "c12b2778236e958bfd40",
-    "ec0762dfdbebfdbed9b6"
-  ],
+  "recovered_ids": [],
   "missing_image_ids": [
     "258ad2955eb080d86d9b",
     "cc82fdfc9650e4cfabce",
@@ -14,16 +11,10 @@
   ],
   "errors": [
     {
-      "id": "258ad2955eb080d86d9b",
-      "source_url": "https://www.daux.com/leilao/lote/474",
-      "error": "Falha ao abrir a fonte: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.daux.com/leilao/lote/474\", waiting until \"domcontentloaded\"\n"
+      "stage": "monitor.ensure_images",
+      "error": "BrowserType.launch: Timeout 180000ms exceeded. Recuperação não iniciou; fotos anteriores preservadas."
     }
   ],
-  "collection_total_listings": 237,
-  "recovery_candidates": [
-    "c12b2778236e958bfd40",
-    "ec0762dfdbebfdbed9b6",
-    "5d221589d1966d793db1"
-  ],
-  "validation_note": "Fotos de Plaza Monet apartamentos1011/1012 recuperadas na galeria da mesma URL, unidade conferida. Recuperação da candidata Penha não conciliada isolada. Demais galerias divergentes rejeitadas e fotos anteriores preservadas."
+  "status": "partial",
+  "validation_note": "Nenhuma foto alterada. Quatro anúncios sem foto verificável usam placeholder. Falha do navegador não impede publicação dos demais dados válidos."
 }

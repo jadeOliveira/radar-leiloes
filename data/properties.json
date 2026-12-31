@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:50:46-03:00",
+  "updated_at": "2026-12-31T12:47:25-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -15338,10 +15338,12 @@
         "freitas"
       ],
       "source_listing_ids": [
-        "004"
+        "004",
+        "017"
       ],
       "source_listing_urls": [
-        "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8165&loteNumero=4"
+        "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8165&loteNumero=4",
+        "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8260&loteNumero=17"
       ],
       "city": "Rio do Sul",
       "state": "SC",
@@ -15353,15 +15355,15 @@
       "area_total_m2": 107.43,
       "registry_number": "69.469",
       "registry_office": null,
-      "auction_lot": "004",
+      "auction_lot": "017",
       "auctioneer": "Sérgio Villa Nova de Freitas",
       "seller": "BANCO BRADESCO S/A",
       "modality": "extrajudicial",
       "appraisal_value_brl": null,
       "first_minimum_bid_brl": 526229.46,
       "second_minimum_bid_brl": 344012.42,
-      "current_minimum_bid_brl": 526229.46,
-      "source_listing_price_brl": 526229.46,
+      "current_minimum_bid_brl": 262000.0,
+      "source_listing_price_brl": 262000.0,
       "discount_on_appraisal_percent": null,
       "auction_events": [
         {
@@ -15375,22 +15377,32 @@
           "time": "14:00",
           "minimum_bid_brl": 344012.42,
           "stage": "second"
+        },
+        {
+          "date": "2027-01-18",
+          "time": "12:00",
+          "minimum_bid_brl": 262000.0,
+          "stage": "unknown"
         }
       ],
       "commission_percent": 5.0,
-      "payment_conditions": null,
+      "payment_conditions": "Sobre o valor do arremate, incorrerá a comissão de 5% ao leiloeiro a ser pago pelo arrematante. 1) Para os imóveis arrematados por qualquer valor, com pagamento à vista, será concedido desconto de 10%. 2) Parcelamento: • Sinal Mínimo de 25% e o Saldo restante em até 12 parcelas mensais, iguais, consecutivas e sem acréscimos. • Arrematado por valor superior a R$ 100.000,00 – sinal mínimo de 30% e o saldo restante a ser acrescido mensalmente da taxa de juros efetiva de 12% a.a., calculada pelo sistema de amortização Tabela Price e correção mensal pelo índice geral de preços de mercado IGP-M, se positivo, a ser pago em 36 ou 48 parcelas mensais. Obs.: Sem uso do FGTS.",
       "occupancy": "ocupado",
-      "status": "active",
-      "official_url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8165&loteNumero=4",
+      "status": "scheduled_unverified",
+      "official_url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8260&loteNumero=17",
       "source_listing_url": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8165&loteNumero=4",
       "validation_status": "verified",
-      "edital_url": "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/edital/edital_8165.pdf",
+      "edital_url": "https://cdn3.freitasleiloeiro.com.br/leiloes/8260/edital/edital_8260.pdf",
       "document_urls": [
         "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/condicao/condicao_8165.pdf",
         "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/edital/edital_8165.pdf",
         "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/catalogo/catalogo_8165.pdf",
         "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/matricula/004/matricula_004.pdf",
-        "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/edital/004/edital_004.pdf"
+        "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/edital/004/edital_004.pdf",
+        "https://cdn3.freitasleiloeiro.com.br/leiloes/8260/condicao/condicao_8260.pdf",
+        "https://cdn3.freitasleiloeiro.com.br/leiloes/8260/edital/edital_8260.pdf",
+        "https://cdn3.freitasleiloeiro.com.br/leiloes/8260/catalogo/catalogo_8260.pdf",
+        "https://cdn3.freitasleiloeiro.com.br/leiloes/8260/matricula/017/matricula_017.pdf"
       ],
       "image_urls": [
         "https://cdn3.freitasleiloeiro.com.br/LEILOES/8165/FOTOS/004/LT004_01.JPG",
@@ -15399,7 +15411,7 @@
         "https://cdn3.freitasleiloeiro.com.br/LEILOES/8165/FOTOS/004/00156069.JPG"
       ],
       "first_seen_at": "2026-11-29T08:14:36-03:00",
-      "last_checked_at": "2026-11-29T08:18:34-03:00",
+      "last_checked_at": "2026-12-31T12:47:25-03:00",
       "classification": "B",
       "risk_flags": [
         "occupied"
@@ -15426,13 +15438,19 @@
         "auctioneer": "declared",
         "modality": "declared",
         "image_urls": "declared",
-        "document_urls": "declared"
+        "document_urls": "declared",
+        "payment_conditions": "declared"
       },
       "provenance": {
         "source_id": "freitas",
-        "captured_from": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8165&loteNumero=4",
+        "captured_from": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8260&loteNumero=17",
         "is_aggregator": false,
-        "raw_text": "004 14/12/2026 14:00 Rio do Sul-SC. Bairro Taboão. Rua Luiz Facchini, 118. Condomínio Residencial Sol... R$ 526.229,46 Lance Mínimo 1º Leilão: 14/12/26 14:00 R$ 526.229,46 2º Leilão: 17/12/26 14:00 R$ 344.012,42 -34% ABERTO PARA LANCES Início Agenda Organização Cadastre-se Contato Serviços Login PRIMEIRO LEILÃO EXTRAJUDICIAL - ALIENAÇÃO FIDUCIÁRIA - BANCO BRADESCO S/A Casa | Rio do Sul/SC Favoritar Ver Favoritos Previous Next Lote 004 Data do Leilão 14/12/2026 Horário 14:00 Anterior Lotes Próximo Navegar Visitas 210 Curtidas 0 ABERTO Condições de venda Edital / Anúncio Catálogo do leilão Como participar 1º Leilão: 14/12/2026, a partir das 14h00. Lance mínimo: R$ 526.229,46 2º Leilão: 17/12/2026, a partir das 14h00. Lance mínimo: R$ 344.012,42 (caso não seja arrematado no 1º leilão) Condição de pagamento: à vista, mais comissão de 5% ao Leiloeiro. Endereço: Rua Luiz Facchini, 118, Casa 03, Bairro Taboão - Rio do Sul/SC Descrição completa: Rio do Sul-SC. Bairro Taboão. Rua Luiz Facchini, 118. Condomínio Residencial Solarium II. Casa 03 (1º e 2º pav.), c/ uma vaga de garagem descoberta. Áreas privs.: terr. 107,43m² e constr. 108,72m². Matr. 69.469 do RI local. Obs.: O vendedor providenciará, sem prazo determinado, a baixa da Penhora constante na Av. 4 da citada matrícula. Ocupada. (AF). (Cód. do imóvel 25919). Informações importantes: Fotos Meramente Ilustrativas; 5% referente à comissão do leiloeiro acrescido ao valor da arrematação; Abertura p/ lances: 07/12/2026 14:00 Leiloeiro: Sérgio Villa Nova de Freitas Modalidade: SOMENTE ONLINE Local do leilão: INTERNET (São Paulo/SP) Arquivos: Matrícula Edital Leia atentamente as condições antes de participar do leilão: 1º Leilão: 14/12/2026, a partir das 14h00. Lance mínimo: R$ 526.229,46 2º Leilão: 17/12/2026, a partir das 14h00. Lance mínimo: R$ 344.012,42 (caso não seja arrematado no 1º leilão) Condição de pagamento: à vista, mais comissão de 5% ao Leiloeiro. R$ 526.229,46 Lance Mínimo R$ 20.000,00 Incremento Mínimo Maior lance: Aguardando lances Encerramento prev.: 14/12/2026 14:08:00 Restando: 15 dia(s) e 05h 53m 23s ABERTO PARA LANCES Área de lances Efetuar Login Praça da Liberdade, 130 - 15º andar - Liberdade - São Paulo/SP - CEP: 01503-010 - Fone: (11) 3117-1000 Atendimento presencial de segunda a sexta das 09:00 às 16:30. Atendimento Cadastro Telefone: (11) 3117-1000 - Ramais: 132, 133 e 134 online@freitasleiloeiro.com.br Pagamento e Emissão de Nota de Venda de Veículos Telefone / WhatsApp: (11) 3117-1006 pagamento@freitasleiloeiro.com.br Documentos de Veículos Telefone: (11) 3117-1005 documentacao@freitasleiloeiro.com.br Atendimento Imóveis Telefone: (11) 3117-1001 sac@freitasleiloeiro.com.br Esclarecimentos de dúvidas Veículos: contato@freitasleiloeiro.com.br Imóveis: sac@freitasleiloeiro.com.br Serviços Consultar documentos de Veículos Emissão de nota de venda Informações Como funciona Dúvidas Newsletter Comunicado Detran nº 07/2014 Privacidade Política de Privacidade Política de Cookies Aplic"
+        "raw_text": "017 18/01/2027 12:00 Rio do Sul-SC. Bairro Taboão. Rua Luiz Facchini, 118. Condomínio Residencial Sol... R$ 262.000,00 Lance Mínimo RIO DO SUL/SC EM LOTEAMENTO Início Agenda Organização Cadastre-se Contato Serviços Login LEILÃO \"ON-LINE\" - 24 IMÓVEIS - BANCO BRADESCO S/A Casa | Rio do Sul/SC Favoritar Ver Favoritos Previous Next Lote 017 Data do Leilão 18/01/2027 Horário 12:00 Anterior Lotes Próximo Navegar Visitas 16 Curtidas 0 EM LOTEAMENTO Condições de venda Edital / Anúncio Catálogo do leilão Como participar Endereço: Rua Luiz Facchini, 118, Casa 03, Bairro Taboão - Rio do Sul/SC Descrição completa: Rio do Sul-SC. Bairro Taboão. Rua Luiz Facchini, 118. Condomínio Residencial Solarium II. Casa 03 (1º e 2º pav.), c/ uma vaga de garagem descoberta. Áreas privs.: terr. 107,43m² e constr. 108,72m². Matr. 69.469 do RI local. Obs.: O vendedor providenciará, sem prazo determinado, a baixa da Penhora constante na Av. 4 da citada matrícula. Ocupada. (AF). (Cód. do imóvel 25919). Clique aqui para simular o pagamento parcelado Informações importantes: Fotos Meramente Ilustrativas; 5% referente à comissão do leiloeiro acrescido ao valor da arrematação; Abertura p/ lances: 05/01/2027 12:00 Leiloeiro: Sérgio Villa Nova de Freitas Modalidade: SOMENTE ONLINE Local do leilão: INTERNET (São Paulo/SP) Arquivos: Matrícula Edital Leia atentamente as condições antes de participar do leilão: CONDIÇÕES DE PAGAMENTO PARA ESTE IMÓVEL: Sobre o valor do arremate, incorrerá a comissão de 5% ao leiloeiro a ser pago pelo arrematante. 1) Para os imóveis arrematados por qualquer valor, com pagamento à vista, será concedido desconto de 10%. 2) Parcelamento: • Sinal Mínimo de 25% e o Saldo restante em até 12 parcelas mensais, iguais, consecutivas e sem acréscimos. • Arrematado por valor superior a R$ 100.000,00 – sinal mínimo de 30% e o saldo restante a ser acrescido mensalmente da taxa de juros efetiva de 12% a.a., calculada pelo sistema de amortização Tabela Price e correção mensal pelo índice geral de preços de mercado IGP-M, se positivo, a ser pago em 36 ou 48 parcelas mensais. Obs.: Sem uso do FGTS. R$ 262.000,00 Lance Mínimo R$ 5.000,00 Incremento Mínimo Maior lance: Aguardando lances Encerramento prev.: 18/01/2027 12:34:00 Restando: 18 dia(s) e 03h 38m 19s EM LOTEAMENTO Área de lances Efetuar Login Praça da Liberdade, 130 - 15º andar - Liberdade - São Paulo/SP - CEP: 01503-010 - Fone: (11) 3117-1000 Atendimento presencial de segunda a sexta das 09:00 às 16:30. Atendimento Cadastro Telefone: (11) 3117-1000 - Ramais: 132, 133 e 134 online@freitasleiloeiro.com.br Pagamento e Emissão de Nota de Venda de Veículos Telefone / WhatsApp: (11) 3117-1006 pagamento@freitasleiloeiro.com.br Documentos de Veículos Telefone: (11) 3117-1005 documentacao@freitasleiloeiro.com.br Atendimento Imóveis Telefone: (11) 3117-1001 sac@freitasleiloeiro.com.br Esclarecimentos de dúvidas Veículos: contato@freitasleiloeiro.com.br Imóveis: sac@freitasleiloeiro.com.br Serviços Consultar documentos de Ve",
+        "source_listing_urls": [
+          "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8165&loteNumero=4",
+          "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8260&loteNumero=17"
+        ],
+        "identity_review": "Mesma Casa 03, Rua Luiz Facchini 118, matrícula 69.469, código 25919; novo leilão 8260/lote017. Abertura05/01 não é data de praça; praça desconhecida. Metadados e fotos anteriores preservados."
       },
       "newly_discovered_at": "2026-11-29T08:18:34-03:00"
     },
@@ -16196,8 +16214,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.26,
-      "finished_at": "2026-12-30T15:20:05-03:00"
+      "duration_seconds": 0.25,
+      "finished_at": "2026-12-31T08:17:43-03:00"
     },
     {
       "source_id": "caixa",
@@ -16217,8 +16235,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.53,
-      "finished_at": "2026-12-30T15:20:08-03:00"
+      "duration_seconds": 3.27,
+      "finished_at": "2026-12-31T08:17:46-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -16238,9 +16256,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 33.8,
-      "finished_at": "2026-12-30T15:20:42-03:00",
-      "last_success_at": "2026-12-30T15:20:42-03:00"
+      "duration_seconds": 36.12,
+      "finished_at": "2026-12-31T08:34:14-03:00",
+      "last_success_at": "2026-12-31T08:34:14-03:00"
     },
     {
       "source_id": "superbid",
@@ -16260,8 +16278,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.23,
-      "finished_at": "2026-12-30T15:20:42-03:00"
+      "duration_seconds": 0.44,
+      "finished_at": "2026-12-31T08:34:14-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -16281,8 +16299,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.24,
-      "finished_at": "2026-12-30T15:20:43-03:00"
+      "duration_seconds": 0.42,
+      "finished_at": "2026-12-31T08:34:15-03:00"
     },
     {
       "source_id": "duarte",
@@ -16302,17 +16320,17 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 12.43,
-      "finished_at": "2026-12-30T15:20:55-03:00",
-      "last_success_at": "2026-12-30T15:20:55-03:00"
+      "duration_seconds": 19.78,
+      "finished_at": "2026-12-31T08:41:25-03:00",
+      "last_success_at": "2026-12-31T08:41:25-03:00"
     },
     {
       "source_id": "zampieri",
       "name": "Zampieri Leiloeiro",
-      "status": "success",
-      "pages_read": 1,
+      "status": "failed",
+      "pages_read": 0,
       "listings_found": 0,
-      "error": null,
+      "error": "Página carregada, mas o formato dos resultados ainda não foi reconhecido.",
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
@@ -16324,9 +16342,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.61,
-      "finished_at": "2026-12-30T15:21:01-03:00",
-      "last_success_at": "2026-12-30T15:21:01-03:00"
+      "duration_seconds": 1.49,
+      "finished_at": "2026-12-31T08:41:27-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -16346,16 +16363,16 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.76,
-      "finished_at": "2026-12-30T15:21:04-03:00",
-      "last_success_at": "2026-12-30T15:21:04-03:00"
+      "duration_seconds": 5.95,
+      "finished_at": "2026-12-31T08:55:29-03:00",
+      "last_success_at": "2026-12-31T08:55:29-03:00"
     },
     {
       "source_id": "freitas",
       "name": "Freitas Leiloeiro",
       "status": "partial",
       "pages_read": 2,
-      "listings_found": 2,
+      "listings_found": 3,
       "error": "A paginação repetiu a mesma página; a fonte não avançou para novos resultados.",
       "listings_by_city": {
         "Joinville": 0,
@@ -16365,12 +16382,12 @@
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
-        "Rio do Sul": 0,
+        "Rio do Sul": 1,
         "São Francisco do Sul": 2
       },
-      "duration_seconds": 10.75,
-      "finished_at": "2026-12-30T15:21:14-03:00",
-      "last_success_at": "2026-12-30T15:21:14-03:00"
+      "duration_seconds": 14.78,
+      "finished_at": "2026-12-31T08:55:44-03:00",
+      "last_success_at": "2026-12-31T08:55:44-03:00"
     },
     {
       "source_id": "comprei",
@@ -16390,8 +16407,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.09,
-      "finished_at": "2026-12-30T15:21:16-03:00"
+      "duration_seconds": 1.1,
+      "finished_at": "2026-12-31T08:55:45-03:00"
     },
     {
       "source_id": "sampaio",
@@ -16411,9 +16428,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.44,
-      "finished_at": "2026-12-30T15:21:21-03:00",
-      "last_success_at": "2026-12-30T15:21:21-03:00"
+      "duration_seconds": 5.39,
+      "finished_at": "2026-12-31T08:55:50-03:00",
+      "last_success_at": "2026-12-31T08:55:50-03:00"
     },
     {
       "source_id": "machado",
@@ -16433,30 +16450,30 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.33,
-      "finished_at": "2026-12-30T15:21:22-03:00"
+      "duration_seconds": 0.27,
+      "finished_at": "2026-12-31T08:55:51-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
       "status": "partial",
-      "pages_read": 12,
-      "listings_found": 129,
-      "error": "Balneário Piçarras: Página carregada, mas o formato dos resultados ainda não foi reconhecido.",
+      "pages_read": 6,
+      "listings_found": 50,
+      "error": "Joinville: Falha ao abrir a fonte: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://hasta.com.br/leiloes/sc/joinville\", waiting until \"domcontentloaded\"\n; Balneário Piçarras: Falha ao abrir a fonte: Page.goto: net::ERR_NETWORK_CHANGED at https://hasta.com.br/leiloes/sc/balneario-picarras\nCall log:\n  - navigating to \"https://hasta.com.br/leiloes/sc/balneario-picarras\", waiting until \"domcontentloaded\"\n; Barra Velha: Falha ao abrir a fonte: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://hasta.com.br/leiloes/sc/barra-velha\", waiting until \"domcontentloaded\"\n; Penha: Falha ao abrir a fonte: Page.goto: net::ERR_NETWORK_CHANGED at https://hasta.com.br/leiloes/sc/penha\nCall log:\n  - navigating to \"https://hasta.com.br/leiloes/sc/penha\", waiting until \"domcontentloaded\"\n",
       "listings_by_city": {
-        "Joinville": 68,
+        "Joinville": 0,
         "Balneário Camboriú": 22,
-        "Itapema": 10,
+        "Itapema": 11,
         "Balneário Piçarras": 0,
-        "Barra Velha": 5,
-        "Penha": 6,
+        "Barra Velha": 0,
+        "Penha": 0,
         "Navegantes": 1,
         "Rio do Sul": 12,
-        "São Francisco do Sul": 5
+        "São Francisco do Sul": 4
       },
-      "duration_seconds": 509.85,
-      "finished_at": "2026-12-30T15:46:05-03:00",
-      "last_success_at": "2026-12-30T15:46:05-03:00"
+      "duration_seconds": 237.05,
+      "finished_at": "2026-12-31T11:19:10-03:00",
+      "last_success_at": "2026-12-31T11:19:10-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -16476,31 +16493,31 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 33.51,
-      "finished_at": "2026-12-30T15:46:39-03:00",
-      "last_success_at": "2026-12-30T15:46:39-03:00"
+      "duration_seconds": 40.9,
+      "finished_at": "2026-12-31T11:49:18-03:00",
+      "last_success_at": "2026-12-31T11:49:18-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
       "name": "Leiloeiro Público",
       "status": "success",
-      "pages_read": 7,
-      "listings_found": 5,
+      "pages_read": 6,
+      "listings_found": 0,
       "error": null,
       "listings_by_city": {
-        "Joinville": 3,
-        "Balneário Camboriú": 1,
+        "Joinville": 0,
+        "Balneário Camboriú": 0,
         "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
-        "Penha": 1,
+        "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.75,
-      "finished_at": "2026-12-30T15:46:55-03:00",
-      "last_success_at": "2026-12-30T15:46:55-03:00"
+      "duration_seconds": 11.73,
+      "finished_at": "2026-12-31T11:49:30-03:00",
+      "last_success_at": "2026-12-31T11:49:30-03:00"
     },
     {
       "source_id": "donizette",
@@ -16520,9 +16537,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.57,
-      "finished_at": "2026-12-30T15:47:12-03:00",
-      "last_success_at": "2026-12-30T15:47:12-03:00"
+      "duration_seconds": 20.74,
+      "finished_at": "2026-12-31T11:56:02-03:00",
+      "last_success_at": "2026-12-31T11:56:02-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -16542,19 +16559,19 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.21,
-      "finished_at": "2026-12-30T15:47:12-03:00"
+      "duration_seconds": 0.79,
+      "finished_at": "2026-12-31T11:56:03-03:00"
     },
     {
       "source_id": "central_sul",
       "name": "Central Sul de Leilões",
-      "status": "success",
+      "status": "partial",
       "pages_read": 1,
-      "listings_found": 2,
-      "error": null,
+      "listings_found": 1,
+      "error": "Alguns anúncios não puderam ser abertos: Locator.evaluate: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"app-lot-details\")\n",
       "listings_by_city": {
         "Joinville": 0,
-        "Balneário Camboriú": 2,
+        "Balneário Camboriú": 1,
         "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
@@ -16563,17 +16580,39 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.22,
-      "finished_at": "2026-12-30T15:47:23-03:00",
-      "last_success_at": "2026-12-30T15:47:23-03:00"
+      "duration_seconds": 40.56,
+      "finished_at": "2026-12-31T12:11:55-03:00",
+      "last_success_at": "2026-12-31T12:11:55-03:00"
     },
     {
       "source_id": "daux",
       "name": "Daux Leilões",
+      "status": "success",
+      "pages_read": 1,
+      "listings_found": 1,
+      "error": null,
+      "listings_by_city": {
+        "Joinville": 0,
+        "Balneário Camboriú": 0,
+        "Itapema": 0,
+        "Balneário Piçarras": 1,
+        "Barra Velha": 0,
+        "Penha": 0,
+        "Navegantes": 0,
+        "Rio do Sul": 0,
+        "São Francisco do Sul": 0
+      },
+      "duration_seconds": 16.84,
+      "finished_at": "2026-12-31T12:12:12-03:00",
+      "last_success_at": "2026-12-31T12:12:12-03:00"
+    },
+    {
+      "source_id": "baldissera",
+      "name": "Andréa Baldissera Leilões",
       "status": "failed",
       "pages_read": 0,
       "listings_found": 0,
-      "error": "Falha ao abrir a fonte: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.daux.com/agenda\", waiting until \"domcontentloaded\"\n",
+      "error": "Falha ao abrir a fonte: Locator.wait_for: Timeout 12000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"ABERTOS\", exact=True) to be visible\n",
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
@@ -16585,30 +16624,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 51.01,
-      "finished_at": "2026-12-30T15:48:14-03:00"
-    },
-    {
-      "source_id": "baldissera",
-      "name": "Andréa Baldissera Leilões",
-      "status": "success",
-      "pages_read": 1,
-      "listings_found": 2,
-      "error": null,
-      "listings_by_city": {
-        "Joinville": 0,
-        "Balneário Camboriú": 0,
-        "Itapema": 0,
-        "Balneário Piçarras": 2,
-        "Barra Velha": 0,
-        "Penha": 0,
-        "Navegantes": 0,
-        "Rio do Sul": 0,
-        "São Francisco do Sul": 0
-      },
-      "duration_seconds": 15.86,
-      "finished_at": "2026-12-30T15:48:30-03:00",
-      "last_success_at": "2026-12-30T15:48:30-03:00"
+      "duration_seconds": 14.51,
+      "finished_at": "2026-12-31T12:22:32-03:00"
     },
     {
       "source_id": "junkes",
@@ -16629,7 +16646,7 @@
         "São Francisco do Sul": 0
       },
       "duration_seconds": 0.23,
-      "finished_at": "2026-12-30T15:48:30-03:00"
+      "finished_at": "2026-12-31T12:22:32-03:00"
     },
     {
       "source_id": "damiani",
@@ -16649,9 +16666,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 12.18,
-      "finished_at": "2026-12-30T15:48:42-03:00",
-      "last_success_at": "2026-12-30T15:48:42-03:00"
+      "duration_seconds": 11.41,
+      "finished_at": "2026-12-31T12:22:46-03:00",
+      "last_success_at": "2026-12-31T12:22:46-03:00"
     },
     {
       "source_id": "delucca",
@@ -16671,8 +16688,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.49,
-      "finished_at": "2026-12-30T15:48:44-03:00"
+      "duration_seconds": 1.52,
+      "finished_at": "2026-12-31T12:22:47-03:00"
     },
     {
       "source_id": "je",
@@ -16692,9 +16709,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 35.64,
-      "finished_at": "2026-12-30T15:49:19-03:00",
-      "last_success_at": "2026-12-30T15:49:19-03:00"
+      "duration_seconds": 39.42,
+      "finished_at": "2026-12-31T12:47:09-03:00",
+      "last_success_at": "2026-12-31T12:47:09-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -16714,8 +16731,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.23,
-      "finished_at": "2026-12-30T15:49:20-03:00"
+      "duration_seconds": 0.26,
+      "finished_at": "2026-12-31T12:47:09-03:00"
     },
     {
       "source_id": "capta",
@@ -16735,9 +16752,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 9.85,
-      "finished_at": "2026-12-30T15:49:30-03:00",
-      "last_success_at": "2026-12-30T15:49:30-03:00"
+      "duration_seconds": 15.75,
+      "finished_at": "2026-12-31T12:47:25-03:00",
+      "last_success_at": "2026-12-31T12:47:25-03:00"
     }
   ]
 }

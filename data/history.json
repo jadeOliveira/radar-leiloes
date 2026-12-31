@@ -3357,6 +3357,129 @@
         }
       ],
       "detected_at": "2026-12-30T15:49:30-03:00"
+    },
+    {
+      "property_id": "fab48a7b0cf03bbd1b48",
+      "city": "Rio do Sul",
+      "source_ids": [
+        "freitas"
+      ],
+      "detected_at": "2026-12-31T12:47:25-03:00",
+      "changes": [
+        {
+          "field": "current_minimum_bid_brl",
+          "before": 526229.46,
+          "after": 262000.0
+        },
+        {
+          "field": "source_listing_price_brl",
+          "before": 526229.46,
+          "after": 262000.0
+        },
+        {
+          "field": "status",
+          "before": "active",
+          "after": "scheduled_unverified"
+        },
+        {
+          "field": "official_url",
+          "before": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8165&loteNumero=4",
+          "after": "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8260&loteNumero=17"
+        },
+        {
+          "field": "auction_lot",
+          "before": "004",
+          "after": "017"
+        },
+        {
+          "field": "edital_url",
+          "before": "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/edital/edital_8165.pdf",
+          "after": "https://cdn3.freitasleiloeiro.com.br/leiloes/8260/edital/edital_8260.pdf"
+        },
+        {
+          "field": "source_listing_ids",
+          "before": [
+            "004"
+          ],
+          "after": [
+            "004",
+            "017"
+          ]
+        },
+        {
+          "field": "source_listing_urls",
+          "before": [
+            "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8165&loteNumero=4"
+          ],
+          "after": [
+            "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8165&loteNumero=4",
+            "https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=8260&loteNumero=17"
+          ]
+        },
+        {
+          "field": "document_urls",
+          "before": [
+            "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/condicao/condicao_8165.pdf",
+            "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/edital/edital_8165.pdf",
+            "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/catalogo/catalogo_8165.pdf",
+            "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/matricula/004/matricula_004.pdf",
+            "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/edital/004/edital_004.pdf"
+          ],
+          "after": [
+            "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/condicao/condicao_8165.pdf",
+            "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/edital/edital_8165.pdf",
+            "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/catalogo/catalogo_8165.pdf",
+            "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/matricula/004/matricula_004.pdf",
+            "https://cdn3.freitasleiloeiro.com.br/leiloes/8165/edital/004/edital_004.pdf",
+            "https://cdn3.freitasleiloeiro.com.br/leiloes/8260/condicao/condicao_8260.pdf",
+            "https://cdn3.freitasleiloeiro.com.br/leiloes/8260/edital/edital_8260.pdf",
+            "https://cdn3.freitasleiloeiro.com.br/leiloes/8260/catalogo/catalogo_8260.pdf",
+            "https://cdn3.freitasleiloeiro.com.br/leiloes/8260/matricula/017/matricula_017.pdf"
+          ]
+        },
+        {
+          "field": "auction_events",
+          "before": [
+            {
+              "date": "2026-12-14",
+              "time": "14:00",
+              "minimum_bid_brl": 526229.46,
+              "stage": "first"
+            },
+            {
+              "date": "2026-12-17",
+              "time": "14:00",
+              "minimum_bid_brl": 344012.42,
+              "stage": "second"
+            }
+          ],
+          "after": [
+            {
+              "date": "2026-12-14",
+              "time": "14:00",
+              "minimum_bid_brl": 526229.46,
+              "stage": "first"
+            },
+            {
+              "date": "2026-12-17",
+              "time": "14:00",
+              "minimum_bid_brl": 344012.42,
+              "stage": "second"
+            },
+            {
+              "date": "2027-01-18",
+              "time": "12:00",
+              "minimum_bid_brl": 262000.0,
+              "stage": "unknown"
+            }
+          ]
+        },
+        {
+          "field": "payment_conditions",
+          "before": null,
+          "after": "Sobre o valor do arremate, incorrerá a comissão de 5% ao leiloeiro a ser pago pelo arrematante. 1) Para os imóveis arrematados por qualquer valor, com pagamento à vista, será concedido desconto de 10%. 2) Parcelamento: • Sinal Mínimo de 25% e o Saldo restante em até 12 parcelas mensais, iguais, consecutivas e sem acréscimos. • Arrematado por valor superior a R$ 100.000,00 – sinal mínimo de 30% e o saldo restante a ser acrescido mensalmente da taxa de juros efetiva de 12% a.a., calculada pelo sistema de amortização Tabela Price e correção mensal pelo índice geral de preços de mercado IGP-M, se positivo, a ser pago em 36 ou 48 parcelas mensais. Obs.: Sem uso do FGTS."
+        }
+      ]
     }
   ]
 }
