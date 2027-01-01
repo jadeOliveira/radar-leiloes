@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T18:25:31-03:00",
+  "checked_at": "2027-01-01T08:10:42-03:00",
   "total_listings": 189,
   "listings_with_images": 185,
   "recovered_ids": [],
@@ -11,10 +11,18 @@
   ],
   "errors": [
     {
-      "stage": "monitor.ensure_images",
-      "error": "BrowserType.launch: Timeout 180000ms exceeded. Recuperação não iniciou; fotos anteriores preservadas."
+      "id": "dff52e1a5cffa71ca249",
+      "source_url": "https://hasta.com.br/imovel/2459224-terreno-joinville-joinville-sc",
+      "error": "Fonte limitada (HTTP 429); acesso não contornado."
+    },
+    {
+      "id": "f4e1c13a5ed19c4f3fc5",
+      "source_url": "https://hasta.com.br/imovel/1109607-terreno-joinville-sc",
+      "error": "Fonte bloqueada nesta execução; sem novas tentativas."
     }
   ],
-  "status": "partial",
-  "validation_note": "Nenhuma foto alterada. Quatro anúncios sem foto verificável usam placeholder. Falha do navegador não impede publicação dos demais dados válidos."
+  "collection_total_listings": 194,
+  "recovery_candidates": [],
+  "validation_note": "Nenhuma recuperação na etapa ensure_images. Galerias e foto extraídas em observações inconsistentes foram isoladas; todas as fotos anteriores preservadas. Quatro anúncios usam placeholder.",
+  "status": "partial"
 }
