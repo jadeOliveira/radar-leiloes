@@ -149,7 +149,7 @@
   "isolated_observations": 9,
   "discovery_observations": 159,
   "tests": {
-    "python": 66,
+    "python": 67,
     "frontend": 5,
     "build": "passed",
     "photo_policy": "passed"

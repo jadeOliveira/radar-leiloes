@@ -119,6 +119,16 @@ class NationalDOMTests(unittest.TestCase):
         cards=adapter('freitas')._read_cards(self.page)
         self.assertEqual(len(cards),2)
         self.assertNotIn('Itajaí',cards[0]['text'])
+    def test_freitas_ajax_429_preserves_scanned_cards_and_stops_host(self):
+        html='''<body style="height:5000px"><div class="cardlote"><a href="https://www.freitasleiloeiro.com.br/Leiloes/LoteDetalhes?leilaoId=1&loteNumero=1">Casa Joinville/SC</a></div>
+        <script>let sent=false;window.addEventListener('scroll',()=>{if(!sent){sent=true;fetch('/Leiloes/PesquisarLotes?page=2')}})</script></body>'''
+        self.page.route('https://www.freitasleiloeiro.com.br/**',lambda route:route.fulfill(status=429,headers={'Retry-After':'120'},body='Too many requests') if '/PesquisarLotes' in route.request.url else route.fulfill(content_type='text/html',body=html))
+        self.page.goto('https://www.freitasleiloeiro.com.br/Leiloes/Pesquisar')
+        a=adapter('freitas');a._load_more(self.page)
+        self.assertEqual(a.blocked_http_status,429)
+        self.assertEqual(a.retry_after,'120')
+        self.assertEqual(len(a._read_cards(self.page)),1)
+        with self.assertRaises(SourceUnavailable):a._open(self.page,'https://www.freitasleiloeiro.com.br/another')
     def test_vip_favourite_and_share_links_do_not_hide_the_actual_lot(self):
         self.page.set_content('<div id="placeholder"><div class="card-anuncio"><a onclick="favourite()"></a><a href="https://twitter.com/share">Share</a><a href="https://www.leilaovip.com.br/evento/anuncio/terreno-itacolomi-26520">Terreno Balneário Piçarras/SC</a><img src="https://www.leilaovip.com.br/arquivos/produto-sem-imagem.png"></div></div>')
         cards=adapter('grupo_vip')._read_cards(self.page)

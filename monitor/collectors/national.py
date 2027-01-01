@@ -181,11 +181,16 @@ class FreitasAdapter(NationalAdapter):
             before = page.locator('.cardlote').count()
             if re.search(r'Nenhum lote localizado|N[aã]o foram localizados (?:mais )?lotes',page.locator('body').inner_text(),re.I):
                 break
-            page.evaluate('window.scrollTo(0, document.body.scrollHeight - 100)')
-            page.wait_for_timeout(100)
-            page.evaluate('window.scrollTo(0, document.body.scrollHeight)')
             try:
+                with page.expect_response(lambda r: urlsplit(r.url).path.casefold() == '/leiloes/pesquisarlotes',timeout=15000) as pending:
+                    page.evaluate('window.scrollTo(0, document.body.scrollHeight - 100)')
+                    page.wait_for_timeout(100)
+                    page.evaluate('window.scrollTo(0, document.body.scrollHeight)')
+                self.check_response(pending.value)
                 page.wait_for_function("(n) => document.querySelectorAll('.cardlote').length > n || /Não foram localizados (?:mais )?lotes|Nenhum lote localizado/i.test(document.body.innerText)",arg=before,timeout=15000)
+            except SourceUnavailable as error:
+                self.catalogue_error=str(error)
+                break
             except PlaywrightError:
                 self.catalogue_error='Paginação Freitas não confirmou o fim dos resultados; anúncios já lidos preservados.'
                 break
