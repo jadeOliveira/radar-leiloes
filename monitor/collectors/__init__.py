@@ -12,6 +12,8 @@ from .hasta import HastaAdapter
 from .hasta_publica import HastaPublicaAdapter
 from .leiloeiro_publico import LeiloeiroPublicoAdapter
 from .mega_leiloes import MegaLeiloesAdapter
+from .national import GrupoVIPAdapter
+from .discovery import SpyAdapter, LeilaoBrasilAdapter
 from .portalzuk import PortalZukAdapter
 from .seu_imovel_bb import SeuImovelBBAdapter
 from .sampaio import SampaioAdapter
@@ -19,6 +21,9 @@ from .superbid import SuperbidAdapter
 from .zampieri import ZampieriAdapter
 
 ADAPTERS = {
+    "grupo_vip": GrupoVIPAdapter,
+    "spy": SpyAdapter,
+    "leilao_brasil": LeilaoBrasilAdapter,
     "je": JEAdapter,
     "brasil_sul": BrasilSulAdapter,
     "capta": CaptaAdapter,

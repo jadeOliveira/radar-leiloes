@@ -40,9 +40,10 @@
       "name": "Mega Leilões",
       "enabled": true,
       "adapter": "mega_leiloes",
-      "url": "https://www.megaleiloes.com.br/imoveis/sc?ordem=padrao&pagina={page}",
+      "url": "https://www.megaleiloes.com.br/imoveis/sc?ordem=padrao",
       "host": "www.megaleiloes.com.br",
-      "path_pattern": "/imoveis/(?!sc(?:/|$))"
+      "path_pattern": "/imoveis/(?!sc(?:/|$))",
+      "listing_id_pattern": "-([XJxj]\\d+)$"
     },
     {
       "id": "superbid",
@@ -96,7 +97,7 @@
       "name": "Freitas Leiloeiro",
       "enabled": true,
       "adapter": "freitas",
-      "url": "https://www.freitasleiloeiro.com.br/leiloes/pesquisar?categoria=2&estado=SC&pg={page}",
+      "url": "https://www.freitasleiloeiro.com.br/Leiloes/Pesquisar?Categoria=2&Estado=SC",
       "host": "www.freitasleiloeiro.com.br",
       "path_pattern": "/Leiloes/LoteDetalhes"
     },
@@ -268,6 +269,45 @@
       "enabled": true,
       "adapter": "capta",
       "is_aggregator": true
+    },
+    {
+      "id": "grupo_vip",
+      "name": "Grupo VIP / Leilão VIP",
+      "enabled": true,
+      "adapter": "grupo_vip",
+      "url": "https://www.leilaovip.com.br/",
+      "host": "www.leilaovip.com.br",
+      "path_pattern": "/evento/anuncio/[^/]+-\\d+$",
+      "listing_id_pattern": "-(\\d+)$",
+      "skip_detail": true,
+      "verification_scope": "official_catalogue",
+      "notes": "Catálogo oficial completo de SC; detalhe pode exigir acesso adicional. Campos ausentes permanecem null."
+    },
+    {
+      "id": "spy",
+      "name": "Spy Leilões — descoberta complementar",
+      "enabled": true,
+      "adapter": "spy",
+      "url": "https://spyleiloes.com.br/imoveis-leilao/sc/{city_slug}",
+      "host": "spyleiloes.com.br",
+      "path_pattern": "/leilao/\\d+/",
+      "listing_id_pattern": "/leilao/(\\d+)/",
+      "skip_detail": true,
+      "is_aggregator": true,
+      "discovery_only": true
+    },
+    {
+      "id": "leilao_brasil",
+      "name": "Leilão Brasil",
+      "enabled": true,
+      "adapter": "leilao_brasil",
+      "url": "https://www.leilaobrasil.com.br/buscador?uf=SC",
+      "host": "www.leilaobrasil.com.br",
+      "path_pattern": "/eventos/leilao/[^/]+/lote/\\d+/",
+      "listing_id_pattern": "/lote/(\\d+)/"
     }
+  ],
+  "priority_cities": [
+    "Balneário Piçarras"
   ]
 }

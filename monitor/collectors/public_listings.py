@@ -11,6 +11,10 @@ from ..normalization import money
 
 
 class PublicListingsAdapter(SiteAdapter):
+    def listing_id(self, href):
+        match = re.search(self.config['listing_id_pattern'], urlsplit(href).path)
+        return match.group(1) if match else None
+
     def _read_cards(self, page):
         # Read each lot container, rather than climbing from an empty image link
         # to an enclosing grid containing several unrelated properties.
@@ -37,10 +41,9 @@ class PublicListingsAdapter(SiteAdapter):
             return None
         # The canonical lot URL is stronger than generic headings and extracted
         # addresses. Do not create identities from navigation or auction numbers.
-        match = re.search(self.config['listing_id_pattern'], urlsplit(href).path)
-        if not match:
+        listing_id = self.listing_id(href)
+        if not listing_id:
             return None
-        listing_id = match.group(1)
         item['id'] = hashlib.sha256(f"source:{self.config['id']}:{listing_id}".encode()).hexdigest()[:20]
         item['source_listing_ids'] = [listing_id]
         # These fields need source-specific evidence; the generic parser can

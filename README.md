@@ -76,3 +76,13 @@ O monitor passa a 26 fontes: JE Leilões e Brasil Sul Leilões entram como porta
 ### Itapema — 07/12/2026
 
 Itapema integra as cidades monitoradas diariamente, totalizando nove municípios. O filtro de cidades também considera a configuração atual, inclusive antes da primeira descoberta. Meia Praia em Itapema e Meia Praia em Navegantes permanecem vinculadas aos respectivos municípios, conforme a fonte de cada anúncio.
+
+### Cobertura nacional e prioridade de Piçarras — 01/01/2027
+
+São 29 fontes habilitadas. Grupo VIP / Leilão VIP e Leilão Brasil entram como fontes nacionais originais. A descoberta complementar pela Spy percorre as cidades configuradas, começando por Balneário Piçarras; seus candidatos ficam no relatório até confirmação no original e não criam cards automaticamente. A localização do imóvel determina o escopo, independentemente do estado do leiloeiro. O título “Penha” em São Paulo e a comarca de Balneário Piçarras não bastam para classificar o município de um imóvel.
+
+O VIP usa a busca pública de imóveis em SC e percorre todas as páginas antes do filtro municipal. A confirmação pelo catálogo oficial fica identificada em `provenance.confirmation_level`; campos disponíveis somente em detalhes bloqueados permanecem nulos. As duas praças são preservadas, sem converter o valor de uma delas em avaliação nem presumir que o menor valor é o lance atual. A Freitas lê o catálogo com rolagem até o fim explícito e separa lance mínimo, incremento, abertura e horário do leilão. A Mega respeita a última página declarada e exclui outros lotes e textos jurídicos genéricos da extração. A De Lucca registra catálogo vazio quando o próprio site informa zero imóveis.
+
+IDs novos usam o identificador estável do lote na fonte; aliases de URL, código e matrícula conciliam anúncios conhecidos sem trocar seus IDs ou datas de descoberta. Divergências de matrícula/unidade e possíveis duplicatas ficam isoladas para revisão. Semelhança de preço/endereço serve para suspender a criação de um candidato, nunca para mesclar automaticamente imóveis. Frações de multipropriedade são identificadas no título e na identidade da cota, evitando tratá-las como o apartamento inteiro. O histórico existente não é consolidado durante a indexação.
+
+Ao receber HTTP 401, 403 ou 429, o adaptador interrompe novas consultas ao mesmo host e registra o código e o `Retry-After`, quando fornecido. CAPTCHA também interrompe o acesso. Não há rotação de IP, proxy ou tentativa de contorno. O catálogo já lido pode ser preservado como parcial; cidades e páginas restantes ficam pendentes para uma execução futura. Os testes de integração dessas correções consultam apenas as fontes alteradas e não repetem a coleta diária completa.

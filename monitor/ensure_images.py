@@ -56,6 +56,10 @@ def main() -> int:
                 blocked_hosts.add(host)
                 raise
             gallery_sources = {
+                'leilaovip.com.br': 'grupo_vip',
+                'leilaobrasil.com.br': 'leilao_brasil',
+                'megaleiloes.com.br': 'mega_leiloes',
+                'freitasleiloeiro.com.br': 'freitas',
                 'jeleiloes.com.br': 'je',
                 'brasilsulleiloes.com.br': 'brasil_sul',
                 'captaleiloes.com.br': 'capta',

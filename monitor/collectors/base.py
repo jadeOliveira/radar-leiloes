@@ -3,7 +3,8 @@ from __future__ import annotations
 import json
 import re
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
+from email.utils import parsedate_to_datetime
 from typing import Any
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
@@ -16,6 +17,16 @@ from ..normalization import canonical_property_type, fold, has_card_details, par
 
 class SourceUnavailable(RuntimeError):
     pass
+
+
+def retry_deadline(value, current):
+    if not value:
+        return None
+    try:
+        deadline=current+timedelta(seconds=max(0,int(value))) if value.isdigit() else parsedate_to_datetime(value)
+        return deadline.astimezone(current.tzinfo).isoformat(timespec='seconds')
+    except (ValueError,TypeError,OverflowError):
+        return None
 
 
 class SiteAdapter:
@@ -44,18 +55,35 @@ class SiteAdapter:
         expected = self.config["host"].casefold().removeprefix("www.")
         return actual == expected
 
+    def check_response(self, response):
+        if response and response.status in (401,403,429):
+            self.blocked_http_status=response.status
+            self.retry_after=response.headers.get('retry-after')
+            self.retry_not_before=retry_deadline(self.retry_after,datetime.now(ZoneInfo(self.timezone)))
+            message=f'Fonte limitada (HTTP {response.status}); acesso não contornado.'
+            if self.retry_after:
+                message+=f' Retry-After: {self.retry_after}.'
+            host=urlparse(response.url).hostname
+            self._blocked_hosts={**getattr(self,'_blocked_hosts',{}),host:message+' Demais consultas ao host adiadas.'}
+            raise SourceUnavailable(message)
+
     def _open(self, page, url: str) -> None:
+        host = urlparse(url).hostname
+        blocked = getattr(self, '_blocked_hosts', {})
+        if host in blocked:
+            raise SourceUnavailable(blocked[host])
         last_error = None
         for attempt in range(2):
             try:
                 response = page.goto(url, wait_until="domcontentloaded", timeout=self.timeout_ms)
-                if response and response.status in (401, 403, 429):
-                    raise SourceUnavailable(f"Fonte limitada (HTTP {response.status}); acesso não contornado.")
+                self.check_response(response)
                 page.wait_for_timeout(900)
                 title = page.title().casefold()
                 body = page.locator("body").inner_text(timeout=5000)
                 if any(marker in title for marker in ("attention required", "access denied", "captcha", "cloudflare")) or any(marker in body[:2500].casefold() for marker in ("verify you are human", "captcha challenge", "access denied", "cloudflare")):
-                    raise SourceUnavailable("Bloqueio/CAPTCHA detectado; a fonte não foi contornada.")
+                    message="Bloqueio/CAPTCHA detectado; a fonte não foi contornada."
+                    self._blocked_hosts={**getattr(self,'_blocked_hosts',{}),host:message}
+                    raise SourceUnavailable(message)
                 self.prepare(page)
                 return
             except SourceUnavailable:
@@ -143,6 +171,12 @@ class SiteAdapter:
     def listing_images(self, page):
         return extract_property_images(page, self.config["id"])
 
+    def empty_catalogue(self, page, body):
+        return bool(re.search(r"nenhum(?:a)?\s+(?:im[oó]vel|resultado|lote|an[uú]ncio)|n[aã]o encontramos|sem oportunidades|nenhum lote localizado", body, re.I))
+
+    def catalogue_complete(self, page, body):
+        return False
+
     def collect(self, page) -> tuple[list[dict[str, Any]], dict[str, Any]]:
         started = time.monotonic()
         seen_urls: set[str] = set()
@@ -166,12 +200,13 @@ class SiteAdapter:
             try:
                 self._open(page, url)
                 self._load_more(page)
+                error = error or getattr(self, 'catalogue_error', None)
                 cards = self._read_cards(page)
                 next_url = self._next_page_url(page)
                 dynamic_next_url = next_url
                 body = page.locator("body").inner_text(timeout=5000)
                 if not cards:
-                    if re.search(r"nenhum(?:a)?\s+(?:im[oó]vel|resultado|lote|an[uú]ncio)|n[aã]o encontramos|sem oportunidades", body, re.I):
+                    if self.empty_catalogue(page, body):
                         pages_ok += 1
                         break
                     if next_url and next_url not in visited_pages:
@@ -193,6 +228,7 @@ class SiteAdapter:
                 last_page_signature = page_signature
                 seen_urls.update(item["href"] for item in new_urls)
                 pages_ok += 1
+                catalogue_complete = self.catalogue_complete(page, body)
                 for card in new_urls:
                     combined = card["text"]
                     # Search pagination already captured every card on this page.
@@ -200,7 +236,7 @@ class SiteAdapter:
                     # identify a different city; cards with unknown city still
                     # get a detail lookup in case it supplies the location.
                     has_explicit_state = bool(re.search(r"(?:/|,|-)\s*(?:AC|AL|AP|AM|BA|CE|DF|ES|GO|MA|MT|MS|MG|PA|PB|PR|PE|PI|RJ|RN|RS|RO|RR|SC|SP|SE|TO)\b", combined, re.I))
-                    matches_city = any(fold(city) in fold(combined) for city in self.cities)
+                    matches_city = any(fold(city) in fold(combined) or (city == 'Balneário Piçarras' and 'picarras' in fold(combined)) for city in self.cities)
                     if has_explicit_state and not matches_city:
                         continue
                     captured_at = datetime.now(ZoneInfo(self.timezone)).isoformat(timespec="seconds")
@@ -242,6 +278,7 @@ class SiteAdapter:
                         if not has_card_details(item):
                             discarded_empty_cards += 1
                             continue
+                        detail_links = [link for link in detail_links if not re.search(r"privacidade|privacy|cookie|adoptprodstorage", link['url'] + ' ' + link['text'], re.I)]
                         item["document_urls"] = list(dict.fromkeys(link["url"] for link in detail_links))
                         item["image_urls"] = detail_images
                         item["edital_url"] = next((link["url"] for link in detail_links if "edital" in link["text"].casefold()), None)
@@ -249,6 +286,8 @@ class SiteAdapter:
                             item["field_verification"]["edital_url"] = "verified"
                         properties[item["id"]] = item
                 dynamic_next_url = next_url
+                if catalogue_complete:
+                    break
             except SourceUnavailable as exception:
                 error = str(exception)
                 break
@@ -272,6 +311,9 @@ class SiteAdapter:
             "pages_read": pages_ok, "listings_found": len(properties), "error": error,
             "listings_by_city": {city: sum(1 for item in properties.values() if item["city"] == city) for city in self.cities},
             "duration_seconds": round(time.monotonic() - started, 2),
+            "blocked_http_status": getattr(self, 'blocked_http_status', None),
+            "retry_after": getattr(self, 'retry_after', None),
+            "retry_not_before":getattr(self,'retry_not_before',None),
         }
         print(json.dumps({"event": "source_result", **summary}, ensure_ascii=False))
         return list(properties.values()), summary

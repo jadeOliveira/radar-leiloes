@@ -5,7 +5,7 @@ import re
 import unicodedata
 from datetime import datetime
 from typing import Any
-from urllib.parse import parse_qs, urlparse
+from urllib.parse import parse_qs, parse_qsl, urlencode, urlparse
 
 
 def fold(value: str) -> str:
@@ -56,6 +56,17 @@ def _listing_identity_keys(item: dict[str, Any]) -> list[str]:
     for listing_url in dict.fromkeys(url for url in urls if url):
         parsed = urlparse(listing_url)
         host = (parsed.hostname or "").casefold().removeprefix("www.")
+        if parsed.scheme == 'https' and host:
+            query=urlencode(sorted((k,v) for k,v in parse_qsl(parsed.query) if not k.casefold().startswith('utm_')))
+            keys.append(f"listing-url:{host}:{parsed.path.rstrip('/')}:{query}")
+        if host == 'megaleiloes.com.br':
+            code=re.search(r'-([xj]\d+)$',parsed.path,re.I)
+            if code:
+                keys.append(f'source-listing:mega_leiloes:{code[1].upper()}')
+        if host == 'leilaovip.com.br':
+            code=re.search(r'/evento/anuncio/[^/]+-(\d+)$',parsed.path)
+            if code:
+                keys.append(f'source-listing:grupo_vip:{code[1]}')
         if host == "leiloeiropublico.com.br" and parsed.path.casefold().endswith("/detalhelote.aspx"):
             query = parse_qs(parsed.query)
             auction = (query.get("Leilao") or [None])[0]
@@ -107,7 +118,8 @@ def identity_keys(item: dict[str, Any]) -> list[str]:
     registry = re.sub(r"\D", "", str(item.get("registry_number") or ""))
     address = fold(item.get("address") or "")
     if registry:
-        keys.append(f"registry:{fold(item.get('city') or '')}:{registry}")
+        suffix=f":fraction:{item['ownership_fraction']}" if item.get('ownership_fraction') else ''
+        keys.append(f"registry:{fold(item.get('city') or '')}:{registry}{suffix}")
     if address:
         keys.append(f"address:{fold(item.get('city') or '')}:{address}")
     if item.get("id"):
@@ -244,7 +256,7 @@ def parse_item(source: dict[str, Any], href: str, text: str, cities: list[str], 
     modality = "judicial" if "judicial" in normalized else "extrajudicial" if "extrajudicial" in normalized or "fiduciaria" in normalized else None
     id_match = first(r"(?:\b(?:c[oó]d(?:igo)?\.?\s*(?:do im[oó]vel)?|lote|item)\b|\bn[º°])\s*[:#]?\s*([a-z0-9-]{3,})", text)
     normalized_address = fold(street or "")
-    identity_basis = f"matricula:{registry}" if registry else f"address:{fold(city)}:{normalized_address}" if normalized_address else f"source:{source['id']}:{id_match or href}"
+    identity_basis = f"matricula:{fold(city)}:{registry}" if registry else f"address:{fold(city)}:{normalized_address}" if normalized_address else f"source:{source['id']}:{href}"
     stable_id = hashlib.sha256(identity_basis.encode()).hexdigest()[:20]
     actual_host = (urlparse(href).hostname or "").casefold().removeprefix("www.")
     expected_host = source["host"].casefold().removeprefix("www.")

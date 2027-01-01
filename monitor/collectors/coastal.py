@@ -116,4 +116,6 @@ class JunkesAdapter(CoastalAdapter):
 
 
 class DeLuccaAdapter(CoastalAdapter):
-    pass
+    def empty_catalogue(self, page, body):
+        # A zero count next to the category is an explicit empty catalogue.
+        return bool(re.search(r'IM[ÓO]VEIS\s+0\s+itens', body, re.I)) or super().empty_catalogue(page, body)

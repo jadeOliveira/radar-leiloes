@@ -3,7 +3,14 @@ from __future__ import annotations
 
 
 def extract_property_images(page, source_id: str) -> list[str]:
+    if source_id == 'grupo_vip':
+        # Only catalogue thumbnails have been verified. Do not fall back to
+        # arbitrary detail-page images while that gallery is inaccessible.
+        return []
     scoped_galleries = {
+        "freitas": "#carouselLote .carousel-item img",
+        "mega_leiloes": ".owl-carousel .owl-item img",
+        "leilao_brasil": "section.section-lote .gallery img, section.section-lote .slide-lote2 img",
         "je": ".lote-thumbs a[data-size]",
         "brasil_sul": '#carouselImgsLoteGrande a[rel^="prettyPhoto"]',
         "capta": ".splide__slide img",

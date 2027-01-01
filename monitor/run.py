@@ -61,6 +61,12 @@ def merge_property(old: dict[str, Any] | None, new: dict[str, Any]) -> tuple[dic
         previous = merged.get(field)
         old_field_is_verified = merged.get("field_verification", {}).get(field) == "verified"
         incoming_field_is_verified = new.get("field_verification", {}).get(field) == "verified"
+        if field == 'auctioneer' and previous and new.get('provenance',{}).get('auctioneer_is_source_label'):
+            continue
+        if field == 'address' and previous and value:
+            unit=r'\b(?:apartamento|apto\.?|unidade|casa)\s*(?:n[º°o.]?\s*)?\d+\b'
+            if re.search(unit,previous,re.I) and not re.search(unit,str(value),re.I):
+                continue
         if value is None or value == [] or value == {}:
             incoming_state = new.get("field_verification", {}).get(field)
             source_ids = set(new.get("source_ids", []))
@@ -182,6 +188,43 @@ def validate(item: dict[str, Any], cities: list[str]) -> None:
         raise ValueError(f"Registro sem dados suficientes para exibir um card: {item['id']}")
 
 
+def identity_conflict(previous, incoming):
+    """A shared alias cannot override explicit evidence of different assets."""
+    if bool(previous.get('ownership_fraction')) != bool(incoming.get('ownership_fraction')) or (previous.get('ownership_fraction') and previous['ownership_fraction'] != incoming.get('ownership_fraction')):
+        return 'Fração de propriedade distinta ou não confirmada.'
+    for field in ('city','state','property_type'):
+        if previous.get(field) and incoming.get(field) and previous[field] != incoming[field]:
+            return f'Identidade divergente: {field}.'
+    old_registry=re.sub(r'\D','',previous.get('registry_number') or '')
+    new_registry=re.sub(r'\D','',incoming.get('registry_number') or '')
+    if old_registry and new_registry and old_registry != new_registry:
+        return 'Matrículas divergentes; conciliação manual necessária.'
+    unit_pattern=r'\b(?:apartamento|apto\.?|unidade|casa)\s*(?:n[º°o.]?\s*)?(\d+)\b'
+    a=re.search(unit_pattern,previous.get('address') or '',re.I)
+    b=re.search(unit_pattern,incoming.get('address') or '',re.I)
+    if a and b and a[1] != b[1]:
+        return 'Unidades diferentes no mesmo endereço/matrícula.'
+    return None
+
+
+def possible_duplicates(incoming, records):
+    """Weak price/title similarities only hold candidates; never merge them."""
+    result=[]
+    price=incoming.get('source_listing_price_brl') or incoming.get('current_minimum_bid_brl')
+    street=re.search(r'\b(?:Rua|Avenida|Rodovia|Estrada)\s+([^,\d]{4,80}),?\s*(?:n[º°o.]?\s*)?(\d+)\b',incoming.get('address') or '',re.I)
+    for previous in records:
+        if (previous.get('city'),previous.get('property_type')) != (incoming.get('city'),incoming.get('property_type')):
+            continue
+        if previous.get('registry_number') and incoming.get('registry_number') and re.sub(r'\D','',previous['registry_number']) != re.sub(r'\D','',incoming['registry_number']):
+            continue
+        prices=[previous.get('source_listing_price_brl'),previous.get('current_minimum_bid_brl')]
+        previous_text=' '.join([previous.get('address') or '',previous.get('provenance',{}).get('raw_text','')]).casefold()
+        address_match=bool(street and street[1].strip().casefold() in previous_text and re.search(r'\b'+re.escape(street[2])+r'\b',previous_text))
+        if address_match or (price is not None and any(p is not None and abs(p-price)<0.02 for p in prices)):
+            result.append(previous)
+    return result
+
+
 def main() -> int:
     config = read_json(CONFIG_PATH, {})
     timezone = config.get("timezone", "America/Sao_Paulo")
@@ -190,7 +233,11 @@ def main() -> int:
     started = started_dt.isoformat(timespec="seconds")
     started_clock = time.monotonic()
     cities = config["cities"]
+    priority_cities=config.get('priority_cities',[])
+    collection_cities=sorted(cities,key=lambda city:(city not in priority_cities,cities.index(city)))
     existing_data = read_json(DATA_DIR / "properties.json", {"properties": []})
+    previous_report=read_json(DATA_DIR / 'last-run.json',{})
+    previous_sources={s['source_id']:s for s in previous_report.get('sources',[])}
     existing = existing_data.get("properties", [])
     retained_existing = []
     for item in existing:
@@ -205,19 +252,9 @@ def main() -> int:
         if not item.get("id"):
             continue
         keys = identity_keys(item)
-        previous = next((by_identity[key] for key in keys if key in by_identity), None)
-        if previous:
-            merged, _ = merge_property(previous, item)
-            timestamps = [value for value in (previous.get("first_seen_at"), item.get("first_seen_at")) if value]
-            merged["first_seen_at"] = min(timestamps) if timestamps else None
-            if item["id"] != merged["id"]:
-                id_remap[item["id"]] = merged["id"]
-            keys = list(dict.fromkeys(identity_keys(previous) + keys + identity_keys(merged)))
-            for key in keys:
-                by_identity[key] = merged
-        else:
-            for key in keys:
-                by_identity[key] = item
+        # Never consolidate or rewrite historical records merely while indexing.
+        for key in keys:
+            by_identity.setdefault(key,item)
 
     results: list[dict[str, Any]] = []
     collected: list[dict[str, Any]] = []
@@ -228,6 +265,16 @@ def main() -> int:
             if not source.get("enabled", True):
                 results.append({"source_id": source["id"], "name": source["name"], "status": "disabled", "pages_read": 0, "listings_found": 0, "error": None, "duration_seconds": 0})
                 continue
+            previous_source=previous_sources.get(source['id'],{})
+            deadline=previous_source.get('retry_not_before')
+            if deadline:
+                try:
+                    deferred=datetime.fromisoformat(deadline)>now(timezone)
+                except (ValueError,TypeError):
+                    deferred=False
+                if deferred:
+                    results.append({**previous_source,'status':'failed','pages_read':0,'listings_found':0,'duration_seconds':0,'deferred':True,'finished_at':now(timezone).isoformat(timespec='seconds'),'error':f'Consultas adiadas até {deadline}; Retry-After da fonte respeitado.'})
+                    continue
             adapter_type = ADAPTERS.get(source.get("adapter"))
             if adapter_type is None:
                 results.append({"source_id": source["id"], "name": source["name"], "status": "failed", "pages_read": 0, "listings_found": 0, "error": "Adaptador não implementado", "duration_seconds": 0})
@@ -235,7 +282,7 @@ def main() -> int:
             context = browser.new_context(locale="pt-BR", timezone_id=timezone)
             page = context.new_page()
             try:
-                items, result = adapter_type(source, cities, timezone).collect(page)
+                items, result = adapter_type(source, collection_cities, timezone).collect(page)
                 result["finished_at"] = now(timezone).isoformat(timespec="seconds")
                 if result["status"] in ("success", "partial"):
                     result["last_success_at"] = result["finished_at"]
@@ -250,10 +297,33 @@ def main() -> int:
 
     checked_at = now(timezone).isoformat(timespec="seconds")
     changes: list[dict[str, Any]] = []
+    conflicts=[]
+    discovery_candidates=[]
+    discovery_sources={s['id'] for s in config['sources'] if s.get('discovery_only')}
     for item in collected:
-        validate(item, cities)
+        try:
+            validate(item, cities)
+        except ValueError as exception:
+            conflicts.append({'property_id':item.get('id'),'reason':str(exception),'observation':item,'restored_records':[]})
+            continue
         keys = identity_keys(item)
-        previous = next((by_identity[key] for key in keys if key in by_identity), None)
+        candidates={by_identity[key]['id']:by_identity[key] for key in keys if key in by_identity}
+        previous=next(iter(candidates.values()),None)
+        reason='Aliases apontam para imóveis distintos.' if len(candidates)>1 else identity_conflict(previous,item) if previous else None
+        if reason:
+            conflicts.append({'property_id':previous['id'] if previous else item['id'],'reason':reason,'observation':item,'restored_records':list(candidates.values())})
+            continue
+        if set(item.get('source_ids',[])) & discovery_sources:
+            discovery_candidates.append({'observation':item,'matched_property_id':previous['id'] if previous else None,'result':'already_known' if previous else 'awaiting_original_confirmation'})
+            continue
+        if previous is None and item.get('provenance',{}).get('requires_identity_review'):
+            conflicts.append({'property_id':item['id'],'reason':'Original contém fração de propriedade; conciliar identidade/escopo antes de criar card.','observation':item,'restored_records':[]})
+            continue
+        if previous is None:
+            similar=possible_duplicates(item,{p['id']:p for p in by_identity.values()}.values())
+            if similar:
+                conflicts.append({'property_id':item['id'],'reason':'Possível duplicata: mesma cidade/tipo/preço sem identidade conclusiva. Não mesclar nem publicar até confirmar unidade/matrícula.','observation':item,'restored_records':similar})
+                continue
         merged, item_changes = merge_property(previous, item)
         merged["last_checked_at"] = checked_at
         if item_changes and item_changes[0].get("field") == "record":
@@ -291,7 +361,14 @@ def main() -> int:
         },
         "new_property_ids": new_property_ids, "changed_property_ids": changed_property_ids,
         "errors": [{"source_id": result["source_id"], "message": result["error"]} for result in results if result.get("error")],
+        "identity_conflicts":conflicts,
+        "discovery_candidates":discovery_candidates,
     }
+    if conflicts:
+        report['errors'].append({'source_id':'identity_validation','message':f'{len(conflicts)} observações isoladas; versões válidas e histórico preservados.'})
+        report['validation_status']='valid_with_isolated_observations'
+    if previous_report.get('identity_conflicts') or previous_report.get('previous_review_evidence'):
+        report['previous_review_evidence']=previous_report
     if data_status == "updated":
         canonical = {item["id"]: item for item in by_identity.values()}
         for property_id in new_property_ids:
