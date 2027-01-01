@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:47:25-03:00",
+  "updated_at": "2027-01-01T19:51:29-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -3007,6 +3007,104 @@
         ]
       },
       "newly_discovered_at": "2026-12-07T13:36:44-03:00"
+    },
+    {
+      "id": "d4ef1bd80e3f716c316e",
+      "source_ids": [
+        "grupo_vip"
+      ],
+      "source_listing_ids": [
+        "26520"
+      ],
+      "source_listing_urls": [
+        "https://www.leilaovip.com.br/evento/anuncio/terreno-com-28800-m-itacolomi-26520"
+      ],
+      "city": "Balneário Piçarras",
+      "state": "SC",
+      "neighborhood": null,
+      "address": null,
+      "property_type": "Terreno",
+      "area_privative_m2": null,
+      "area_built_m2": null,
+      "area_total_m2": null,
+      "registry_number": null,
+      "registry_office": null,
+      "auction_lot": null,
+      "auctioneer": "Grupo VIP / Leilão VIP",
+      "seller": null,
+      "modality": "extrajudicial",
+      "appraisal_value_brl": null,
+      "first_minimum_bid_brl": 245000.0,
+      "second_minimum_bid_brl": 362031.98,
+      "current_minimum_bid_brl": null,
+      "source_listing_price_brl": 245000.0,
+      "discount_on_appraisal_percent": null,
+      "auction_events": [
+        {
+          "stage": "first",
+          "date": "2027-01-14",
+          "time": "10:00",
+          "minimum_bid_brl": 245000.0
+        },
+        {
+          "stage": "second",
+          "date": "2027-01-15",
+          "time": null,
+          "minimum_bid_brl": 362031.98
+        }
+      ],
+      "commission_percent": null,
+      "payment_conditions": null,
+      "occupancy": null,
+      "status": "active",
+      "official_url": "https://www.leilaovip.com.br/evento/anuncio/terreno-com-28800-m-itacolomi-26520",
+      "source_listing_url": "https://www.leilaovip.com.br/evento/anuncio/terreno-com-28800-m-itacolomi-26520",
+      "validation_status": "verified",
+      "edital_url": null,
+      "document_urls": [],
+      "image_urls": [
+        "https://armazupleilaovipprd-uploads-publico.leilaovip.com.br/c0e06334-12e9-4246-b5de-a4fe114b49a3.png"
+      ],
+      "first_seen_at": "2027-01-01T19:45:05-03:00",
+      "last_checked_at": "2027-01-01T19:45:05-03:00",
+      "classification": "B",
+      "risk_flags": [
+        "occupancy_unknown",
+        "catalogue_confirmation_only"
+      ],
+      "field_verification": {
+        "city": "declared",
+        "property_type": "declared",
+        "appraisal_value_brl": "unknown",
+        "first_minimum_bid_brl": "declared",
+        "second_minimum_bid_brl": "declared",
+        "current_minimum_bid_brl": "unknown",
+        "occupancy": "unknown",
+        "registry_number": "unknown",
+        "auction_events": "declared",
+        "source_listing_price_brl": "declared",
+        "official_url": "verified",
+        "address": "unknown",
+        "neighborhood": "unknown",
+        "registry_office": "unknown",
+        "area_privative_m2": "unknown",
+        "area_built_m2": "unknown",
+        "area_total_m2": "unknown",
+        "seller": "unknown",
+        "payment_conditions": "unknown",
+        "auction_lot": "unknown"
+      },
+      "provenance": {
+        "source_id": "grupo_vip",
+        "captured_from": "https://www.leilaovip.com.br/evento/anuncio/terreno-com-28800-m-itacolomi-26520",
+        "is_aggregator": false,
+        "raw_text": "ABERTO PARA LANCES Local: Balneário Piçarras/SC TERRENO TERRENO COM 288,00 M² - ITACOLOMI 1º Leilão: 314 R$ 245.000,00 -32,00% 14/01/2027 10:00 2º Leilão: R$ 362.031,98 15/01/2027 Leilão em: 13 dia(s) 0 Lote 19 Extrajudicial 2 Leilões",
+        "confirmation_level": "original_public_catalogue",
+        "auctioneer_is_source_label": true,
+        "detail_access_error": "HTTP 403 na conferência pontual do detalhe; bloqueio respeitado. Confirmação limitada ao catálogo oficial, com 20 lotes nas duas páginas de SC."
+      },
+      "title": "TERRENO COM 288,00 M² - ITACOLOMI",
+      "newly_discovered_at": "2027-01-01T19:45:05-03:00"
     },
     {
       "id": "2bda9cc2e03a07d486d6",
@@ -12849,42 +12947,56 @@
     {
       "id": "ff33b08936fa39787016",
       "source_ids": [
-        "hasta"
+        "hasta",
+        "mega_leiloes"
       ],
-      "source_listing_ids": [],
+      "source_listing_ids": [
+        "X132874"
+      ],
       "source_listing_urls": [
-        "https://hasta.com.br/imovel/3709065-casa-a-venda-na-rua-alfredo-max-frederico-volmann-212-joinville-sc-codigo-02"
+        "https://hasta.com.br/imovel/3709065-casa-a-venda-na-rua-alfredo-max-frederico-volmann-212-joinville-sc-codigo-02",
+        "https://www.megaleiloes.com.br/imoveis/casas/sc/joinville/casa-139-m2-nova-brasilia-joinville-sc-x132874?utm_source=megaleiloes&utm_medium=link&utm_campaign=casa-139-m2-nova-brasilia-joinville-sc-x132874&utm_term=X132874&utm_content=link"
       ],
       "city": "Joinville",
       "state": "SC",
       "neighborhood": null,
-      "address": null,
+      "address": "Rua Alfredo Max Frederico Volmann, 212, Nova Brasília, Joinville, SC",
       "property_type": "Casa",
       "area_privative_m2": null,
-      "area_built_m2": null,
+      "area_built_m2": 139.53,
       "area_total_m2": null,
-      "registry_number": null,
+      "registry_number": "66.155",
       "registry_office": null,
       "auction_lot": null,
-      "auctioneer": null,
+      "auctioneer": "Mega Leilões",
       "seller": null,
-      "modality": null,
-      "appraisal_value_brl": null,
+      "modality": "extrajudicial",
+      "appraisal_value_brl": 836000.0,
       "first_minimum_bid_brl": null,
       "second_minimum_bid_brl": null,
-      "current_minimum_bid_brl": null,
-      "source_listing_price_brl": 585000.0,
+      "current_minimum_bid_brl": 526500.0,
+      "source_listing_price_brl": 526500.0,
       "discount_on_appraisal_percent": null,
-      "auction_events": [],
+      "auction_events": [
+        {
+          "date": "2027-01-12",
+          "time": "11:33",
+          "stage": "unknown",
+          "minimum_bid_brl": 526500.0
+        }
+      ],
       "commission_percent": null,
       "payment_conditions": null,
-      "occupancy": null,
-      "status": "unknown",
-      "official_url": null,
+      "occupancy": "ocupado",
+      "status": "active",
+      "official_url": "https://www.megaleiloes.com.br/imoveis/casas/sc/joinville/casa-139-m2-nova-brasilia-joinville-sc-x132874?utm_source=megaleiloes&utm_medium=link&utm_campaign=casa-139-m2-nova-brasilia-joinville-sc-x132874&utm_term=X132874&utm_content=link",
       "source_listing_url": "https://hasta.com.br/imovel/3709065-casa-a-venda-na-rua-alfredo-max-frederico-volmann-212-joinville-sc-codigo-02",
-      "validation_status": "nao_verificado",
-      "edital_url": null,
-      "document_urls": [],
+      "validation_status": "verified",
+      "edital_url": "https://cdn1.megaleiloes.com.br/auctions/35453/megaleiloes_edital_ML35453_261228-090040.pdf",
+      "document_urls": [
+        "https://cdn1.megaleiloes.com.br/auctions/35453/megaleiloes_edital_ML35453_261228-090040.pdf",
+        "https://cdn1.megaleiloes.com.br/batches/132874/megaleiloes_matricula_X132874.pdf"
+      ],
       "image_urls": [
         "https://hasta.com.br/foto/3709065/0.jpg?w=800",
         "https://hasta.com.br/foto/3709065/0.jpg",
@@ -12895,35 +13007,59 @@
         "https://hasta.com.br/foto/3709065/5.jpg",
         "https://hasta.com.br/foto/3709065/6.jpg",
         "https://hasta.com.br/foto/3709065/7.jpg",
-        "https://hasta.com.br/foto/3709065/8.jpg"
+        "https://hasta.com.br/foto/3709065/8.jpg",
+        "https://cdn1.megaleiloes.com.br/batches/132874/ab7b3f68bd0896ee671922ac94cb5f16_670x380.jpg",
+        "https://cdn1.megaleiloes.com.br/batches/132874/e517e189b2c3e2df537c80883280789c_670x380.jpg",
+        "https://cdn1.megaleiloes.com.br/batches/132874/ad56e5cb9b5c588e90a825befeb1dc63_670x380.jpg",
+        "https://cdn1.megaleiloes.com.br/batches/132874/3f5bf24736446a2d6c233c5827b3da58_670x380.jpg",
+        "https://cdn1.megaleiloes.com.br/batches/132874/c449abe19c76bf01ccea46e9c7e0b4e3_670x380.jpg",
+        "https://cdn1.megaleiloes.com.br/batches/132874/3c7a4ba3d3a17100ef232217306e7796_670x380.jpg",
+        "https://cdn1.megaleiloes.com.br/batches/132874/fb5df71e260c230014a18c414d8f1f8e_670x380.jpg",
+        "https://cdn1.megaleiloes.com.br/batches/132874/c1f7f0a080af1f0063974962dce1d7d2_670x380.jpg",
+        "https://cdn1.megaleiloes.com.br/batches/132874/1b27c6d39a472148ebe8ca12363621a9_670x380.jpg"
       ],
       "first_seen_at": "2026-12-23T07:59:47-03:00",
-      "last_checked_at": "2026-12-23T08:09:31-03:00",
+      "last_checked_at": "2027-01-01T19:43:31-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown",
-        "aggregator_listing_unverified"
+        "occupied"
       ],
       "field_verification": {
         "city": "declared",
         "property_type": "declared",
-        "appraisal_value_brl": "unknown",
+        "appraisal_value_brl": "declared",
         "first_minimum_bid_brl": "unknown",
         "second_minimum_bid_brl": "unknown",
-        "current_minimum_bid_brl": "unknown",
-        "occupancy": "unknown",
-        "registry_number": "unknown",
-        "auction_events": "unknown",
+        "current_minimum_bid_brl": "declared",
+        "occupancy": "declared",
+        "registry_number": "declared",
+        "auction_events": "declared",
         "source_listing_price_brl": "declared",
-        "official_url": "unverified",
+        "official_url": "verified",
         "auctioneer": "unverified",
-        "registry_office": "unknown"
+        "registry_office": "unknown",
+        "address": "declared",
+        "neighborhood": "unknown",
+        "area_privative_m2": "unknown",
+        "area_built_m2": "declared",
+        "area_total_m2": "unknown",
+        "seller": "unknown",
+        "payment_conditions": "unknown",
+        "auction_lot": "unknown"
       },
       "provenance": {
-        "source_id": "hasta",
-        "captured_from": "https://hasta.com.br/imovel/3709065-casa-a-venda-na-rua-alfredo-max-frederico-volmann-212-joinville-sc-codigo-02",
-        "is_aggregator": true,
-        "raw_text": "Casa Casa à venda na RUA ALFREDO MAX FREDERICO VOLMANN, 212 - Joinville/SC Código: 02.26822 📍 Joinville, SC R$ 585.000,00"
+        "source_id": "mega_leiloes",
+        "captured_from": "https://www.megaleiloes.com.br/imoveis/casas/sc/joinville/casa-139-m2-nova-brasilia-joinville-sc-x132874?utm_source=megaleiloes&utm_medium=link&utm_campaign=casa-139-m2-nova-brasilia-joinville-sc-x132874&utm_term=X132874&utm_content=link",
+        "is_aggregator": false,
+        "raw_text": "R$ 526.500,00 5364 0 Casa 139 m² - Nova Brasília - Joinville - SC X132874 Joinville, SC ABERTO PARA LANCES Data: 12/01/2027 às 11:33 R$ 526.500,00 <iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-P3344MG\" height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\"></iframe> ‹› Valor inicial R$ 526.500,00 Extrajudicial Leilão ML35453 Código Lote X132874 Número Lote Lote 94 Visitas 5.365 Habilitados 31 Lances 0 Mega Leilões Imóveis Casas Santa Catarina Joinville Casa 139 m² - Nova Brasília - Joinville - SC Área139 m2 Quartos3 Banheiros2 Localização Rua Alfredo Max Frederico Volmann, 212, Nova Brasília, Joinville, SC Comitente BANCO SANTANDER S.A. Leiloeiro Fernando José Cerello G. Pereira JUCESP Nº 844 - Leiloeiro oficial do Estado de São Paulo JUCEMG Nº 1192 - Leiloeiro oficial do Estado de Minas Gerais JUCEMAT Nº 73 - Leiloeiro oficial do Estado de Mato Grosso Valor de Avaliação R$ 836.000,00 ( Oitocentos e trinta e seis mil reais) . A descrição dos lotes é uma cópia fiel das informações fornecidas pelos cartórios, comitente ou outro órgão responsável pelo bem. O bem será vendido no estado em que se encontra conforme edital publicado. Reservamo-nos o direito de corrigir possíveis erros de digitação. Aquele que tentar fraudar a arrematação, além da reparação do dano na esfera cível - arts. 186 e 927 do Código Civil - ficará sujeito as penalidades do artigo 358 do Código Penal: Art. 358 - Impedir, perturbar ou fraudar arrematação judicial; afastar ou procurar afastar concorrente ou licitante, por meio de violência, grave ameaça, fraude ou oferecimento de vantagem: Pena - detenção, de 2 (dois) meses a 1 (um) ano, ou multa, além da pena correspondente à violência. Descrição Condições de pagamento Contrato de compra e venda Lances CASA, Padrão, OCUPADO. Área(s): 360 m² de área de terreno, 139,53 m² de área construída. Matrícula(s): 66.155. Cartório: 2º CRI DE JOINVILLE. Inscrição da Prefeitura: 13.10.32.50.0107.0001/Contribuinte: 90.400.888/0001-42. Valor alvo: R$ 585.000,00Dossie: 02.26822a. OCUPADO b. FICARÃO A CARGO DO ARREMATANTE: TODAS AS PROVIDÊNCIAS, RISCOS, CUSTAS E DESPESAS NECESSÁRIAS À DESOCUPAÇÃO CONFORME CLAUSULA 4.12. DO EDITAL; c. OS DÉBITOS DE IPTU SERÃO QUITADOS PELO VENDEDOR ATÉ A DATA DO LEILÃO. Valor do condomínio: R$ 0,00Valor do IPTU: R$ 981,19VENDA CONDICIONAL (valor de venda sob aprovação do vendedor).Observação: As imagens divulgadas possuem carater meramente ilustrativo.Para imóveis DESOCUPADOS, as visitas deverão ser previamente agendadas com a Mega Leilões - Tel.: (11) 3149-4600. Casas e Apartamentos: À vista ou Financiamento em até 420 meses; * Salas: À vista ou Financiamento em até 360 meses; * Terreno/Lote/Área: Pagamento somente à vista. *Imóveis a partir de R$ 90.000,00 com financiamento de R$ 60.000,00. Consulte taxa vigente no momento da contratação. EDITAL DE LEILÃO ALIENAÇÃO DE IMÓVEIS QUADRO RESUMO VENDEDOR: BANCO SANTANDER (BRASIL) S/A, empresas de mesmo grupo econômico e/ou coligadas. LEILÃO TIPO: MA",
+        "confirmation_level": "original_public_page",
+        "auctioneer_is_source_label": true,
+        "source_listing_urls": [
+          "https://hasta.com.br/imovel/3709065-casa-a-venda-na-rua-alfredo-max-frederico-volmann-212-joinville-sc-codigo-02",
+          "https://www.megaleiloes.com.br/imoveis/casas/sc/joinville/casa-139-m2-nova-brasilia-joinville-sc-x132874?utm_source=megaleiloes&utm_medium=link&utm_campaign=casa-139-m2-nova-brasilia-joinville-sc-x132874&utm_term=X132874&utm_content=link"
+        ],
+        "identity_review": "Mesmo imóvel: Casa Rua Alfredo Max Frederico Volmann, 212, Joinville. Original Mega X132874 confirma matrícula 66.155 e lance de R$526.500; identidade/data anterior preservadas."
       },
       "newly_discovered_at": "2026-12-23T08:09:31-03:00"
     },
@@ -16214,8 +16350,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.25,
-      "finished_at": "2026-12-31T08:17:43-03:00"
+      "duration_seconds": 0.36,
+      "finished_at": "2027-01-01T08:04:49-03:00"
     },
     {
       "source_id": "caixa",
@@ -16235,30 +16371,33 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.27,
-      "finished_at": "2026-12-31T08:17:46-03:00"
+      "duration_seconds": 3.57,
+      "finished_at": "2027-01-01T08:04:53-03:00"
     },
     {
       "source_id": "mega_leiloes",
       "name": "Mega Leilões",
-      "status": "partial",
-      "pages_read": 2,
+      "status": "success",
+      "pages_read": 1,
       "listings_found": 4,
-      "error": "A paginação repetiu a mesma página; a fonte não avançou para novos resultados.",
+      "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 2,
         "Balneário Camboriú": 2,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 36.12,
-      "finished_at": "2026-12-31T08:34:14-03:00",
-      "last_success_at": "2026-12-31T08:34:14-03:00"
+      "duration_seconds": 9.89,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "finished_at": "2027-01-01T19:45:33.947898-03:00",
+      "last_success_at": "2027-01-01T19:45:33.947898-03:00",
+      "validation_scope": "targeted_source_integration"
     },
     {
       "source_id": "superbid",
@@ -16278,8 +16417,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.44,
-      "finished_at": "2026-12-31T08:34:14-03:00"
+      "duration_seconds": 0.13,
+      "finished_at": "2027-01-01T08:05:26-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -16299,8 +16438,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.42,
-      "finished_at": "2026-12-31T08:34:15-03:00"
+      "duration_seconds": 0.2,
+      "finished_at": "2027-01-01T08:05:26-03:00"
     },
     {
       "source_id": "duarte",
@@ -16320,17 +16459,17 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.78,
-      "finished_at": "2026-12-31T08:41:25-03:00",
-      "last_success_at": "2026-12-31T08:41:25-03:00"
+      "duration_seconds": 10.2,
+      "finished_at": "2027-01-01T08:05:37-03:00",
+      "last_success_at": "2027-01-01T08:05:37-03:00"
     },
     {
       "source_id": "zampieri",
       "name": "Zampieri Leiloeiro",
-      "status": "failed",
-      "pages_read": 0,
+      "status": "success",
+      "pages_read": 1,
       "listings_found": 0,
-      "error": "Página carregada, mas o formato dos resultados ainda não foi reconhecido.",
+      "error": null,
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
@@ -16342,8 +16481,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.49,
-      "finished_at": "2026-12-31T08:41:27-03:00"
+      "duration_seconds": 5.1,
+      "finished_at": "2027-01-01T08:05:42-03:00",
+      "last_success_at": "2027-01-01T08:05:42-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -16363,31 +16503,34 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.95,
-      "finished_at": "2026-12-31T08:55:29-03:00",
-      "last_success_at": "2026-12-31T08:55:29-03:00"
+      "duration_seconds": 2.45,
+      "finished_at": "2027-01-01T08:05:44-03:00",
+      "last_success_at": "2027-01-01T08:05:44-03:00"
     },
     {
       "source_id": "freitas",
       "name": "Freitas Leiloeiro",
-      "status": "partial",
-      "pages_read": 2,
+      "status": "success",
+      "pages_read": 1,
       "listings_found": 3,
-      "error": "A paginação repetiu a mesma página; a fonte não avançou para novos resultados.",
+      "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 1,
         "São Francisco do Sul": 2
       },
-      "duration_seconds": 14.78,
-      "finished_at": "2026-12-31T08:55:44-03:00",
-      "last_success_at": "2026-12-31T08:55:44-03:00"
+      "duration_seconds": 7.49,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "finished_at": "2027-01-01T19:45:33.947898-03:00",
+      "last_success_at": "2027-01-01T19:45:33.947898-03:00",
+      "validation_scope": "targeted_source_integration"
     },
     {
       "source_id": "comprei",
@@ -16407,8 +16550,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.1,
-      "finished_at": "2026-12-31T08:55:45-03:00"
+      "duration_seconds": 1.13,
+      "finished_at": "2027-01-01T08:05:49-03:00"
     },
     {
       "source_id": "sampaio",
@@ -16428,9 +16571,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.39,
-      "finished_at": "2026-12-31T08:55:50-03:00",
-      "last_success_at": "2026-12-31T08:55:50-03:00"
+      "duration_seconds": 5.32,
+      "finished_at": "2027-01-01T08:05:54-03:00",
+      "last_success_at": "2027-01-01T08:05:54-03:00"
     },
     {
       "source_id": "machado",
@@ -16450,30 +16593,30 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.27,
-      "finished_at": "2026-12-31T08:55:51-03:00"
+      "duration_seconds": 0.17,
+      "finished_at": "2027-01-01T08:05:55-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
       "status": "partial",
-      "pages_read": 6,
-      "listings_found": 50,
-      "error": "Joinville: Falha ao abrir a fonte: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://hasta.com.br/leiloes/sc/joinville\", waiting until \"domcontentloaded\"\n; Balneário Piçarras: Falha ao abrir a fonte: Page.goto: net::ERR_NETWORK_CHANGED at https://hasta.com.br/leiloes/sc/balneario-picarras\nCall log:\n  - navigating to \"https://hasta.com.br/leiloes/sc/balneario-picarras\", waiting until \"domcontentloaded\"\n; Barra Velha: Falha ao abrir a fonte: Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://hasta.com.br/leiloes/sc/barra-velha\", waiting until \"domcontentloaded\"\n; Penha: Falha ao abrir a fonte: Page.goto: net::ERR_NETWORK_CHANGED at https://hasta.com.br/leiloes/sc/penha\nCall log:\n  - navigating to \"https://hasta.com.br/leiloes/sc/penha\", waiting until \"domcontentloaded\"\n",
+      "pages_read": 1,
+      "listings_found": 27,
+      "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Itapema: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
       "listings_by_city": {
-        "Joinville": 0,
-        "Balneário Camboriú": 22,
-        "Itapema": 11,
+        "Joinville": 27,
+        "Balneário Camboriú": 0,
+        "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
-        "Navegantes": 1,
-        "Rio do Sul": 12,
-        "São Francisco do Sul": 4
+        "Navegantes": 0,
+        "Rio do Sul": 0,
+        "São Francisco do Sul": 0
       },
-      "duration_seconds": 237.05,
-      "finished_at": "2026-12-31T11:19:10-03:00",
-      "last_success_at": "2026-12-31T11:19:10-03:00"
+      "duration_seconds": 17.46,
+      "finished_at": "2027-01-01T08:06:12-03:00",
+      "last_success_at": "2027-01-01T08:06:12-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -16493,17 +16636,17 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 40.9,
-      "finished_at": "2026-12-31T11:49:18-03:00",
-      "last_success_at": "2026-12-31T11:49:18-03:00"
+      "duration_seconds": 35.46,
+      "finished_at": "2027-01-01T08:06:48-03:00",
+      "last_success_at": "2027-01-01T08:06:48-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
       "name": "Leiloeiro Público",
-      "status": "success",
-      "pages_read": 6,
+      "status": "partial",
+      "pages_read": 71,
       "listings_found": 0,
-      "error": null,
+      "error": "1 páginas de leilão não expuseram links de lotes reconhecíveis.",
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
@@ -16515,9 +16658,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.73,
-      "finished_at": "2026-12-31T11:49:30-03:00",
-      "last_success_at": "2026-12-31T11:49:30-03:00"
+      "duration_seconds": 106.52,
+      "finished_at": "2027-01-01T08:08:34-03:00",
+      "last_success_at": "2027-01-01T08:08:34-03:00"
     },
     {
       "source_id": "donizette",
@@ -16537,9 +16680,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 20.74,
-      "finished_at": "2026-12-31T11:56:02-03:00",
-      "last_success_at": "2026-12-31T11:56:02-03:00"
+      "duration_seconds": 16.48,
+      "finished_at": "2027-01-01T08:08:51-03:00",
+      "last_success_at": "2027-01-01T08:08:51-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -16559,19 +16702,19 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.79,
-      "finished_at": "2026-12-31T11:56:03-03:00"
+      "duration_seconds": 0.19,
+      "finished_at": "2027-01-01T08:08:51-03:00"
     },
     {
       "source_id": "central_sul",
       "name": "Central Sul de Leilões",
-      "status": "partial",
+      "status": "success",
       "pages_read": 1,
-      "listings_found": 1,
-      "error": "Alguns anúncios não puderam ser abertos: Locator.evaluate: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"app-lot-details\")\n",
+      "listings_found": 2,
+      "error": null,
       "listings_by_city": {
         "Joinville": 0,
-        "Balneário Camboriú": 1,
+        "Balneário Camboriú": 2,
         "Itapema": 0,
         "Balneário Piçarras": 0,
         "Barra Velha": 0,
@@ -16580,9 +16723,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 40.56,
-      "finished_at": "2026-12-31T12:11:55-03:00",
-      "last_success_at": "2026-12-31T12:11:55-03:00"
+      "duration_seconds": 9.69,
+      "finished_at": "2027-01-01T08:09:01-03:00",
+      "last_success_at": "2027-01-01T08:09:01-03:00"
     },
     {
       "source_id": "daux",
@@ -16602,30 +16745,31 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.84,
-      "finished_at": "2026-12-31T12:12:12-03:00",
-      "last_success_at": "2026-12-31T12:12:12-03:00"
+      "duration_seconds": 19.24,
+      "finished_at": "2027-01-01T08:09:20-03:00",
+      "last_success_at": "2027-01-01T08:09:20-03:00"
     },
     {
       "source_id": "baldissera",
       "name": "Andréa Baldissera Leilões",
-      "status": "failed",
-      "pages_read": 0,
-      "listings_found": 0,
-      "error": "Falha ao abrir a fonte: Locator.wait_for: Timeout 12000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"ABERTOS\", exact=True) to be visible\n",
+      "status": "success",
+      "pages_read": 1,
+      "listings_found": 2,
+      "error": null,
       "listings_by_city": {
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
+        "Balneário Piçarras": 2,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 14.51,
-      "finished_at": "2026-12-31T12:22:32-03:00"
+      "duration_seconds": 15.54,
+      "finished_at": "2027-01-01T08:09:36-03:00",
+      "last_success_at": "2027-01-01T08:09:36-03:00"
     },
     {
       "source_id": "junkes",
@@ -16645,8 +16789,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.23,
-      "finished_at": "2026-12-31T12:22:32-03:00"
+      "duration_seconds": 0.16,
+      "finished_at": "2027-01-01T08:09:36-03:00"
     },
     {
       "source_id": "damiani",
@@ -16666,30 +16810,34 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.41,
-      "finished_at": "2026-12-31T12:22:46-03:00",
-      "last_success_at": "2026-12-31T12:22:46-03:00"
+      "duration_seconds": 11.52,
+      "finished_at": "2027-01-01T08:09:48-03:00",
+      "last_success_at": "2027-01-01T08:09:48-03:00"
     },
     {
       "source_id": "delucca",
       "name": "De Lucca Leilões",
-      "status": "failed",
-      "pages_read": 0,
+      "status": "success",
+      "pages_read": 1,
       "listings_found": 0,
-      "error": "Página carregada, mas o formato dos resultados ainda não foi reconhecido.",
+      "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.52,
-      "finished_at": "2026-12-31T12:22:47-03:00"
+      "duration_seconds": 1.51,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "finished_at": "2027-01-01T19:45:33.947898-03:00",
+      "last_success_at": "2027-01-01T19:45:33.947898-03:00",
+      "validation_scope": "targeted_source_integration"
     },
     {
       "source_id": "je",
@@ -16709,9 +16857,9 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 39.42,
-      "finished_at": "2026-12-31T12:47:09-03:00",
-      "last_success_at": "2026-12-31T12:47:09-03:00"
+      "duration_seconds": 32.0,
+      "finished_at": "2027-01-01T08:10:21-03:00",
+      "last_success_at": "2027-01-01T08:10:21-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -16731,8 +16879,8 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.26,
-      "finished_at": "2026-12-31T12:47:09-03:00"
+      "duration_seconds": 0.2,
+      "finished_at": "2027-01-01T08:10:21-03:00"
     },
     {
       "source_id": "capta",
@@ -16752,9 +16900,86 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.75,
-      "finished_at": "2026-12-31T12:47:25-03:00",
-      "last_success_at": "2026-12-31T12:47:25-03:00"
+      "duration_seconds": 10.56,
+      "finished_at": "2027-01-01T08:10:32-03:00",
+      "last_success_at": "2027-01-01T08:10:32-03:00"
+    },
+    {
+      "source_id": "grupo_vip",
+      "name": "Grupo VIP / Leilão VIP",
+      "status": "success",
+      "pages_read": 2,
+      "listings_found": 3,
+      "error": null,
+      "listings_by_city": {
+        "Balneário Piçarras": 1,
+        "Joinville": 2,
+        "Balneário Camboriú": 0,
+        "Itapema": 0,
+        "Barra Velha": 0,
+        "Penha": 0,
+        "Navegantes": 0,
+        "Rio do Sul": 0,
+        "São Francisco do Sul": 0
+      },
+      "duration_seconds": 3.23,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "catalogue_listings_seen": 20,
+      "finished_at": "2027-01-01T19:45:33.947898-03:00",
+      "last_success_at": "2027-01-01T19:45:33.947898-03:00",
+      "validation_scope": "targeted_source_integration"
+    },
+    {
+      "source_id": "spy",
+      "name": "Spy Leilões — descoberta complementar",
+      "status": "success",
+      "pages_read": 14,
+      "listings_found": 159,
+      "listings_by_city": {
+        "Balneário Piçarras": 4,
+        "Joinville": 69,
+        "Balneário Camboriú": 32,
+        "Itapema": 12,
+        "Barra Velha": 8,
+        "Penha": 4,
+        "Navegantes": 5,
+        "Rio do Sul": 14,
+        "São Francisco do Sul": 11
+      },
+      "error": null,
+      "duration_seconds": 20.38,
+      "pending_cities": [],
+      "blocked_http_status": null,
+      "retry_after": null,
+      "finished_at": "2027-01-01T19:45:33.947898-03:00",
+      "last_success_at": "2027-01-01T19:45:33.947898-03:00",
+      "validation_scope": "targeted_source_integration"
+    },
+    {
+      "source_id": "leilao_brasil",
+      "name": "Leilão Brasil",
+      "status": "success",
+      "pages_read": 1,
+      "listings_found": 1,
+      "error": null,
+      "listings_by_city": {
+        "Balneário Piçarras": 0,
+        "Joinville": 0,
+        "Balneário Camboriú": 0,
+        "Itapema": 0,
+        "Barra Velha": 0,
+        "Penha": 1,
+        "Navegantes": 0,
+        "Rio do Sul": 0,
+        "São Francisco do Sul": 0
+      },
+      "duration_seconds": 3.48,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "finished_at": "2027-01-01T19:45:33.947898-03:00",
+      "last_success_at": "2027-01-01T19:45:33.947898-03:00",
+      "validation_scope": "targeted_source_integration"
     }
   ]
 }

@@ -3480,6 +3480,153 @@
           "after": "Sobre o valor do arremate, incorrerá a comissão de 5% ao leiloeiro a ser pago pelo arrematante. 1) Para os imóveis arrematados por qualquer valor, com pagamento à vista, será concedido desconto de 10%. 2) Parcelamento: • Sinal Mínimo de 25% e o Saldo restante em até 12 parcelas mensais, iguais, consecutivas e sem acréscimos. • Arrematado por valor superior a R$ 100.000,00 – sinal mínimo de 30% e o saldo restante a ser acrescido mensalmente da taxa de juros efetiva de 12% a.a., calculada pelo sistema de amortização Tabela Price e correção mensal pelo índice geral de preços de mercado IGP-M, se positivo, a ser pago em 36 ou 48 parcelas mensais. Obs.: Sem uso do FGTS."
         }
       ]
+    },
+    {
+      "property_id": "d4ef1bd80e3f716c316e",
+      "city": "Balneário Piçarras",
+      "source_ids": [
+        "grupo_vip"
+      ],
+      "detected_at": "2027-01-01T19:51:29-03:00",
+      "changes": [
+        {
+          "field": "record",
+          "before": null,
+          "after": "new"
+        }
+      ]
+    },
+    {
+      "property_id": "ff33b08936fa39787016",
+      "city": "Joinville",
+      "source_ids": [
+        "hasta",
+        "mega_leiloes"
+      ],
+      "detected_at": "2027-01-01T19:51:29-03:00",
+      "changes": [
+        {
+          "field": "address",
+          "before": null,
+          "after": "Rua Alfredo Max Frederico Volmann, 212, Nova Brasília, Joinville, SC"
+        },
+        {
+          "field": "area_built_m2",
+          "before": null,
+          "after": 139.53
+        },
+        {
+          "field": "registry_number",
+          "before": null,
+          "after": "66.155"
+        },
+        {
+          "field": "auctioneer",
+          "before": null,
+          "after": "Mega Leilões"
+        },
+        {
+          "field": "modality",
+          "before": null,
+          "after": "extrajudicial"
+        },
+        {
+          "field": "appraisal_value_brl",
+          "before": null,
+          "after": 836000.0
+        },
+        {
+          "field": "current_minimum_bid_brl",
+          "before": null,
+          "after": 526500.0
+        },
+        {
+          "field": "source_listing_price_brl",
+          "before": 585000.0,
+          "after": 526500.0
+        },
+        {
+          "field": "auction_events",
+          "before": [],
+          "after": [
+            {
+              "date": "2027-01-12",
+              "time": "11:33",
+              "stage": "unknown",
+              "minimum_bid_brl": 526500.0
+            }
+          ]
+        },
+        {
+          "field": "occupancy",
+          "before": null,
+          "after": "ocupado"
+        },
+        {
+          "field": "status",
+          "before": "unknown",
+          "after": "active"
+        },
+        {
+          "field": "official_url",
+          "before": null,
+          "after": "https://www.megaleiloes.com.br/imoveis/casas/sc/joinville/casa-139-m2-nova-brasilia-joinville-sc-x132874?utm_source=megaleiloes&utm_medium=link&utm_campaign=casa-139-m2-nova-brasilia-joinville-sc-x132874&utm_term=X132874&utm_content=link"
+        },
+        {
+          "field": "validation_status",
+          "before": "nao_verificado",
+          "after": "verified"
+        },
+        {
+          "field": "edital_url",
+          "before": null,
+          "after": "https://cdn1.megaleiloes.com.br/auctions/35453/megaleiloes_edital_ML35453_261228-090040.pdf"
+        },
+        {
+          "field": "document_urls",
+          "before": [],
+          "after": [
+            "https://cdn1.megaleiloes.com.br/auctions/35453/megaleiloes_edital_ML35453_261228-090040.pdf",
+            "https://cdn1.megaleiloes.com.br/batches/132874/megaleiloes_matricula_X132874.pdf"
+          ]
+        },
+        {
+          "field": "image_urls",
+          "before": [
+            "https://hasta.com.br/foto/3709065/0.jpg?w=800",
+            "https://hasta.com.br/foto/3709065/0.jpg",
+            "https://hasta.com.br/foto/3709065/1.jpg",
+            "https://hasta.com.br/foto/3709065/2.jpg",
+            "https://hasta.com.br/foto/3709065/3.jpg",
+            "https://hasta.com.br/foto/3709065/4.jpg",
+            "https://hasta.com.br/foto/3709065/5.jpg",
+            "https://hasta.com.br/foto/3709065/6.jpg",
+            "https://hasta.com.br/foto/3709065/7.jpg",
+            "https://hasta.com.br/foto/3709065/8.jpg"
+          ],
+          "after": [
+            "https://hasta.com.br/foto/3709065/0.jpg?w=800",
+            "https://hasta.com.br/foto/3709065/0.jpg",
+            "https://hasta.com.br/foto/3709065/1.jpg",
+            "https://hasta.com.br/foto/3709065/2.jpg",
+            "https://hasta.com.br/foto/3709065/3.jpg",
+            "https://hasta.com.br/foto/3709065/4.jpg",
+            "https://hasta.com.br/foto/3709065/5.jpg",
+            "https://hasta.com.br/foto/3709065/6.jpg",
+            "https://hasta.com.br/foto/3709065/7.jpg",
+            "https://hasta.com.br/foto/3709065/8.jpg",
+            "https://cdn1.megaleiloes.com.br/batches/132874/ab7b3f68bd0896ee671922ac94cb5f16_670x380.jpg",
+            "https://cdn1.megaleiloes.com.br/batches/132874/e517e189b2c3e2df537c80883280789c_670x380.jpg",
+            "https://cdn1.megaleiloes.com.br/batches/132874/ad56e5cb9b5c588e90a825befeb1dc63_670x380.jpg",
+            "https://cdn1.megaleiloes.com.br/batches/132874/3f5bf24736446a2d6c233c5827b3da58_670x380.jpg",
+            "https://cdn1.megaleiloes.com.br/batches/132874/c449abe19c76bf01ccea46e9c7e0b4e3_670x380.jpg",
+            "https://cdn1.megaleiloes.com.br/batches/132874/3c7a4ba3d3a17100ef232217306e7796_670x380.jpg",
+            "https://cdn1.megaleiloes.com.br/batches/132874/fb5df71e260c230014a18c414d8f1f8e_670x380.jpg",
+            "https://cdn1.megaleiloes.com.br/batches/132874/c1f7f0a080af1f0063974962dce1d7d2_670x380.jpg",
+            "https://cdn1.megaleiloes.com.br/batches/132874/1b27c6d39a472148ebe8ca12363621a9_670x380.jpg"
+          ]
+        }
+      ]
     }
   ]
 }
