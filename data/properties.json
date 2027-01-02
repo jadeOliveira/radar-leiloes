@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:51:29-03:00",
+  "updated_at": "2027-01-02T08:02:14-03:00",
   "timezone": "America/Sao_Paulo",
   "cities": [
     "Joinville",
@@ -2967,9 +2967,14 @@
       "validation_status": "verified",
       "edital_url": null,
       "document_urls": [],
-      "image_urls": [],
+      "image_urls": [
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/andrea/6b04526b64dcc8f8d5005d74/6b0452a48cd98fb0b239bdc2/ortofoto_2025_matricula_52172-1797962186000.jpg",
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/andrea/6b04526b64dcc8f8d5005d74/6b0452a48cd98fb0b239bdc2/ficha_cadastral_matricula_52172-1797962186000.jpg",
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/andrea/6b04536264dcc8f8d50061a3/6b04536264dcc8f8d50061a7/ficha_cadastral_matricula_52172-1797962212000.jpg",
+        "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/andrea/6b04536264dcc8f8d50061a3/6b04536264dcc8f8d50061a7/ortofoto_2025_matricula_52172-1797962212000.jpg"
+      ],
       "first_seen_at": "2026-12-07T13:34:28-03:00",
-      "last_checked_at": "2026-12-15T08:59:39-03:00",
+      "last_checked_at": "2027-01-02T08:02:14-03:00",
       "classification": "B",
       "risk_flags": [
         "occupancy_unknown"
@@ -3006,7 +3011,8 @@
           "https://www.baldisseraleiloes.com.br/pregao/6b04536264dcc8f8d50061a3/6b04536264dcc8f8d50061a7"
         ]
       },
-      "newly_discovered_at": "2026-12-07T13:36:44-03:00"
+      "newly_discovered_at": "2026-12-07T13:36:44-03:00",
+      "image_source_url": "https://www.baldisseraleiloes.com.br/pregao/6b04536264dcc8f8d50061a3/6b04536264dcc8f8d50061a7"
     },
     {
       "id": "d4ef1bd80e3f716c316e",
@@ -16035,7 +16041,7 @@
       "auction_events": [
         {
           "date": "2027-01-15",
-          "time": "14:06",
+          "time": "10:00",
           "stage": "unknown",
           "minimum_bid_brl": 25600.0
         }
@@ -16058,7 +16064,7 @@
         "https://cdn3.freitasleiloeiro.com.br/LEILOES/8236/FOTOS/123/LT123_01.JPG"
       ],
       "first_seen_at": "2026-12-18T08:02:07-03:00",
-      "last_checked_at": "2026-12-18T08:07:15-03:00",
+      "last_checked_at": "2027-01-02T08:02:14-03:00",
       "classification": "B",
       "risk_flags": [
         "occupied"
@@ -16198,7 +16204,7 @@
       "auction_events": [
         {
           "date": "2027-01-15",
-          "time": "14:08",
+          "time": "10:00",
           "stage": "unknown",
           "minimum_bid_brl": 25600.0
         }
@@ -16221,7 +16227,7 @@
         "https://cdn3.freitasleiloeiro.com.br/LEILOES/8236/FOTOS/124/LT124_01.jpg"
       ],
       "first_seen_at": "2026-12-18T08:02:08-03:00",
-      "last_checked_at": "2026-12-18T08:07:15-03:00",
+      "last_checked_at": "2027-01-02T08:02:14-03:00",
       "classification": "B",
       "risk_flags": [
         "occupied"
@@ -16340,18 +16346,21 @@
       "listings_found": 0,
       "error": "Fonte limitada (HTTP 403); acesso não contornado.",
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.36,
-      "finished_at": "2027-01-01T08:04:49-03:00"
+      "duration_seconds": 0.22,
+      "blocked_http_status": 403,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T07:56:33-03:00"
     },
     {
       "source_id": "caixa",
@@ -16361,18 +16370,21 @@
       "listings_found": 0,
       "error": "Bloqueio/CAPTCHA detectado; a fonte não foi contornada.",
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.57,
-      "finished_at": "2027-01-01T08:04:53-03:00"
+      "duration_seconds": 2.7,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T07:56:36-03:00"
     },
     {
       "source_id": "mega_leiloes",
@@ -16392,12 +16404,12 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 9.89,
+      "duration_seconds": 8.98,
       "blocked_http_status": null,
       "retry_after": null,
-      "finished_at": "2027-01-01T19:45:33.947898-03:00",
-      "last_success_at": "2027-01-01T19:45:33.947898-03:00",
-      "validation_scope": "targeted_source_integration"
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T07:56:45-03:00",
+      "last_success_at": "2027-01-02T07:56:45-03:00"
     },
     {
       "source_id": "superbid",
@@ -16407,18 +16419,21 @@
       "listings_found": 0,
       "error": "Fonte limitada (HTTP 403); acesso não contornado.",
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.13,
-      "finished_at": "2027-01-01T08:05:26-03:00"
+      "duration_seconds": 0.31,
+      "blocked_http_status": 403,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T07:56:45-03:00"
     },
     {
       "source_id": "diego_leiloes",
@@ -16428,18 +16443,21 @@
       "listings_found": 0,
       "error": "Fonte limitada (HTTP 403); acesso não contornado.",
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.2,
-      "finished_at": "2027-01-01T08:05:26-03:00"
+      "duration_seconds": 0.23,
+      "blocked_http_status": 403,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T07:56:46-03:00"
     },
     {
       "source_id": "duarte",
@@ -16449,19 +16467,22 @@
       "listings_found": 0,
       "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.2,
-      "finished_at": "2027-01-01T08:05:37-03:00",
-      "last_success_at": "2027-01-01T08:05:37-03:00"
+      "duration_seconds": 10.49,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T07:56:56-03:00",
+      "last_success_at": "2027-01-02T07:56:56-03:00"
     },
     {
       "source_id": "zampieri",
@@ -16471,19 +16492,22 @@
       "listings_found": 0,
       "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.1,
-      "finished_at": "2027-01-01T08:05:42-03:00",
-      "last_success_at": "2027-01-01T08:05:42-03:00"
+      "duration_seconds": 5.14,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T07:57:01-03:00",
+      "last_success_at": "2027-01-02T07:57:01-03:00"
     },
     {
       "source_id": "seu_imovel_bb",
@@ -16493,19 +16517,22 @@
       "listings_found": 1,
       "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 1,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 2.45,
-      "finished_at": "2027-01-01T08:05:44-03:00",
-      "last_success_at": "2027-01-01T08:05:44-03:00"
+      "duration_seconds": 2.42,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T07:57:04-03:00",
+      "last_success_at": "2027-01-02T07:57:04-03:00"
     },
     {
       "source_id": "freitas",
@@ -16525,12 +16552,12 @@
         "Rio do Sul": 1,
         "São Francisco do Sul": 2
       },
-      "duration_seconds": 7.49,
+      "duration_seconds": 5.93,
       "blocked_http_status": null,
       "retry_after": null,
-      "finished_at": "2027-01-01T19:45:33.947898-03:00",
-      "last_success_at": "2027-01-01T19:45:33.947898-03:00",
-      "validation_scope": "targeted_source_integration"
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T07:57:10-03:00",
+      "last_success_at": "2027-01-02T07:57:10-03:00"
     },
     {
       "source_id": "comprei",
@@ -16540,18 +16567,21 @@
       "listings_found": 0,
       "error": "Acesso negado pela PGFN/Comprei; bloqueio respeitado.",
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.13,
-      "finished_at": "2027-01-01T08:05:49-03:00"
+      "duration_seconds": 1.08,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T07:57:11-03:00"
     },
     {
       "source_id": "sampaio",
@@ -16561,19 +16591,22 @@
       "listings_found": 0,
       "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 5.32,
-      "finished_at": "2027-01-01T08:05:54-03:00",
-      "last_success_at": "2027-01-01T08:05:54-03:00"
+      "duration_seconds": 5.3,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T07:57:16-03:00",
+      "last_success_at": "2027-01-02T07:57:16-03:00"
     },
     {
       "source_id": "machado",
@@ -16583,40 +16616,46 @@
       "listings_found": 0,
       "error": "Fonte limitada (HTTP 403); acesso não contornado.",
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.17,
-      "finished_at": "2027-01-01T08:05:55-03:00"
+      "duration_seconds": 0.22,
+      "blocked_http_status": 403,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T07:57:17-03:00"
     },
     {
       "source_id": "hasta",
       "name": "Hasta (agregador)",
       "status": "partial",
-      "pages_read": 1,
-      "listings_found": 27,
-      "error": "Balneário Camboriú: Fonte limitada (HTTP 429); acesso não contornado.; Itapema: Fonte limitada (HTTP 429); acesso não contornado.; Balneário Piçarras: Fonte limitada (HTTP 429); acesso não contornado.; Barra Velha: Fonte limitada (HTTP 429); acesso não contornado.; Penha: Fonte limitada (HTTP 429); acesso não contornado.; Navegantes: Fonte limitada (HTTP 429); acesso não contornado.; Rio do Sul: Fonte limitada (HTTP 429); acesso não contornado.; São Francisco do Sul: Fonte limitada (HTTP 429); acesso não contornado.",
+      "pages_read": 2,
+      "listings_found": 44,
+      "error": "Cidades adiadas após bloqueio: Balneário Camboriú, Itapema, Barra Velha, Penha, Navegantes, Rio do Sul, São Francisco do Sul",
       "listings_by_city": {
-        "Joinville": 27,
+        "Balneário Piçarras": 1,
+        "Joinville": 43,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 17.46,
-      "finished_at": "2027-01-01T08:06:12-03:00",
-      "last_success_at": "2027-01-01T08:06:12-03:00"
+      "duration_seconds": 11.03,
+      "blocked_http_status": 429,
+      "retry_after": "152",
+      "retry_not_before": "2027-01-02T08:00:00-03:00",
+      "finished_at": "2027-01-02T07:57:28-03:00",
+      "last_success_at": "2027-01-02T07:57:28-03:00"
     },
     {
       "source_id": "hasta_publica",
@@ -16626,41 +16665,44 @@
       "listings_found": 2,
       "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 2,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 35.46,
-      "finished_at": "2027-01-01T08:06:48-03:00",
-      "last_success_at": "2027-01-01T08:06:48-03:00"
+      "duration_seconds": 35.7,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T07:58:03-03:00",
+      "last_success_at": "2027-01-02T07:58:03-03:00"
     },
     {
       "source_id": "leiloeiro_publico",
       "name": "Leiloeiro Público",
-      "status": "partial",
+      "status": "success",
       "pages_read": 71,
-      "listings_found": 0,
-      "error": "1 páginas de leilão não expuseram links de lotes reconhecíveis.",
+      "listings_found": 5,
+      "error": null,
       "listings_by_city": {
-        "Joinville": 0,
-        "Balneário Camboriú": 0,
-        "Itapema": 0,
         "Balneário Piçarras": 0,
+        "Joinville": 3,
+        "Balneário Camboriú": 1,
+        "Itapema": 0,
         "Barra Velha": 0,
-        "Penha": 0,
+        "Penha": 1,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 106.52,
-      "finished_at": "2027-01-01T08:08:34-03:00",
-      "last_success_at": "2027-01-01T08:08:34-03:00"
+      "duration_seconds": 105.42,
+      "finished_at": "2027-01-02T07:59:49-03:00",
+      "last_success_at": "2027-01-02T07:59:49-03:00"
     },
     {
       "source_id": "donizette",
@@ -16670,19 +16712,22 @@
       "listings_found": 4,
       "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 1,
         "Balneário Camboriú": 3,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 16.48,
-      "finished_at": "2027-01-01T08:08:51-03:00",
-      "last_success_at": "2027-01-01T08:08:51-03:00"
+      "duration_seconds": 16.58,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T08:00:06-03:00",
+      "last_success_at": "2027-01-02T08:00:06-03:00"
     },
     {
       "source_id": "daniel_garcia",
@@ -16692,18 +16737,21 @@
       "listings_found": 0,
       "error": "Fonte limitada (HTTP 403); acesso não contornado.",
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.19,
-      "finished_at": "2027-01-01T08:08:51-03:00"
+      "duration_seconds": 0.39,
+      "blocked_http_status": 403,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T08:00:06-03:00"
     },
     {
       "source_id": "central_sul",
@@ -16713,19 +16761,22 @@
       "listings_found": 2,
       "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 2,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 9.69,
-      "finished_at": "2027-01-01T08:09:01-03:00",
-      "last_success_at": "2027-01-01T08:09:01-03:00"
+      "duration_seconds": 9.55,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T08:00:16-03:00",
+      "last_success_at": "2027-01-02T08:00:16-03:00"
     },
     {
       "source_id": "daux",
@@ -16735,19 +16786,22 @@
       "listings_found": 1,
       "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 1,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 1,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 19.24,
-      "finished_at": "2027-01-01T08:09:20-03:00",
-      "last_success_at": "2027-01-01T08:09:20-03:00"
+      "duration_seconds": 19.16,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T08:00:35-03:00",
+      "last_success_at": "2027-01-02T08:00:35-03:00"
     },
     {
       "source_id": "baldissera",
@@ -16757,19 +16811,22 @@
       "listings_found": 2,
       "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 2,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 2,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 15.54,
-      "finished_at": "2027-01-01T08:09:36-03:00",
-      "last_success_at": "2027-01-01T08:09:36-03:00"
+      "duration_seconds": 15.48,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T08:00:50-03:00",
+      "last_success_at": "2027-01-02T08:00:50-03:00"
     },
     {
       "source_id": "junkes",
@@ -16779,18 +16836,21 @@
       "listings_found": 0,
       "error": "Fonte limitada (HTTP 403); acesso não contornado.",
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.16,
-      "finished_at": "2027-01-01T08:09:36-03:00"
+      "duration_seconds": 0.67,
+      "blocked_http_status": 403,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T08:00:51-03:00"
     },
     {
       "source_id": "damiani",
@@ -16800,19 +16860,22 @@
       "listings_found": 1,
       "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 1,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 11.52,
-      "finished_at": "2027-01-01T08:09:48-03:00",
-      "last_success_at": "2027-01-01T08:09:48-03:00"
+      "duration_seconds": 11.58,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T08:01:03-03:00",
+      "last_success_at": "2027-01-02T08:01:03-03:00"
     },
     {
       "source_id": "delucca",
@@ -16832,12 +16895,12 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 1.51,
+      "duration_seconds": 2.6,
       "blocked_http_status": null,
       "retry_after": null,
-      "finished_at": "2027-01-01T19:45:33.947898-03:00",
-      "last_success_at": "2027-01-01T19:45:33.947898-03:00",
-      "validation_scope": "targeted_source_integration"
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T08:01:05-03:00",
+      "last_success_at": "2027-01-02T08:01:05-03:00"
     },
     {
       "source_id": "je",
@@ -16847,19 +16910,22 @@
       "listings_found": 0,
       "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 32.0,
-      "finished_at": "2027-01-01T08:10:21-03:00",
-      "last_success_at": "2027-01-01T08:10:21-03:00"
+      "duration_seconds": 31.59,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T08:01:37-03:00",
+      "last_success_at": "2027-01-02T08:01:37-03:00"
     },
     {
       "source_id": "brasil_sul",
@@ -16869,18 +16935,21 @@
       "listings_found": 0,
       "error": "Fonte limitada (HTTP 403); acesso não contornado.",
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 0,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 0.2,
-      "finished_at": "2027-01-01T08:10:21-03:00"
+      "duration_seconds": 0.15,
+      "blocked_http_status": 403,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T08:01:37-03:00"
     },
     {
       "source_id": "capta",
@@ -16890,19 +16959,22 @@
       "listings_found": 1,
       "error": null,
       "listings_by_city": {
+        "Balneário Piçarras": 0,
         "Joinville": 0,
         "Balneário Camboriú": 0,
         "Itapema": 0,
-        "Balneário Piçarras": 0,
         "Barra Velha": 0,
         "Penha": 0,
         "Navegantes": 1,
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 10.56,
-      "finished_at": "2027-01-01T08:10:32-03:00",
-      "last_success_at": "2027-01-01T08:10:32-03:00"
+      "duration_seconds": 8.99,
+      "blocked_http_status": null,
+      "retry_after": null,
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T08:01:46-03:00",
+      "last_success_at": "2027-01-02T08:01:46-03:00"
     },
     {
       "source_id": "grupo_vip",
@@ -16922,13 +16994,13 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.23,
+      "duration_seconds": 3.2,
       "blocked_http_status": null,
       "retry_after": null,
+      "retry_not_before": null,
       "catalogue_listings_seen": 20,
-      "finished_at": "2027-01-01T19:45:33.947898-03:00",
-      "last_success_at": "2027-01-01T19:45:33.947898-03:00",
-      "validation_scope": "targeted_source_integration"
+      "finished_at": "2027-01-02T08:01:49-03:00",
+      "last_success_at": "2027-01-02T08:01:49-03:00"
     },
     {
       "source_id": "spy",
@@ -16948,13 +17020,13 @@
         "São Francisco do Sul": 11
       },
       "error": null,
-      "duration_seconds": 20.38,
+      "duration_seconds": 19.73,
       "pending_cities": [],
       "blocked_http_status": null,
       "retry_after": null,
-      "finished_at": "2027-01-01T19:45:33.947898-03:00",
-      "last_success_at": "2027-01-01T19:45:33.947898-03:00",
-      "validation_scope": "targeted_source_integration"
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T08:02:09-03:00",
+      "last_success_at": "2027-01-02T08:02:09-03:00"
     },
     {
       "source_id": "leilao_brasil",
@@ -16974,12 +17046,12 @@
         "Rio do Sul": 0,
         "São Francisco do Sul": 0
       },
-      "duration_seconds": 3.48,
+      "duration_seconds": 4.17,
       "blocked_http_status": null,
       "retry_after": null,
-      "finished_at": "2027-01-01T19:45:33.947898-03:00",
-      "last_success_at": "2027-01-01T19:45:33.947898-03:00",
-      "validation_scope": "targeted_source_integration"
+      "retry_not_before": null,
+      "finished_at": "2027-01-02T08:02:13-03:00",
+      "last_success_at": "2027-01-02T08:02:13-03:00"
     }
   ]
 }

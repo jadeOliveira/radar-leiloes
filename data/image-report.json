@@ -1,30 +1,17 @@
 {
-  "checked_at": "2027-01-01T19:51:29-03:00",
+  "checked_at": "2027-01-02T08:02:49-03:00",
   "total_listings": 190,
-  "listings_with_images": 186,
+  "listings_with_images": 187,
   "recovered_ids": [],
   "missing_image_ids": [
     "258ad2955eb080d86d9b",
-    "cc82fdfc9650e4cfabce",
     "dff52e1a5cffa71ca249",
     "f4e1c13a5ed19c4f3fc5"
   ],
-  "recovery_candidates": [],
-  "validation_note": "Fotos anteriores preservadas. Novo Piçarras usa somente a miniatura do próprio lote no catálogo original VIP. Sem imagem de navegação/placeholder/terceiros.",
-  "status": "partial",
-  "previous_collection_total_listings": 194,
-  "run_type": "targeted_photo_validation",
-  "previous_recovery_errors": [
-    {
-      "id": "dff52e1a5cffa71ca249",
-      "source_url": "https://hasta.com.br/imovel/2459224-terreno-joinville-joinville-sc",
-      "error": "Fonte limitada (HTTP 429); acesso não contornado."
-    },
-    {
-      "id": "f4e1c13a5ed19c4f3fc5",
-      "source_url": "https://hasta.com.br/imovel/1109607-terreno-joinville-sc",
-      "error": "Fonte bloqueada nesta execução; sem novas tentativas."
-    }
+  "errors": [],
+  "collection_total_listings": 196,
+  "collection_gallery_recovered_ids": [
+    "cc82fdfc9650e4cfabce"
   ],
-  "errors": []
+  "validation_note": "Galerias Baldissera da matrícula52.172 confirmadas no próprio lote. Galerias de observações inconsistentes rejeitadas; fotos anteriores de todos imóveis preservadas. Contagens da base final."
 }

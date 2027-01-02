@@ -3846,6 +3846,95 @@
           ]
         }
       ]
+    },
+    {
+      "run_id": "093e02ec-d124-49fd-9fe7-5f07d17f60a9",
+      "detected_at": "2027-01-02T08:02:14-03:00",
+      "changes": [
+        {
+          "property_id": "cc82fdfc9650e4cfabce",
+          "city": "Balneário Piçarras",
+          "source_ids": [
+            "baldissera"
+          ],
+          "changes": [
+            {
+              "field": "image_source_url",
+              "before": null,
+              "after": "https://www.baldisseraleiloes.com.br/pregao/6b04536264dcc8f8d50061a3/6b04536264dcc8f8d50061a7"
+            },
+            {
+              "field": "image_urls",
+              "before": [],
+              "after": [
+                "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/andrea/6b04526b64dcc8f8d5005d74/6b0452a48cd98fb0b239bdc2/ortofoto_2025_matricula_52172-1797962186000.jpg",
+                "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/andrea/6b04526b64dcc8f8d5005d74/6b0452a48cd98fb0b239bdc2/ficha_cadastral_matricula_52172-1797962186000.jpg",
+                "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/andrea/6b04536264dcc8f8d50061a3/6b04536264dcc8f8d50061a7/ficha_cadastral_matricula_52172-1797962212000.jpg",
+                "https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grlkbn1ggqso/b/astavero/o/anexos/andrea/6b04536264dcc8f8d50061a3/6b04536264dcc8f8d50061a7/ortofoto_2025_matricula_52172-1797962212000.jpg"
+              ]
+            }
+          ],
+          "detected_at": "2027-01-02T08:02:14-03:00"
+        },
+        {
+          "property_id": "9848d823a5a6ea92c4a5",
+          "city": "São Francisco do Sul",
+          "source_ids": [
+            "freitas"
+          ],
+          "changes": [
+            {
+              "field": "auction_events",
+              "before": [
+                {
+                  "date": "2027-01-15",
+                  "time": "14:06",
+                  "stage": "unknown",
+                  "minimum_bid_brl": 25600.0
+                }
+              ],
+              "after": [
+                {
+                  "date": "2027-01-15",
+                  "time": "10:00",
+                  "stage": "unknown",
+                  "minimum_bid_brl": 25600.0
+                }
+              ]
+            }
+          ],
+          "detected_at": "2027-01-02T08:02:14-03:00"
+        },
+        {
+          "property_id": "d3ef38de204f422d0be4",
+          "city": "São Francisco do Sul",
+          "source_ids": [
+            "freitas"
+          ],
+          "changes": [
+            {
+              "field": "auction_events",
+              "before": [
+                {
+                  "date": "2027-01-15",
+                  "time": "14:08",
+                  "stage": "unknown",
+                  "minimum_bid_brl": 25600.0
+                }
+              ],
+              "after": [
+                {
+                  "date": "2027-01-15",
+                  "time": "10:00",
+                  "stage": "unknown",
+                  "minimum_bid_brl": 25600.0
+                }
+              ]
+            }
+          ],
+          "detected_at": "2027-01-02T08:02:14-03:00"
+        }
+      ]
     }
   ]
 }
